@@ -1,0 +1,102 @@
+Optimize my WeFundFaster website for Answer Engine Optimization (AEO) around these topics:
+- DSCR loans
+- Bridge loans
+- Refinance loans
+- Fix & Flip loans
+
+Do NOT remove or replace existing content. Keep the design clean, mobile-first, and consistent with my navy + green branding.
+
+Use this business contact information everywhere:
+- Email: acquisitions@wefundfaster.com
+- Phone: 816-610-8175
+- Website: https://wefundfaster.com
+
+A) Update index.html <head> with SEO + social metadata
+1. <title>: "DSCR, Bridge, Refinance & Fix-and-Flip Loans | WeFundFaster"
+2. meta description: "WeFundFaster helps real estate investors explore DSCR, bridge, refinance, and fix-and-flip funding options. Fast qualification, clear requirements, and lender-ready submissions."
+3. canonical: https://wefundfaster.com/
+4. robots: index,follow
+5. Open Graph tags: og:title, og:description, og:url, og:type=website, og:site_name=WeFundFaster
+6. Twitter card: summary_large_image
+
+B) Add structured data JSON-LD to index.html (in <script type="application/ld+json">)
+Add:
+1) Organization schema:
+- name: WeFundFaster
+- url: https://wefundfaster.com
+- logo: reference the logo path used on the site (or placeholder if not available)
+- contactPoint:
+  - contactType: "acquisitions"
+  - telephone: "816-610-8175"
+  - email: "acquisitions@wefundfaster.com"
+2) WebSite schema with SearchAction (use placeholder: https://wefundfaster.com/search?q={search_term_string})
+3) Service schema:
+- provider: WeFundFaster (Organization)
+- serviceType: "Investor Funding Options"
+- areaServed: United States
+- hasOfferCatalog listing: DSCR Loans, Bridge Loans, Refinance Loans, Fix & Flip Loans
+Important: do NOT claim WeFundFaster is a bank or direct lender. Phrase as "connects investors with funding options" and "helps qualify deals for lender review."
+
+C) Add an AEO-focused “Funding Answers” section to the homepage below the main CTA
+- Use a heading: "Funding Answers"
+- Add short, direct answers (2–4 sentences each) in a clean accordion/FAQ style
+- Include BOTH visible FAQ text AND FAQPage JSON-LD schema mirroring the Q&A
+
+Include these questions exactly:
+DSCR
+1. "What is a DSCR loan?"
+2. "What DSCR ratio do lenders typically look for?"
+3. "Do DSCR loans require personal income verification?"
+4. "Can DSCR loans be used for short-term rentals (Airbnb)?"
+5. "What documents are commonly needed for DSCR underwriting?"
+Bridge
+6. "What is a bridge loan in real estate?"
+7. "When should I use a bridge loan instead of a DSCR loan?"
+8. "How fast can bridge loans close?"
+Fix & Flip
+9. "What is a fix-and-flip loan?"
+10. "Do fix-and-flip loans cover rehab costs?"
+11. "What’s typically required to get approved for a fix-and-flip loan?"
+Refinance
+12. "Can I refinance an investment property with DSCR?"
+13. "What’s the difference between rate-and-term refinance and cash-out refinance?"
+14. "What documents are needed for an investment property refinance?"
+
+Each answer should be investor-friendly, clear, and avoid making promises about rates/approvals.
+
+D) Add internal links from the homepage to 4 dedicated pages (create these pages)
+Create these pages with matching design and mobile layout:
+1) /dscr-loans.html
+2) /bridge-loans.html
+3) /fix-and-flip.html
+4) /refinance.html
+
+Each page must include:
+- Unique <title>, meta description, canonical URL
+- A top “Quick Answer” block (1–2 sentences)
+- A “Typical Requirements” bullet list (no guarantees)
+- A 6–10 item FAQ section with direct answers
+- FAQPage JSON-LD schema matching the FAQs
+- A clear CTA button: "Start Deal Qualification" that routes to the existing intake flow/page
+- A visible contact block with:
+  - acquisitions@wefundfaster.com
+  - 816-610-8175
+
+Suggested page titles:
+- dscr-loans.html: "DSCR Loans for Real Estate Investors | WeFundFaster"
+- bridge-loans.html: "Bridge Loans for Real Estate Investors | WeFundFaster"
+- fix-and-flip.html: "Fix-and-Flip Loans (Purchase + Rehab) | WeFundFaster"
+- refinance.html: "Investment Property Refinance & Cash-Out | WeFundFaster"
+
+E) Add a compliance disclaimer near the footer on all pages:
+"WeFundFaster connects real estate investors with funding options. We are not a bank or direct lender. Loan terms vary by lender and borrower qualifications."
+
+F) Keep the site fast:
+- No heavy frameworks
+- Use clean HTML/CSS/JS
+- Ensure headings follow H1 then H2/H3 hierarchy for SEO/AEO
+
+After implementing, summarize:
+- Which files were created/modified
+- Where the schema was added
+- What FAQs were included

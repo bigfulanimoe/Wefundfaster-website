@@ -1,0 +1,66 @@
+Build a mobile-first landing page for WeFundFaster.com that feels like a modern lender portal.
+Use a clean “loan type selector” layout: big rounded button tiles, lots of white space, simple copy, and minimal friction.
+
+Brand + Content
+	•	Brand name: WeFundFaster
+	•	Tagline: Where Real Estate Investors Go to Get Funded — Fast.
+	•	Contact info (must appear in footer):
+terence@wefundfaster.com • 816-610-8175 • WeFundFaster.com
+	•	Color palette:
+	•	Primary: deep navy (#0B1F3B or similar)
+	•	Accent: green (#1FAE5B or similar)
+	•	Background: white / very light gray (#F7F9FC)
+
+Desired “feel”
+	•	Mobile-first like a lender flow
+	•	Very clean, no clutter
+	•	Large headline + short reassurance line
+	•	Big “tile” buttons that are easy to tap with a thumb
+	•	Subtle shadows, rounded corners, generous spacing
+	•	Page should load fast and look professional
+
+Page layout requirements
+	1.	Top bar
+	•	Left: WeFundFaster logo (use a placeholder if not provided)
+	•	Right: a small “Call” icon/button that triggers tel:816-610-8175
+	2.	Reassurance banner under top bar (like the example)
+	•	Text: “No login. No registration required. Takes about 60 seconds.”
+	3.	Main heading
+	•	“Choose what you need funding for”
+	4.	Three large button tiles (stacked vertical on mobile)
+	•	Tile 1: “BUY / ACQUIRE A PROPERTY”
+	•	Tile 2: “REFINANCE”
+	•	Tile 3: “USE EQUITY / CASH OUT”
+Each tile includes a simple icon, large text, and hover/press animation.
+	5.	On tap behavior
+	•	Each tile opens a second screen (same page, no reload) that asks:
+	•	“What type of asset?”
+	•	Single-Family (1 unit)
+	•	2–4 Units
+	•	Multifamily (5+ Units)
+	•	Mixed-Use / Commercial
+	•	Then shows a “Continue” button that routes to a deal-intake.html page or opens a link placeholder YOUR_JOTFORM_LINK_HERE.
+	6.	Floating chat/help button
+	•	Bottom-right floating circular button (like the cookie/chat icon)
+	•	Opens a small modal:
+	•	“Need help? Text or email us”
+	•	Buttons: Call, Email
+	7.	Footer
+	•	Include the contact info and a simple disclaimer:
+	•	“WeFundFaster connects investors with funding options. Terms vary by lender and borrower qualifications.”
+
+Tech requirements
+	•	Use HTML + CSS + vanilla JavaScript (no heavy frameworks).
+	•	Clean folder structure:
+	•	/public/index.html
+	•	/public/deal-intake.html
+	•	/public/styles.css
+	•	/public/app.js
+	•	Include responsive design:
+	•	Mobile first, then tablet/desktop centered layout with max-width 440–520px so it still feels like an app.
+	•	Use accessible markup:
+	•	Buttons are real <button> elements, keyboard navigable, focus states.
+
+Output expectations
+	•	Return complete code for all files.
+	•	The final result should look like a lender “quick start” flow with big tiles, minimal text, and strong spacing.

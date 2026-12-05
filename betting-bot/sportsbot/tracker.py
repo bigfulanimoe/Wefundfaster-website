@@ -9,7 +9,7 @@ from .config import PICKS_DIR
 
 FIELDS = ["date", "sport", "start", "home", "away", "market", "line", "pick", "opponent", "prob", "model_prob",
           "market_prob", "model_total", "pick_odds", "bet_on", "bet_prob", "odds", "book", "ev", "stake", "value",
-          "rated", "result", "bet_result", "profit"]
+          "rated", "flag", "result", "bet_result", "profit"]
 PARLAY_FIELDS = ["date", "legs", "odds", "prob", "ev", "result", "profit"]
 PARLAY_STAKE = 10.0
 

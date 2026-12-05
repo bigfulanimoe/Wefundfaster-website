@@ -1,10 +1,10 @@
-"""Command line: python -m sportsbot [picks|grade|record|ratings] ..."""
+"""Command line: python -m sportsbot [picks|grade|record|ratings|tune] ..."""
 import argparse
 import sys
 from datetime import date, datetime
 
 from . import picks as P
-from . import app_data, tracker
+from . import app_data, tracker, tune
 from .config import ODDS_API_KEY, PICKS_DIR, SPORTS
 
 
@@ -52,6 +52,20 @@ def cmd_ratings(args):
         print(f"{i:>3}. {team:<35} {r:7.1f}")
 
 
+def cmd_tune(args):
+    failed = False
+    for sport in args.sports:
+        print(f"[{sport}] downloading {args.days} days of results and tuning (this takes a few minutes)...")
+        try:
+            result = tune.run(sport, days=args.days)
+        except Exception as exc:
+            print(f"[{sport}] failed: {exc}")
+            failed = True
+            continue
+        print(tune.describe(result))
+    return 1 if failed else 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="sportsbot", description="Daily sports picks from Elo ratings + betting market odds.")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -73,11 +87,16 @@ def main(argv=None):
     t.add_argument("--top", type=int, default=40)
     t.set_defaults(fn=cmd_ratings)
 
+    u = sub.add_parser("tune", help="tune each sport's settings on past seasons (saves data/tuned/<sport>.json)")
+    u.add_argument("sports", nargs="*", default=["nba", "nhl", "nfl"], metavar="SPORT")
+    u.add_argument("--days", type=int, default=730, help="days of history to use (default 730, about two seasons)")
+    u.set_defaults(fn=cmd_tune)
+
     args = ap.parse_args(argv)
     bad = [s for s in getattr(args, "sports", []) if s not in SPORTS]
     if bad:
         ap.error(f"unknown sport(s): {', '.join(bad)}. Choose from: {', '.join(SPORTS)}")
-    args.fn(args)
+    return args.fn(args)
 
 
 if __name__ == "__main__":

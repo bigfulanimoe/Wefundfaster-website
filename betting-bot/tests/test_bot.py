@@ -8,9 +8,15 @@ _tmp = tempfile.mkdtemp()
 os.environ["SPORTSBOT_DATA_DIR"] = os.path.join(_tmp, "data")
 os.environ["SPORTSBOT_PICKS_DIR"] = os.path.join(_tmp, "picks")
 os.environ["SPORTSBOT_BOOK"] = "any"  # most tests use made-up sportsbooks; FanDuel-only tests pass book= directly
+# Most tests make value bets from deliberately huge bot/market gaps, so the "something's wrong" filter is off
+# here. DisagreementTests switch it on.
+os.environ["SPORTSBOT_MAX_DISAGREE"] = "1.0"
 
+from unittest import mock  # noqa: E402
+
+from sportsbot import config  # noqa: E402
 from sportsbot import elo as E  # noqa: E402
-from sportsbot import espn, odds, picks, tracker  # noqa: E402
+from sportsbot import espn, odds, picks, tracker, tune  # noqa: E402
 from sportsbot import scoring as SC  # noqa: E402
 
 DAY = date(2026, 12, 4)
@@ -367,6 +373,152 @@ class GradingTests(unittest.TestCase):
         self.assertEqual(n, 1)
         (r,) = tracker.read_history()
         self.assertEqual((r["market"], r["result"]), ("moneyline", "win"))
+
+
+def b2b_season(n_days=500, seed=3, elo_penalty=80, pts_drop=0.06):
+    """Fake NBA-style results where teams on the second night of a back-to-back play worse and score less."""
+    rng = random.Random(seed)
+    teams = [f"T{i}" for i in range(8)]
+    strength = {t: rng.gauss(0, 4) for t in teams}  # points better than average
+    last, games = {}, []
+    start = datetime(2025, 1, 1, 17, 0, tzinfo=timezone.utc)  # noon Eastern
+    for d in range(n_days):
+        when = start + timedelta(days=d)
+        playing = rng.sample(teams, 4)
+        for h, a in ((playing[0], playing[1]), (playing[2], playing[3])):
+            tired = {t: last.get(t) == d - 1 for t in (h, a)}
+            pts = {}
+            for t, o in ((h, a), (a, h)):
+                mean = 105 + strength[t] - strength[o] / 2 + (1.5 if t == h else 0)
+                mean -= elo_penalty / 28 * tired[t]  # roughly 28 Elo points per point of margin
+                pts[t] = round(rng.gauss(mean * (1 - pts_drop * tired[t]), 9))
+            if pts[h] == pts[a]:
+                pts[h] += 1
+            games.append({"start": when.isoformat(), "home": h, "away": a, "home_score": pts[h],
+                          "away_score": pts[a], "final": True, "neutral": False})
+            last[h] = last[a] = d
+    return games
+
+
+class FatigueTests(unittest.TestCase):
+    def test_back_to_back_lowers_win_chance(self):
+        elo = E.Elo(20, 50, b2b=40)
+        elo.update({"start": "2026-12-03T17:00:00Z", "home": "A", "away": "C", "home_score": 100, "away_score": 100,
+                    "final": True})
+        fresh = elo.home_win_prob("A", "B")
+        self.assertLess(elo.win_prob_on("A", "B", date(2026, 12, 4)), fresh)  # A played yesterday
+        self.assertAlmostEqual(elo.win_prob_on("A", "B", date(2026, 12, 5)), fresh)  # a day of rest
+        self.assertAlmostEqual(E.Elo(20, 50).win_prob_on("A", "B", DAY), 0.5715, places=3)
+
+    def test_game_day_is_eastern(self):
+        self.assertEqual(E.game_day("2026-12-05T00:30:00Z"), date(2026, 12, 4))  # 7:30 PM Eastern on the 4th
+
+    def test_back_to_back_lowers_predicted_total(self):
+        sc = SC.Scoring(0.1, b2b=0.05)
+        for g in scoring_season(50):
+            sc.update(g)
+        last = scoring_season(50)[-1]
+        day = E.game_day(last["start"]) + timedelta(days=1)
+        self.assertLess(sc.expected_on(last["home"], last["away"], day), sc.expected_total(last["home"], last["away"]))
+
+    def test_fatigue_survives_save_and_load(self):
+        elo = E.Elo(20, 50, b2b=30)
+        sc = SC.Scoring(0.1, b2b=0.02)
+        for g in season(10):
+            elo.update(g)
+            sc.update(g)
+        elo2 = E.Elo.from_json(elo.to_json(), 20, 50, 30)
+        sc2 = SC.Scoring.from_json(sc.to_json(), 0.1, 0.02)
+        self.assertEqual(elo2.fatigue.last_played, elo.fatigue.last_played)
+        self.assertEqual(sc2.fatigue.last_played, sc.fatigue.last_played)
+        self.assertEqual(E.saved_params(elo.to_json()), {"k": 20, "hfa": 50, "b2b": 30})
+
+
+class DisagreementTests(unittest.TestCase):
+    def setUp(self):
+        self.elo = E.Elo(20, 50)
+        self.sc = SC.Scoring(0.08)
+        for g in season(300):
+            self.elo.update(g)
+        for g in scoring_season():
+            self.sc.update(g)
+        patcher = mock.patch.object(picks, "MAX_DISAGREE", 0.15)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_big_disagreement_is_flagged_not_bet(self):
+        # The bot thinks Strong is a big favourite; the market calls it a coin flip. Probably news the bot lacks.
+        (p,) = picks.make_picks("nba", DAY, self.elo, [odds_event("Strong", "Weak", 2.00, 1.90)])
+        self.assertEqual(p["flag"], "disagree")
+        self.assertFalse(p["value"])
+        self.assertIn("🚩", picks.render_markdown(DAY, {"nba": [p]}))
+
+    def test_small_disagreement_still_bets(self):
+        # Even teams; the market leans 12 points less toward the home side than the bot. Close enough to trust.
+        market = self.elo.home_win_prob("Mid", "Mid Two") - 0.12
+        (p,) = picks.make_picks("nba", DAY, self.elo,
+                                [odds_event("Mid", "Mid Two", round(0.97 / market, 2), round(0.97 / (1 - market), 2))])
+        self.assertEqual(p["flag"], "")
+        self.assertTrue(p["value"])
+
+    def test_flagged_picks_stay_out_of_the_parlay(self):
+        ev = [odds_event("Strong", "Weak", 2.00, 1.90, total=(205.5, 1.91, 1.91)),
+              odds_event("Mid", "Mid Two", 1.9, 1.9, total=(210.5, 1.91, 1.91)),
+              odds_event("Low", "High", 1.9, 1.9, total=(210.5, 1.91, 1.91))]
+        rows = picks.make_picks("nba", DAY, self.elo, ev, scoring=self.sc)
+        flagged = {(r["home"], r["market"]) for r in rows if r["flag"]}
+        self.assertIn(("Strong", "moneyline"), flagged)
+        par = picks.build_parlay(rows)
+        self.assertIsNotNone(par)
+        for leg in par["legs"]:
+            self.assertNotIn((leg["home"], leg["market"]), flagged)
+
+
+class TuningTests(unittest.TestCase):
+    def tearDown(self):
+        for sport in ("nba", "nhl"):
+            config.tuned_path(sport).unlink(missing_ok=True)
+
+    def test_finds_back_to_back_effect_and_saves_it(self):
+        games = b2b_season()
+        result = tune.run("nba", today=date(2026, 6, 1), fetch=lambda *a: games)
+        p, rep = result["params"], result["report"]
+        self.assertTrue(rep["wins"]["adopted"])
+        self.assertGreater(p["b2b"], 0)
+        self.assertTrue(rep["totals"]["adopted"])
+        self.assertGreater(p["b2b_pts"], 0)
+        self.assertLess(abs(p["total_sd"] - 9 * 2 ** 0.5), 3)  # two scores, each with spread 9
+        self.assertEqual(config.sport_config("nba")["b2b"], p["b2b"])
+        self.assertIn("NBA", tune.describe(result))
+
+    def test_keeps_current_settings_without_a_real_improvement(self):
+        games = b2b_season(elo_penalty=0, pts_drop=0)
+        result = tune.tune_sport("nba", games)
+        # No tiredness in this data, so no back-to-back penalty should survive the check on recent games.
+        self.assertEqual((result["params"]["b2b"], result["params"]["b2b_pts"]), (0, 0))
+
+    def test_refuses_without_enough_history(self):
+        with self.assertRaises(ValueError):
+            tune.tune_sport("nba", season(50))
+
+    def test_new_settings_rebuild_saved_ratings(self):
+        calls = []
+
+        def fetch(sport, start, end):
+            calls.append(start)
+            return season(100)
+
+        elo, _ = picks.load_models("nhl", today=DAY, fetch=fetch)
+        self.assertEqual(len(calls), 1)
+        picks.load_models("nhl", today=DAY, fetch=fetch)
+        self.assertEqual(len(calls), 1)  # already up to date: nothing fetched
+        path = config.tuned_path("nhl")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('{"params": {"b2b": 25.0}}')
+        elo, _ = picks.load_models("nhl", today=DAY, fetch=fetch)
+        self.assertEqual(len(calls), 2)  # settings changed: rebuilt from scratch
+        self.assertEqual(elo.b2b, 25.0)
+        self.assertEqual(elo.games, 100)
 
 
 if __name__ == "__main__":

@@ -1,5 +1,6 @@
 """Schedules and final scores from ESPN's public scoreboard feed (no API key needed)."""
 import json
+import time
 from datetime import date, timedelta
 
 import requests
@@ -49,8 +50,15 @@ def fetch_day(sport, day, session=None):
     params = {"dates": f"{day:%Y%m%d}", "limit": 500}
     if sport in ("ncaaf", "ncaab"):
         params["groups"] = "80" if sport == "ncaaf" else "50"  # all Division I games
-    resp = http.get(BASE.format(path=SPORTS[sport]["espn"]), params=params, timeout=20)
-    resp.raise_for_status()
+    for attempt in range(4):  # ESPN occasionally drops a request; try again before giving up
+        try:
+            resp = http.get(BASE.format(path=SPORTS[sport]["espn"]), params=params, timeout=20)
+            resp.raise_for_status()
+            break
+        except requests.RequestException:
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
     games = parse_scoreboard(resp.json())
 
     if day < date.today() and all(g["final"] for g in games):

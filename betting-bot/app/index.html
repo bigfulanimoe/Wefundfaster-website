@@ -564,6 +564,7 @@ footer b { color: var(--muted); }
       b.append(row);
     }
     if (ml.value) b.append(valueNote(ml.value));
+    if (ml.flag) b.append(flagNote());
     return b;
   }
 
@@ -613,6 +614,7 @@ footer b { color: var(--muted); }
     }
     b.append(tiles);
     if (t.value) b.append(valueNote(t.value));
+    if (t.flag) b.append(flagNote());
     return b;
   }
 
@@ -644,6 +646,11 @@ footer b { color: var(--muted); }
     if (a < 22) eu.hidden = true;
     if (a > 78) eo.hidden = true;
     return g;
+  }
+
+  function flagNote() {
+    return el("div", "warn", "🚩 The bot and the odds disagree a lot here. That usually means news the bot can't see " +
+      "(an injury, a rested star, a goalie change), so the bot leaves this one out of value bets and the parlay.");
   }
 
   function valueNote(v) {

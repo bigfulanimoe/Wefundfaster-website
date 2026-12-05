@@ -40,7 +40,7 @@ def game_cards(picks):
                          "prob": None if r.get("home_prob") in ("", None) else round(1 - float(r["home_prob"]), 4),
                          "model": None if r.get("model_home_prob") in ("", None) else round(1 - float(r["model_home_prob"]), 4),
                          "market": None if r.get("market_home_prob") in ("", None) else round(1 - float(r["market_home_prob"]), 4)},
-                "value": value,
+                "value": value, "flag": r.get("flag", ""),
             }
         else:
             g["total"] = {
@@ -49,7 +49,7 @@ def game_cards(picks):
                 "detail": total_detail(r),
                 "over": {"odds": _american(r.get("over_price")), "prob": _num(r.get("over_prob"))},
                 "under": {"odds": _american(r.get("under_price")), "prob": _num(r.get("under_prob"))},
-                "value": value,
+                "value": value, "flag": r.get("flag", ""),
             }
     return sorted(games.values(), key=lambda g: (g["start"] or "", g["sport"], g["home"]))
 

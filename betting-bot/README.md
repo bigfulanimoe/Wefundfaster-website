@@ -23,10 +23,12 @@ makes money. So:
 ## How it works
 
 1. **Team ratings (Elo).** It downloads every final score from ESPN's public scoreboard (no key needed) for the
-   past season or so and builds Elo ratings, with home advantage, bigger updates for bigger wins, and a pull
-   back toward average between seasons. After the first run it fetches only new days.
+   past season or so and builds Elo ratings, with home advantage, bigger updates for bigger wins, a pull
+   back toward average between seasons, and a penalty for the second night of a back-to-back. After the first
+   run it fetches only new days.
 2. **Scoring ratings (over/unders).** From the same scores it rates how much each team scores and allows,
-   adjusted for the opponent and weighted toward recent games, and predicts each game's combined score.
+   adjusted for the opponent and weighted toward recent games, and predicts each game's combined score (a bit
+   lower when a team is on the second night of a back-to-back).
 3. **Market odds.** With an [Odds API](https://the-odds-api.com) key, it pulls moneylines and over/unders from
    all US sportsbooks and strips out the vig to get the market's fair chances. The price it quotes is your
    sportsbook's (`SPORTSBOT_BOOK`, default `fanduel`), so a value bet is one you can actually place.
@@ -34,6 +36,10 @@ makes money. So:
    weight because it's usually right.
 5. **Value bets.** A side is flagged when *probability × best decimal odds − 1* ≥ 3% (`SPORTSBOT_MIN_EV`).
    That can be the underdog even when the favourite is the predicted winner.
+   **Except** when the bot's own chance and the market's differ by more than 15 points
+   (`SPORTSBOT_MAX_DISAGREE`): then the pick gets a 🚩 and is left out of value bets and the parlay. A gap that
+   big usually means news the bot can't see (an injury, a resting star, a goalie change), not a mistake by the
+   sportsbook.
 6. **Stake.** Quarter-Kelly, capped at 3% of bankroll per bet.
 7. **Parlay.** The best team to win and the best over/under from a different game, favourites only (at least
    a 50% chance each). It shows the combined odds, what $10 pays and the chance both hit. Two legs at 60% each
@@ -78,6 +84,19 @@ makes today's, shows them on the run's summary page, and commits them to `bettin
 
 Each day's picks are then in the run summary and in `betting-bot/picks/`.
 
+## Tuning on past seasons
+
+`python -m sportsbot tune nba nhl nfl` downloads about two seasons of results and replays them, predicting every
+game before looking at its result, with many combinations of settings (how fast ratings move, home advantage,
+the back-to-back penalties, how much recent games count for totals). It chooses the best combination on the
+older games, then checks it on the most recent third, which played no part in choosing it. New settings are
+kept only if they also do better there; otherwise the current ones stay. It also measures how far real totals
+land from the bot's prediction, which sets how confident the over/under chances are.
+
+Results go in `data/tuned/<sport>.json` and the daily picks use them automatically (ratings are rebuilt once
+with the new settings). The **Tune the picks bot** workflow runs this on GitHub on the 2nd of each month, or by
+hand from the Actions tab. It uses ESPN only, so no Odds API requests.
+
 ## The picks app
 
 `app/index.html` is a phone-friendly page: today's parlay at the top, a dropdown to pick any of today's games
@@ -107,13 +126,15 @@ All are environment variables.
 | `SPORTSBOT_MAX_STAKE_PCT` | `0.03` | Largest stake as a share of bankroll |
 | `SPORTSBOT_BANKROLL` | `1000` | Bankroll in dollars |
 | `SPORTSBOT_TZ` | `America/New_York` | Which calendar day counts as "today" |
+| `SPORTSBOT_MAX_DISAGREE` | `0.15` | Skip value bets and parlay legs when bot and market differ by more than this |
 
-Elo settings for each sport (update speed, home advantage) are in `sportsbot/config.py`.
+Starting settings for each sport are in `sportsbot/config.py`; tuned ones in `data/tuned/` override them.
 
 ## Limits
 
-- It doesn't know about injuries, rest days, starting pitchers/goalies, trades or weather. Those are already in
-  the odds, which is one reason the market gets most of the weight.
+- It doesn't know about injuries, starting pitchers/goalies, trades or weather. Those are already in the odds,
+  which is one reason the market gets most of the weight, and why big disagreements are flagged instead of bet.
+  The only rest it knows about is back-to-backs.
 - Odds change. Check the live price before betting. If it has moved against you, the edge may be gone.
 - A ⚠ next to a team means it has no rating yet (e.g. a small college), so that pick is close to a guess.
 

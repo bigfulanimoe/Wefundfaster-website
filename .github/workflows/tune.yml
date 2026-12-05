@@ -1,0 +1,51 @@
+name: Tune the picks bot
+
+# Replays about two seasons of real results to choose each sport's settings (how fast ratings move, home
+# advantage, back-to-back tiredness, over/under spread). New settings are kept only if they also do better on
+# the most recent games, which weren't used to choose them. Results are saved in betting-bot/data/tuned/ and
+# the daily picks use them from the next run.
+
+on:
+  schedule:
+    - cron: "41 9 2 * *" # the 2nd of every month, 09:41 UTC
+  workflow_dispatch:
+    inputs:
+      sports:
+        description: "Sports to tune (space separated: nba nfl nhl mlb ncaaf ncaab)"
+        default: "nba nhl nfl"
+
+permissions:
+  contents: read
+
+concurrency: daily-picks # never at the same time as the daily picks, so their commits don't collide
+
+jobs:
+  tune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: betting-bot
+    env:
+      SPORTS: ${{ inputs.sports || vars.SPORTSBOT_SPORTS || 'nba nhl nfl' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -q tests.test_bot
+      - name: Tune on past seasons
+        run: |
+          python -m sportsbot tune $SPORTS | tee tune-report.md
+          cat tune-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the settings
+        run: |
+          git config user.name "sports-picks-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tuned
+          git diff --cached --quiet || git commit -m "Tuned settings $(date +%F)"
+          git pull --rebase
+          git push

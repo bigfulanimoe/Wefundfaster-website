@@ -1,0 +1,74 @@
+{
+ "sport": "nhl",
+ "tuned_on": "2026-12-05",
+ "games": 3023,
+ "tuning_games": 1411,
+ "check_games": 706,
+ "from": "2024-12-06",
+ "to": "2026-12-05",
+ "params": {
+  "k": 8,
+  "hfa": 35,
+  "b2b": 0.0,
+  "alpha": 0.03,
+  "b2b_pts": 0.04,
+  "total_sd": 2.31
+ },
+ "report": {
+  "wins": {
+   "before": {
+    "k": 8,
+    "hfa": 35,
+    "b2b": 0.0
+   },
+   "best": {
+    "k": 4.0,
+    "hfa": 17.5,
+    "b2b": 45.0
+   },
+   "chosen": {
+    "k": 8,
+    "hfa": 35,
+    "b2b": 0.0
+   },
+   "check_before": {
+    "log_loss": 0.66984,
+    "winners_right": 0.5694
+   },
+   "check_best": {
+    "log_loss": 0.66984,
+    "winners_right": 0.5694
+   },
+   "adopted": false
+  },
+  "totals": {
+   "before": {
+    "alpha": 0.06,
+    "b2b_pts": 0.0
+   },
+   "best": {
+    "alpha": 0.03,
+    "b2b_pts": 0.04
+   },
+   "chosen": {
+    "alpha": 0.03,
+    "b2b_pts": 0.04
+   },
+   "check_before": {
+    "avg_sq_miss": 5.653,
+    "avg_miss": 1.88,
+    "bias": -0.06
+   },
+   "check_best": {
+    "avg_sq_miss": 5.484,
+    "avg_miss": 1.85,
+    "bias": -0.02
+   },
+   "adopted": true
+  },
+  "total_sd": {
+   "before": 2.3,
+   "now": 2.31
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "sport": "nfl",
+ "tuned_on": "2026-12-05",
+ "games": 655,
+ "tuning_games": 306,
+ "check_games": 153,
+ "from": "2024-12-06",
+ "to": "2026-12-04",
+ "params": {
+  "k": 20.0,
+  "hfa": 24.0,
+  "b2b": 0.0,
+  "alpha": 0.12,
+  "b2b_pts": 0.0,
+  "total_sd": 14.04
+ },
+ "report": {
+  "wins": {
+   "before": {
+    "k": 20,
+    "hfa": 48,
+    "b2b": 0.0
+   },
+   "best": {
+    "k": 20.0,
+    "hfa": 24.0,
+    "b2b": 0.0
+   },
+   "chosen": {
+    "k": 20.0,
+    "hfa": 24.0,
+    "b2b": 0.0
+   },
+   "check_before": {
+    "log_loss": 0.59452,
+    "winners_right": 0.6842
+   },
+   "check_best": {
+    "log_loss": 0.58986,
+    "winners_right": 0.6711
+   },
+   "adopted": true
+  },
+  "totals": {
+   "before": {
+    "alpha": 0.12,
+    "b2b_pts": 0.0
+   },
+   "best": {
+    "alpha": 0.12,
+    "b2b_pts": 0.0
+   },
+   "chosen": {
+    "alpha": 0.12,
+    "b2b_pts": 0.0
+   },
+   "check_before": {
+    "avg_sq_miss": 187.737,
+    "avg_miss": 11.26,
+    "bias": 1.45
+   },
+   "check_best": {
+    "avg_sq_miss": 187.737,
+    "avg_miss": 11.26,
+    "bias": 1.45
+   },
+   "adopted": false
+  },
+  "total_sd": {
+   "before": 13.5,
+   "now": 14.04
+  }
+ }
+}

@@ -1,7 +1,9 @@
 """Command line: python -m sportsbot [picks|grade|record|ratings|tune] ..."""
 import argparse
+import json
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 
 from . import picks as P
 from . import app_data, news, tracker, tune
@@ -36,6 +38,38 @@ def cmd_picks(args):
     print()
     print(md)
     print(f"Saved to {out}")
+
+
+def cmd_latenews(_args):
+    """Late news check on the parlay and value-bet games, close to game time. No odds requests."""
+    path = PICKS_DIR / "latest.json"
+    if not path.exists():
+        print("No picks yet today.")
+        return 0
+    data = json.loads(path.read_text())
+    today = datetime.now(P.TZ).date().isoformat()
+    if data.get("date") != today:
+        print(f"The picks file is for {data.get('date')}, not today ({today}); nothing to check.")
+        return 0
+    now = datetime.now(timezone.utc)
+    results = news.late_check(data, now)
+    if not results:
+        print("Late news check: nothing to check (games started or no key), or it failed.")
+        return 0
+    app_data.write(path, data)
+    local = now.astimezone(ZoneInfo("America/New_York"))
+    lines = ["", f"## Late news check ({local:%-I:%M %p} Eastern)", ""]
+    for g in data["games"]:
+        info = g.get("late_news")
+        if info and info["checked"] == data["late_checked"]:
+            mark = "🚩" if info["status"] == "concern" else "✅" if info["status"] == "clear" else "•"
+            src = f" ([source]({info['sources'][0]}))" if info.get("sources") else ""
+            lines.append(f"- {mark} {g['away']} @ {g['home']}: {info['summary']}{src}")
+    md = PICKS_DIR / f"{today}.md"
+    if md.exists():
+        md.write_text(md.read_text() + "\n".join(lines) + "\n")
+    print("\n".join(lines))
+    return 0
 
 
 def cmd_grade(_args):
@@ -90,6 +124,9 @@ def main(argv=None):
     t.add_argument("sport", choices=list(SPORTS))
     t.add_argument("--top", type=int, default=40)
     t.set_defaults(fn=cmd_ratings)
+
+    n = sub.add_parser("latenews", help="re-check news on today's parlay and value-bet games close to game time")
+    n.set_defaults(fn=cmd_latenews)
 
     u = sub.add_parser("tune", help="tune each sport's settings on past seasons (saves data/tuned/<sport>.json)")
     u.add_argument("sports", nargs="*", default=["nba", "nhl", "nfl"], metavar="SPORT")

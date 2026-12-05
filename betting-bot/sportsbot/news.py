@@ -30,22 +30,30 @@ ATTEMPTS = [
 ]
 
 
-def news_path(day):
-    return PICKS_DIR / "news" / f"{day.isoformat()}.json"
+def news_path(day, late_at=None):
+    """Morning check: picks/news/<date>.json. Late checks: picks/news/<date>-late-<HHMM UTC>.json."""
+    suffix = f"-late-{late_at:%H%M}" if late_at else ""
+    return PICKS_DIR / "news" / f"{day.isoformat()}{suffix}.json"
 
 
 def game_key(row):
     return f"{row['sport']}|{row['away']}|{row['home']}"
 
 
-def _question(day, games):
+def _question(day, games, late=False):
     lines = [f"{i}. {g['away']} at {g['home']} ({g['sport'].upper()}, {day:%B %d, %Y})" for i, g in enumerate(games, 1)]
+    if late:
+        intro = ("These games start within the next few hours. For each one, search for the LATEST news from the "
+                 "last 12 hours: the most recent official injury report, players ruled out or downgraded, "
+                 "confirmed starting goalies (hockey), inactive lists (football), and late scratches.\n\n")
+    else:
+        intro = ("You are checking sports news for a betting model that only knows past scores. For each game "
+                 "below, search for news from the last 48 hours that the betting odds might not fully reflect or "
+                 "that a scores-only model would miss: injuries or illness to important players, star players "
+                 "resting or questionable, suspensions, a confirmed starting goalie (hockey) or quarterback "
+                 "(football) change, or a major trade.\n\n")
     return (
-        "You are checking sports news for a betting model that only knows past scores. For each game below, "
-        "search for news from the last 48 hours that the betting odds might not fully reflect or that a "
-        "scores-only model would miss: injuries or illness to important players, star players resting or "
-        "questionable, suspensions, a confirmed starting goalie (hockey) or quarterback (football) change, or "
-        "a major trade.\n\n" + "\n".join(lines) + "\n\n"
+        intro + "\n".join(lines) + "\n\n"
         "Reply with ONLY this JSON and nothing else:\n"
         '{"games": [{"n": 1, "concern": true, "summary": "one short sentence"}]}\n'
         'Use "concern": true only for significant news about an important player or the starting goalie or '
@@ -141,8 +149,10 @@ def parse_answer(text, n_games):
     return out
 
 
-def check(day, games, post=None):
-    """Check news for `games` (dicts with sport, home, away). One request; cached for the day.
+def check(day, games, post=None, late_at=None):
+    """Check news for `games` (dicts with sport, home, away). One request; the morning check is cached for the day.
+
+    late_at: the time of a late (close to game time) check. Late checks always ask again.
 
     Returns {game_key: {"status": "concern" | "clear" | "unknown", "summary": ..., "sources": [...]}},
     or {} when there's no key, no games, or Perplexity fails (the reason is printed).
@@ -150,16 +160,16 @@ def check(day, games, post=None):
     games = games[:MAX_GAMES]
     if not games:
         return {}
-    path = news_path(day)
+    path = news_path(day, late_at)
     keys = [game_key(g) for g in games]
-    if path.exists():
+    if path.exists() and not late_at:
         saved = json.loads(path.read_text())
         if all(k in saved.get("games", {}) for k in keys):  # already checked today: no second request
             return saved["games"]
     if not API_KEY and post is None:
         return {}
     try:
-        text, urls, form = ask(_question(day, games), post)
+        text, urls, form = ask(_question(day, games, late=bool(late_at)), post)
     except Exception as exc:  # the news check must never stop the picks
         print(f"News check skipped: {exc}")
         return {}
@@ -178,3 +188,44 @@ def check(day, games, post=None):
     path.write_text(json.dumps({"date": day.isoformat(), "checked": datetime.now(timezone.utc).isoformat(
         timespec="seconds"), "request_form": form, "answer": text, "games": result}, indent=1) + "\n")
     return result
+
+
+def late_check(data, now, post=None):
+    """Re-check news close to game time for the games you're most likely to bet: the parlay and value bets.
+
+    `data` is the app's latest.json. Uses no odds requests. Adds "late_news" to those games and parlay legs and
+    returns the late results ({} when nothing was checked).
+    """
+    targets = []
+    legs = (data.get("parlay") or {}).get("legs") or []
+    for leg in legs:
+        targets.append(leg)
+    for g in data.get("games") or []:
+        if (g.get("moneyline") or {}).get("value") or (g.get("total") or {}).get("value"):
+            targets.append(g)
+
+    def upcoming(g):
+        start = g.get("start")
+        if not start:
+            return False
+        when = datetime.fromisoformat(start.replace("Z", "+00:00"))
+        return (when - now).total_seconds() > 10 * 60  # skip games that have started or are about to
+
+    games, seen = [], set()
+    for g in targets:
+        k = game_key(g)
+        if k not in seen and upcoming(g):
+            seen.add(k)
+            games.append({"sport": g["sport"], "home": g["home"], "away": g["away"]})
+    if not games:
+        return {}
+    from datetime import date as _date
+    results = check(_date.fromisoformat(data["date"]), games, post=post, late_at=now)
+    stamp = now.isoformat(timespec="seconds")
+    for item in list(data.get("games") or []) + legs:
+        info = results.get(game_key(item))
+        if info:
+            item["late_news"] = {**info, "checked": stamp}
+    if results:
+        data["late_checked"] = stamp
+    return results

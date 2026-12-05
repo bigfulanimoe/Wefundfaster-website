@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T14:04:48+00:00",
+ "generated": "2026-12-05T14:34:47+00:00",
  "book": "FanDuel",
  "sports": [
   "nba",
@@ -41,15 +41,16 @@
     "detail": "line 5.5, bot predicts 5.6 goals: 0.1 over the line",
     "over": {
      "odds": "-130",
-     "prob": 0.5292
+     "prob": 0.5293
     },
     "under": {
      "odds": "+106",
-     "prob": 0.4708
+     "prob": 0.4707
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   },
   {
    "id": "nhl-florida-panthers-at-montreal-canadiens",
@@ -92,6 +93,15 @@
     },
     "value": null,
     "flag": ""
+   },
+   "news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+     "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf"
+    ]
    }
   },
   {
@@ -135,6 +145,15 @@
     },
     "value": null,
     "flag": ""
+   },
+   "news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+     "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf"
+    ]
    }
   },
   {
@@ -178,6 +197,15 @@
     },
     "value": null,
     "flag": ""
+   },
+   "news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+     "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf"
+    ]
    }
   },
   {
@@ -221,7 +249,8 @@
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   },
   {
    "id": "nhl-tampa-bay-lightning-at-ottawa-senators",
@@ -264,6 +293,15 @@
     },
     "value": null,
     "flag": ""
+   },
+   "news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+     "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf"
+    ]
    }
   },
   {
@@ -277,15 +315,15 @@
     "pick": "Carolina Hurricanes",
     "home": {
      "odds": "-294",
-     "prob": 0.7314,
+     "prob": 0.7316,
      "model": 0.7645,
-     "market": 0.7136
+     "market": 0.7138
     },
     "away": {
      "odds": "+235",
-     "prob": 0.2686,
+     "prob": 0.2684,
      "model": 0.2355,
-     "market": 0.2864
+     "market": 0.2862
     },
     "value": null,
     "flag": ""
@@ -299,15 +337,16 @@
     "detail": "line 6.5, bot predicts 6.6 goals: 0.1 over the line",
     "over": {
      "odds": "-112",
-     "prob": 0.514
+     "prob": 0.5142
     },
     "under": {
      "odds": "-108",
-     "prob": 0.486
+     "prob": 0.4858
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   },
   {
    "id": "nhl-colorado-avalanche-at-new-york-rangers",
@@ -320,15 +359,15 @@
     "pick": "Colorado Avalanche",
     "home": {
      "odds": "+120",
-     "prob": 0.4301,
+     "prob": 0.4299,
      "model": 0.4241,
-     "market": 0.4333
+     "market": 0.433
     },
     "away": {
      "odds": "-145",
-     "prob": 0.5699,
+     "prob": 0.5701,
      "model": 0.5759,
-     "market": 0.5667
+     "market": 0.567
     },
     "value": null,
     "flag": ""
@@ -350,7 +389,8 @@
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   },
   {
    "id": "nhl-winnipeg-jets-at-vegas-golden-knights",
@@ -363,15 +403,15 @@
     "pick": "Vegas Golden Knights",
     "home": {
      "odds": "-167",
-     "prob": 0.6072,
+     "prob": 0.6069,
      "model": 0.6345,
-     "market": 0.5925
+     "market": 0.5921
     },
     "away": {
      "odds": "+138",
-     "prob": 0.3928,
+     "prob": 0.3931,
      "model": 0.3655,
-     "market": 0.4075
+     "market": 0.4079
     },
     "value": null,
     "flag": ""
@@ -385,15 +425,16 @@
     "detail": "line 6.5, bot predicts 6.5 goals: right on the line",
     "over": {
      "odds": "+100",
-     "prob": 0.495
+     "prob": 0.4952
     },
     "under": {
      "odds": "-122",
-     "prob": 0.505
+     "prob": 0.5048
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   },
   {
    "id": "nba-boston-celtics-at-detroit-pistons",
@@ -406,15 +447,15 @@
     "pick": "Boston Celtics",
     "home": {
      "odds": "+168",
-     "prob": 0.4088,
+     "prob": 0.4094,
      "model": 0.5206,
-     "market": 0.3486
+     "market": 0.3496
     },
     "away": {
      "odds": "-200",
-     "prob": 0.5912,
+     "prob": 0.5906,
      "model": 0.4794,
-     "market": 0.6514
+     "market": 0.6504
     },
     "value": null,
     "flag": "disagree"
@@ -436,7 +477,8 @@
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   },
   {
    "id": "nhl-philadelphia-flyers-at-minnesota-wild",
@@ -449,15 +491,15 @@
     "pick": "Minnesota Wild",
     "home": {
      "odds": "-233",
-     "prob": 0.6759,
+     "prob": 0.6744,
      "model": 0.6965,
-     "market": 0.6648
+     "market": 0.6626
     },
     "away": {
      "odds": "+190",
-     "prob": 0.3241,
+     "prob": 0.3256,
      "model": 0.3035,
-     "market": 0.3352
+     "market": 0.3374
     },
     "value": null,
     "flag": ""
@@ -479,7 +521,8 @@
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   },
   {
    "id": "nba-memphis-grizzlies-at-portland-trail-blazers",
@@ -492,15 +535,15 @@
     "pick": "Portland Trail Blazers",
     "home": {
      "odds": "-172",
-     "prob": 0.6368,
+     "prob": 0.637,
      "model": 0.6816,
-     "market": 0.6127
+     "market": 0.6129
     },
     "away": {
      "odds": "+144",
-     "prob": 0.3632,
+     "prob": 0.363,
      "model": 0.3184,
-     "market": 0.3873
+     "market": 0.3871
     },
     "value": null,
     "flag": ""
@@ -522,6 +565,15 @@
     },
     "value": null,
     "flag": ""
+   },
+   "news": {
+    "status": "concern",
+    "summary": "Damian Lillard is out, while Jrue Holiday and Robert Williams III are questionable; Memphis also has several players out.",
+    "sources": [
+     "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+     "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf"
+    ]
    }
   },
   {
@@ -565,7 +617,8 @@
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   },
   {
    "id": "nhl-dallas-stars-at-vancouver-canucks",
@@ -578,22 +631,22 @@
     "pick": "Dallas Stars",
     "home": {
      "odds": "+290",
-     "prob": 0.2668,
+     "prob": 0.2655,
      "model": 0.3017,
-     "market": 0.248
+     "market": 0.246
     },
     "away": {
      "odds": "-370",
-     "prob": 0.7332,
+     "prob": 0.7345,
      "model": 0.6983,
-     "market": 0.752
+     "market": 0.754
     },
     "value": {
      "side": "Vancouver Canucks",
-     "prob": 0.2668,
+     "prob": 0.2655,
      "odds": "+290",
-     "ev": 0.0405,
-     "stake": 3.49,
+     "ev": 0.0353,
+     "stake": 3.05,
      "desc": "Vancouver Canucks to win"
     },
     "flag": ""
@@ -615,29 +668,32 @@
     },
     "value": null,
     "flag": ""
-   }
+   },
+   "news": null
   }
  ],
  "parlay": {
-  "odds": "+192",
-  "decimal": 2.923,
-  "prob": 0.3461,
-  "ev": 0.0117,
-  "pays_on_10": 29.23,
+  "odds": "+226",
+  "decimal": 3.256,
+  "prob": 0.3044,
+  "ev": -0.009,
+  "pays_on_10": 32.56,
   "legs": [
    {
-    "sport": "nba",
-    "desc": "Portland Trail Blazers to win",
+    "sport": "nhl",
+    "desc": "Nashville Predators to win",
     "detail": "",
-    "odds": "-172",
-    "prob": 0.6368,
-    "game": "Memphis Grizzlies at Portland Trail Blazers",
+    "odds": "-132",
+    "prob": 0.56,
+    "game": "Columbus Blue Jackets at Nashville Predators",
     "market": "moneyline",
-    "side": "Portland Trail Blazers",
+    "side": "Nashville Predators",
     "line": null,
-    "home": "Portland Trail Blazers",
-    "away": "Memphis Grizzlies",
-    "start": "2026-12-06T03:10:00Z"
+    "home": "Nashville Predators",
+    "away": "Columbus Blue Jackets",
+    "start": "2026-12-05T19:10:00Z",
+    "news": "clear",
+    "news_summary": "No major news found."
    },
    {
     "sport": "nhl",
@@ -651,7 +707,9 @@
     "line": 5.5,
     "home": "Ottawa Senators",
     "away": "Tampa Bay Lightning",
-    "start": "2026-12-06T00:00:00Z"
+    "start": "2026-12-06T00:00:00Z",
+    "news": "clear",
+    "news_summary": "No major news found."
    }
   ]
  },

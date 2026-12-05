@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-05",
+ "checked": "2026-12-05T14:34:47+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Damian Lillard is out, while Jrue Holiday and Robert Williams III are questionable; Memphis also has several players out.\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\"}]}",
+ "games": {
+  "nba|Memphis Grizzlies|Portland Trail Blazers": {
+   "status": "concern",
+   "summary": "Damian Lillard is out, while Jrue Holiday and Robert Williams III are questionable; Memphis also has several players out.",
+   "sources": [
+    "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+    "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf",
+    "https://ca.sports.yahoo.com/news/grizzlies-rule-cameron-boozer-jerami-014832987.html",
+    "https://950kjr.iheart.com/content/2026-12-05-grizzlies-vs-trail-blazers-injury-report-dec-5/",
+    "https://www.blazersedge.com/trail-blazers-injury-report/119352/portland-trail-blazers-memphis-grizzlies-injury-report-nba-cup-quarterfinals-damian-lillard-jrue-holiday",
+    "https://sports.yahoo.com/nba/articles/grizzlies-down-6-players-nba-031023206.html",
+    "https://www.fubo.tv/news/sports/memphis-grizzlies-at-portland-trail-blazers-where-to-watch-stream-info-tv-channel-and-live-updates-december-05-2026/"
+   ]
+  },
+  "nhl|Columbus Blue Jackets|Nashville Predators": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+    "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf",
+    "https://ca.sports.yahoo.com/news/grizzlies-rule-cameron-boozer-jerami-014832987.html",
+    "https://950kjr.iheart.com/content/2026-12-05-grizzlies-vs-trail-blazers-injury-report-dec-5/",
+    "https://www.blazersedge.com/trail-blazers-injury-report/119352/portland-trail-blazers-memphis-grizzlies-injury-report-nba-cup-quarterfinals-damian-lillard-jrue-holiday",
+    "https://sports.yahoo.com/nba/articles/grizzlies-down-6-players-nba-031023206.html",
+    "https://www.fubo.tv/news/sports/memphis-grizzlies-at-portland-trail-blazers-where-to-watch-stream-info-tv-channel-and-live-updates-december-05-2026/"
+   ]
+  },
+  "nhl|Florida Panthers|Montreal Canadiens": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+    "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf",
+    "https://ca.sports.yahoo.com/news/grizzlies-rule-cameron-boozer-jerami-014832987.html",
+    "https://950kjr.iheart.com/content/2026-12-05-grizzlies-vs-trail-blazers-injury-report-dec-5/",
+    "https://www.blazersedge.com/trail-blazers-injury-report/119352/portland-trail-blazers-memphis-grizzlies-injury-report-nba-cup-quarterfinals-damian-lillard-jrue-holiday",
+    "https://sports.yahoo.com/nba/articles/grizzlies-down-6-players-nba-031023206.html",
+    "https://www.fubo.tv/news/sports/memphis-grizzlies-at-portland-trail-blazers-where-to-watch-stream-info-tv-channel-and-live-updates-december-05-2026/"
+   ]
+  },
+  "nhl|Tampa Bay Lightning|Ottawa Senators": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+    "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf",
+    "https://ca.sports.yahoo.com/news/grizzlies-rule-cameron-boozer-jerami-014832987.html",
+    "https://950kjr.iheart.com/content/2026-12-05-grizzlies-vs-trail-blazers-injury-report-dec-5/",
+    "https://www.blazersedge.com/trail-blazers-injury-report/119352/portland-trail-blazers-memphis-grizzlies-injury-report-nba-cup-quarterfinals-damian-lillard-jrue-holiday",
+    "https://sports.yahoo.com/nba/articles/grizzlies-down-6-players-nba-031023206.html",
+    "https://www.fubo.tv/news/sports/memphis-grizzlies-at-portland-trail-blazers-where-to-watch-stream-info-tv-channel-and-live-updates-december-05-2026/"
+   ]
+  },
+  "nhl|New Jersey Devils|Pittsburgh Penguins": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://sports.yahoo.com/nba/articles/grizzlies-vs-trail-blazers-injury-070336810.html",
+    "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf",
+    "https://ca.sports.yahoo.com/news/grizzlies-rule-cameron-boozer-jerami-014832987.html",
+    "https://950kjr.iheart.com/content/2026-12-05-grizzlies-vs-trail-blazers-injury-report-dec-5/",
+    "https://www.blazersedge.com/trail-blazers-injury-report/119352/portland-trail-blazers-memphis-grizzlies-injury-report-nba-cup-quarterfinals-damian-lillard-jrue-holiday",
+    "https://sports.yahoo.com/nba/articles/grizzlies-down-6-players-nba-031023206.html",
+    "https://www.fubo.tv/news/sports/memphis-grizzlies-at-portland-trail-blazers-where-to-watch-stream-info-tv-channel-and-live-updates-december-05-2026/"
+   ]
+  }
+ }
+}

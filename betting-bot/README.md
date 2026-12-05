@@ -78,6 +78,20 @@ makes today's, shows them on the run's summary page, and commits them to `bettin
 
 Each day's picks are then in the run summary and in `betting-bot/picks/`.
 
+## The picks app
+
+`app/index.html` is a phone-friendly page: today's parlay at the top, a dropdown to pick any of today's games
+and see FanDuel's moneyline and over/under for it (with the bot's chances, predicted total and how far it is
+from the line), a list of every game, and the bot's record. It reads `picks/latest.json`, which the bot writes
+on every run.
+
+The daily workflow publishes it to GitHub Pages after each run. Turn Pages on once: repository
+**Settings → Pages → Build and deployment → Source: GitHub Actions**. The app's address is then shown on that
+page, usually `https://<owner>.github.io/<repo>/`. On an iPhone, open it in Safari, tap Share, then
+**Add to Home Screen** to get an app icon. The repository is public, so so is the page.
+
+To preview it on your computer: `cd betting-bot && cp picks/latest.json app/ && python -m http.server -d app`.
+
 ## Settings
 
 All are environment variables.

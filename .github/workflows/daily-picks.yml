@@ -10,13 +10,15 @@ on:
         default: "nba nhl nfl"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency: daily-picks
 
 jobs:
   picks:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     defaults:
       run:
         working-directory: betting-bot
@@ -47,3 +49,31 @@ jobs:
           git add picks data/ratings
           git diff --cached --quiet || git commit -m "Picks for $(TZ=America/New_York date +%F)"
           git push
+
+  # Publishes the picks app (betting-bot/app) with today's data to GitHub Pages.
+  # Needs Pages turned on once: Settings -> Pages -> Source: "GitHub Actions".
+  app:
+    needs: picks
+    runs-on: ubuntu-latest
+    continue-on-error: true # until Pages is turned on, this step fails without marking the picks run as failed
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # includes the picks commit just pushed
+      - name: Build the app folder
+        run: |
+          mkdir -p _site
+          cp betting-bot/app/index.html _site/
+          cp betting-bot/picks/latest.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

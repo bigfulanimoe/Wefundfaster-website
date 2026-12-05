@@ -4,7 +4,7 @@ import sys
 from datetime import date, datetime
 
 from . import picks as P
-from . import tracker
+from . import app_data, tracker
 from .config import ODDS_API_KEY, PICKS_DIR, SPORTS
 
 
@@ -28,6 +28,7 @@ def cmd_picks(args):
     out = PICKS_DIR / f"{day.isoformat()}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(md)
+    app_data.write(PICKS_DIR / "latest.json", app_data.build(day, by_sport, parlay, tracker.record()))
     print()
     print(md)
     print(f"Saved to {out}")

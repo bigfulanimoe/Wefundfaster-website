@@ -191,6 +191,11 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
             prob=round(p_home if side_home else 1 - p_home, 4),
             model_prob=round(p_home_model if side_home else 1 - p_home_model, 4),
             market_prob="" if mkt is None else round(p_home_mkt if side_home else 1 - p_home_mkt, 4),
+            # Both sides, for the app.
+            home_prob=round(p_home, 4), model_home_prob=round(p_home_model, 4),
+            market_home_prob="" if mkt is None else round(p_home_mkt, 4),
+            home_price=(mkt["home_best"][0] or "") if mkt else "",
+            away_price=(mkt["away_best"][0] or "") if mkt else "",
         )
         if mkt:
             _value_check(row, [(home, p_home, *mkt["home_best"]), (away, 1 - p_home, *mkt["away_best"])])
@@ -211,6 +216,9 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
                 prob=round(p_over if lean_over else p_under, 4),
                 model_prob=round((over_prob if lean_over else under_prob)(expected, line, sd), 4),
                 market_prob=round(tot["over_prob"] if lean_over else tot["under_prob"], 4),
+                # Both sides, for the app.
+                over_prob=round(p_over, 4), under_prob=round(p_under, 4),
+                over_price=tot["over_price"][0] or "", under_price=tot["under_price"][0] or "",
             )
             _value_check(row, [("Over", p_over, *tot["over_price"]), ("Under", p_under, *tot["under_price"])])
             picks.append(row)

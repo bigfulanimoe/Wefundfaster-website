@@ -51,7 +51,11 @@ Files:
 - `sportsbot/tracker.py`: saves, grades and summarizes the record.
 - `sportsbot/__main__.py`: command line (`python -m sportsbot picks|grade|record|ratings`).
 - `tests/test_bot.py`: tests. Run with `cd betting-bot && python -m unittest -v tests.test_bot`.
-- Daily output: `betting-bot/picks/YYYY-MM-DD.md`.
+- Daily output: `betting-bot/picks/YYYY-MM-DD.md`, and `betting-bot/picks/latest.json` for the app.
+- `sportsbot/app_data.py`: builds `latest.json` (one entry per game: moneyline and over/under side by side).
+- `app/index.html`: the picks app, a single self-contained page (no build step) that reads `latest.json`. It has
+  a game dropdown, the parlay, every game, and the record. The owner cares how it looks: keep it polished and
+  mobile-first. The workflow's `app` job publishes it to GitHub Pages.
 
 Automation: `.github/workflows/daily-picks.yml` runs every day at 15:17 UTC (about 10:15 AM Eastern), and can
 also be run by hand from the Actions tab. It runs the tests, grades yesterday, makes today's picks, writes

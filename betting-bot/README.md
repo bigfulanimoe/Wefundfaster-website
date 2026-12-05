@@ -47,6 +47,11 @@ makes money. So:
 8. **Grading.** Next day, each pick is marked win/loss/push from ESPN's final scores, value bets get a profit
    figure, and the parlay is graded at $10. Picks are in `picks/history.csv`, parlays in `picks/parlays.csv`.
 
+9. **News check (optional).** With a Perplexity key, once a day it asks Perplexity (a search AI) about
+   injuries, resting stars, goalie or quarterback changes for the ~6 games the parlay is most likely to use.
+   A game with worrying news is left out of the parlay, and the app shows what was found with source links.
+   One request a day; if it fails, the picks still go out. Results are saved in `picks/news/`.
+
 Without an odds key, it still predicts winners from the ratings alone, but it can't find value bets.
 
 ## Setup (your computer)
@@ -118,6 +123,8 @@ All are environment variables.
 | Variable | Default | Meaning |
 |---|---|---|
 | `ODDS_API_KEY` | – | Odds API key. Without it: winners only, no value bets |
+| `PERPLEXITY_API_KEY` | – | Perplexity key for the daily news check. Without it: no news check |
+| `SPORTSBOT_NEWS_GAMES` | `6` | How many games the daily news check covers |
 | `SPORTSBOT_BOOK` | `fanduel` | Sportsbook whose prices are used (`draftkings`, `betmgm`, ... or `any` for the best price anywhere) |
 | `SPORTSBOT_MARKETS` | `h2h,totals` | Bet types: `h2h` = moneyline, `totals` = over/under |
 | `SPORTSBOT_MODEL_WEIGHT` | `0.35` | Weight on the model vs. the market (0–1) |

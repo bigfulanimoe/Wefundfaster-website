@@ -230,6 +230,15 @@ section { margin-bottom: 18px; }
 .value svg { flex: none; margin-top: 1px; }
 .none { color: var(--muted); font-size: 13.5px; padding: 10px 0 2px; }
 .warn { color: var(--amber); font-size: 12.5px; margin-top: 12px; }
+.leg-news { color: var(--green); font-size: 12px; margin-top: 3px; }
+.news { margin-top: 14px; padding: 12px 14px; border-radius: 14px; font-size: 13px; line-height: 1.45;
+  background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+.news b { display: block; margin-bottom: 3px; }
+.news.concern { border-color: rgba(255,92,138,.45); background: rgba(255,92,138,.08); }
+.news.concern b { color: var(--pink); }
+.news.clear b { color: var(--green); }
+.news-src { display: flex; gap: 12px; margin-top: 6px; }
+.news-src a { color: var(--blue); font-size: 12px; }
 
 /* Board */
 .board { display: grid; gap: 8px; }
@@ -408,6 +417,7 @@ footer b { color: var(--muted); }
       mid.append(el("div", "leg-title", leg.desc.replace(/ \(.*\)$/, "")));
       mid.append(el("div", "leg-meta", (SPORT[leg.sport] || leg.sport.toUpperCase()) + " · " + leg.game));
       if (leg.detail) mid.append(el("div", "leg-meta", "Bot predicts " + leg.detail.split("predicts ")[1]));
+      if (leg.news === "clear") mid.append(el("div", "leg-news", "✅ News checked: " + leg.news_summary));
       const right = el("div", "leg-odds");
       right.append(el("span", "num", leg.odds));
       right.append(el("small", null, pct(leg.prob) + " chance"));
@@ -528,6 +538,7 @@ footer b { color: var(--muted); }
 
     sec.append(moneylineBlock(g));
     sec.append(totalBlock(g));
+    if (g.news) sec.append(newsNote(g.news));
     if (!g.rated) sec.append(el("div", "warn", "⚠ One of these teams has no rating yet, so the bot is mostly guessing on this game."));
     return sec;
   }
@@ -646,6 +657,23 @@ footer b { color: var(--muted); }
     if (a < 22) eu.hidden = true;
     if (a > 78) eo.hidden = true;
     return g;
+  }
+
+  function newsNote(n) {
+    const box = el("div", "news " + n.status);
+    const head = n.status === "concern" ? "📰 News worth knowing — left out of the parlay" :
+      n.status === "clear" ? "✅ News checked" : "News check";
+    box.append(el("b", null, head), el("div", null, n.summary));
+    if (n.sources && n.sources.length) {
+      const src = el("div", "news-src");
+      n.sources.forEach((u, i) => {
+        const a = el("a", null, "Source " + (i + 1));
+        a.href = u; a.target = "_blank"; a.rel = "noopener";
+        src.append(a);
+      });
+      box.append(src);
+    }
+    return box;
   }
 
   function flagNote() {

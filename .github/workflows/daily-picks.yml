@@ -24,6 +24,7 @@ jobs:
         working-directory: betting-bot
     env:
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }} # optional: daily news check on the parlay games
       SPORTSBOT_BANKROLL: ${{ vars.SPORTSBOT_BANKROLL || '1000' }}
       SPORTSBOT_BOOK: ${{ vars.SPORTSBOT_BOOK || 'fanduel' }}
       SPORTSBOT_MARKETS: ${{ vars.SPORTSBOT_MARKETS || 'h2h,totals' }}

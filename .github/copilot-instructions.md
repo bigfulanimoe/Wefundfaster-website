@@ -47,6 +47,10 @@ How it works:
    them only if they also beat the current settings on the most recent games. Saved to
    `betting-bot/data/tuned/<sport>.json`, read via `config.sport_config()`. Saved ratings record the settings they
    were built with and are rebuilt when those change. Workflow: `.github/workflows/tune.yml` (monthly + by hand).
+9. **News check.** `sportsbot/news.py`: one Perplexity Agent API request a day (secret `PERPLEXITY_API_KEY`,
+   optional) about the ~6 likeliest parlay games. Games with worrying news (`news` = `concern`) are kept out of
+   the parlay; results cached in `betting-bot/picks/news/<date>.json`. Never let it fail the picks run. The
+   owner chose this instead of the Replit bot (Replit charges for everything), and doesn't want Telegram.
 
 Files:
 - `sportsbot/config.py`: settings for each sport and the defaults.
@@ -70,6 +74,7 @@ also be run by hand from the Actions tab. It runs the tests, grades yesterday, m
 them to the run summary, and commits `betting-bot/picks/` and `betting-bot/data/ratings/`.
 
 Settings, as GitHub repository secrets and variables:
+- Secret `PERPLEXITY_API_KEY` (optional, for the news check; about one request a day).
 - Secret `ODDS_API_KEY` (required for odds and value bets). The free plan allows 500 requests a month, and
   this bot uses two per sport per day (moneyline + over/under). The owner shares the key with another bot, so mind the total.
 - Variable `SPORTSBOT_SPORTS` (default `nba nhl nfl`). Choices: `nba nfl nhl mlb ncaaf ncaab`.

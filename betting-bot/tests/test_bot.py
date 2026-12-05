@@ -16,7 +16,9 @@ from unittest import mock  # noqa: E402
 
 from sportsbot import config  # noqa: E402
 from sportsbot import elo as E  # noqa: E402
-from sportsbot import espn, odds, picks, tracker, tune  # noqa: E402
+import json  # noqa: E402
+
+from sportsbot import app_data, espn, news, odds, picks, tracker, tune  # noqa: E402
 from sportsbot import scoring as SC  # noqa: E402
 
 DAY = date(2026, 12, 4)
@@ -519,6 +521,100 @@ class TuningTests(unittest.TestCase):
         self.assertEqual(len(calls), 2)  # settings changed: rebuilt from scratch
         self.assertEqual(elo.b2b, 25.0)
         self.assertEqual(elo.games, 100)
+
+
+class FakeResponse:
+    def __init__(self, status, data=None):
+        self.status_code, self._data = status, data or {}
+        self.ok = 200 <= status < 300
+        self.text = json.dumps(self._data)
+
+    def json(self):
+        return self._data
+
+
+def responses_reply(games):
+    """A Responses-style answer: JSON text in output[].content[], with a cited link."""
+    text = json.dumps({"games": games})
+    return {"output": [{"type": "search_results", "results": [{"url": "https://example.com/injury"}]},
+                       {"type": "message", "content": [{"type": "output_text", "text": "Here you go: " + text,
+                                                        "annotations": [{"url": "https://example.com/b"}]}]}]}
+
+
+class NewsTests(unittest.TestCase):
+    def setUp(self):
+        self.elo = E.Elo(20, 50)
+        self.sc = SC.Scoring(0.08)
+        for g in season(300):
+            self.elo.update(g)
+        for g in scoring_season():
+            self.sc.update(g)
+        self.day = DAY + timedelta(days=30)  # its own day, so the news cache doesn't leak between tests
+        self.addCleanup(lambda: news.news_path(self.day).unlink(missing_ok=True))
+        ev = [odds_event("Strong", "Weak", 1.60, 2.40, when="2027-01-04T00:30:00Z", total=(205.5, 1.91, 1.91)),
+              odds_event("Low", "Mid", 1.9, 1.9, when="2027-01-04T00:30:00Z", total=(215.5, 1.91, 1.91)),
+              odds_event("High", "Mid Two", 1.8, 2.0, when="2027-01-04T00:30:00Z", total=(225.5, 1.91, 1.91))]
+        self.rows = picks.make_picks("nba", self.day, self.elo, ev, scoring=self.sc)
+
+    def test_tries_request_forms_until_one_works(self):
+        sent = []
+
+        def post(path, body):
+            sent.append((path, body))
+            return FakeResponse(400) if len(sent) < 3 else FakeResponse(200, responses_reply(
+                [{"n": 1, "concern": False, "summary": "No major news found."}]))
+
+        text, urls, _ = news.ask("q", post)
+        self.assertEqual(len(sent), 3)
+        self.assertIn('"concern": false', text)
+        self.assertEqual(urls, ["https://example.com/injury", "https://example.com/b"])
+        self.assertTrue(all(b["tools"][0]["type"] == "web_search" for _, b in sent))
+
+    def test_game_with_bad_news_is_kept_out_of_the_parlay(self):
+        before = picks.build_parlay(self.rows)
+        bad = next(leg for leg in before["legs"] if leg["market"] == "moneyline")
+        cands = picks.parlay_candidates(self.rows)
+        self.assertLessEqual(len(cands), 6)
+        answers = [{"n": i, "concern": (g["home"] == bad["home"]),
+                    "summary": "Star guard ruled out [1]." if g["home"] == bad["home"] else "No major news found."}
+                   for i, g in enumerate(cands, 1)]
+        found = news.check(self.day, cands, post=lambda p, b: FakeResponse(200, responses_reply(answers)))
+        picks.apply_news(self.rows, found)
+        after = picks.build_parlay(self.rows)
+        self.assertNotIn(bad["home"], [leg["home"] for leg in after["legs"]])
+        self.assertTrue(all(leg["news"] == "clear" for leg in after["legs"]))
+        md = picks.render_markdown(self.day, {"nba": self.rows}, after)
+        self.assertIn("Star guard ruled out.", md)  # citation marker removed
+        self.assertIn("✅ News check", md)
+        data = app_data.build(self.day, {"nba": self.rows}, after, tracker.record())
+        flagged = [g for g in data["games"] if g["news"] and g["news"]["status"] == "concern"]
+        self.assertEqual([g["home"] for g in flagged], [bad["home"]])
+
+    def test_one_request_a_day(self):
+        cands = picks.parlay_candidates(self.rows)
+        calls = []
+
+        def post(path, body):
+            calls.append(path)
+            return FakeResponse(200, responses_reply([{"n": 1, "concern": False, "summary": "Nothing."}]))
+
+        first = news.check(self.day, cands, post=post)
+        second = news.check(self.day, cands, post=post)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(first, second)
+        self.assertEqual(sum(v["status"] == "unknown" for v in first.values()), len(cands) - 1)
+
+    def test_failure_never_stops_the_picks(self):
+        cands = picks.parlay_candidates(self.rows)
+        self.assertEqual(news.check(self.day, cands, post=lambda p, b: FakeResponse(401, {"error": "bad key"})), {})
+        self.assertEqual(news.check(self.day, cands, post=lambda p, b: FakeResponse(200, {"output": []}))
+                         [news.game_key(cands[0])]["status"], "unknown")
+
+    def test_no_key_means_no_request(self):
+        news.news_path(self.day).unlink(missing_ok=True)
+        with mock.patch.object(news, "API_KEY", ""), mock.patch.object(news, "_post") as post:
+            self.assertEqual(news.check(self.day, picks.parlay_candidates(self.rows)), {})
+            post.assert_not_called()
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T07:22:53+00:00",
+ "generated": "2026-12-05T07:24:42+00:00",
  "book": "FanDuel",
  "sports": [
   "nba",
@@ -430,11 +430,11 @@
     "detail": "line 206.5, bot predicts 206.1 points: 0.4 under the line",
     "over": {
      "odds": "-106",
-     "prob": 0.4957
+     "prob": 0.4954
     },
     "under": {
      "odds": "-114",
-     "prob": 0.5043
+     "prob": 0.5046
     },
     "value": null
    }
@@ -491,22 +491,22 @@
     "pick": "Portland Trail Blazers",
     "home": {
      "odds": "-164",
-     "prob": 0.6478,
+     "prob": 0.6486,
      "model": 0.7242,
-     "market": 0.6067
+     "market": 0.6079
     },
     "away": {
      "odds": "+138",
-     "prob": 0.3522,
+     "prob": 0.3514,
      "model": 0.2758,
-     "market": 0.3933
+     "market": 0.3921
     },
     "value": {
      "side": "Portland Trail Blazers",
-     "prob": 0.6478,
+     "prob": 0.6486,
      "odds": "-164",
-     "ev": 0.043,
-     "stake": 17.62,
+     "ev": 0.0443,
+     "stake": 18.15,
      "desc": "Portland Trail Blazers to win"
     }
    },
@@ -519,11 +519,11 @@
     "detail": "line 224.5, bot predicts 221.9 points: 2.6 under the line",
     "over": {
      "odds": "-106",
-     "prob": 0.4763
+     "prob": 0.4772
     },
     "under": {
      "odds": "-114",
-     "prob": 0.5237
+     "prob": 0.5228
     },
     "value": null
    }
@@ -621,8 +621,8 @@
  "parlay": {
   "odds": "+203",
   "decimal": 3.0268,
-  "prob": 0.3595,
-  "ev": 0.0882,
+  "prob": 0.36,
+  "ev": 0.0896,
   "pays_on_10": 30.27,
   "legs": [
    {
@@ -630,7 +630,7 @@
     "desc": "Portland Trail Blazers to win",
     "detail": "",
     "odds": "-164",
-    "prob": 0.6478,
+    "prob": 0.6486,
     "game": "Memphis Grizzlies at Portland Trail Blazers"
    },
    {

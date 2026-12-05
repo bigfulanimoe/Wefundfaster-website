@@ -28,10 +28,16 @@ SPORTS = {
               "history_days": 400, "total_sd": 16.0, "alpha": 0.10},
 }
 
-# The sportsbook you bet at. Its prices are used for every pick; the other books are only used to work out
-# the market's fair odds. Use the Odds API's bookmaker key (fanduel, draftkings, betmgm, ...), or "any" for the
-# best price at any US book.
-BOOK = os.environ.get("SPORTSBOT_BOOK", "fanduel").strip().lower()
+# The sportsbooks you bet at, comma separated, main one first. Every pick uses the best price among them (line
+# shopping); the other books are only used to work out the market's fair odds. Use the Odds API's bookmaker keys
+# (fanduel, draftkings, betmgm, ...), or "any" for the best price at any US book.
+BOOK = os.environ.get("SPORTSBOT_BOOK", "fanduel,draftkings").strip().lower().replace(" ", "")
+BOOK_NAMES = {"fanduel": "FanDuel", "draftkings": "DraftKings", "betmgm": "BetMGM", "williamhill_us": "Caesars",
+              "espnbet": "ESPN BET", "betrivers": "BetRivers", "fanatics": "Fanatics", "any": "Best available"}
+
+
+def book_name(key):
+    return BOOK_NAMES.get(key, key.title())
 # Bet types to fetch: h2h = moneyline (who wins), totals = over/under. Each one costs one Odds API request.
 MARKETS = os.environ.get("SPORTSBOT_MARKETS", "h2h,totals")
 

@@ -231,6 +231,16 @@ section { margin-bottom: 18px; }
 .none { color: var(--muted); font-size: 13.5px; padding: 10px 0 2px; }
 .warn { color: var(--amber); font-size: 12.5px; margin-top: 12px; }
 .leg-news { color: var(--green); font-size: 12px; margin-top: 3px; }
+.books { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.book-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px; border-radius: 999px;
+  font-size: 12px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); color: var(--muted); }
+.book-chip b { color: #fff; font-weight: 600; }
+.book-chip.best { border-color: rgba(67,227,164,.55); background: rgba(67,227,164,.10); }
+.book-chip.best b { color: var(--green); }
+.book-chip .better { color: var(--green); font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+.book-chip.off { opacity: .7; }
+.place-at { margin-top: 12px; font-size: 13.5px; color: var(--muted); }
+.place-at b { color: var(--amber); }
 .leg-late { color: var(--pink); font-size: 12.5px; font-weight: 600; margin-top: 4px; }
 .news { margin-top: 14px; padding: 12px 14px; border-radius: 14px; font-size: 13px; line-height: 1.45;
   background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
@@ -306,7 +316,7 @@ footer b { color: var(--muted); }
   </main>
 
   <footer>
-    Picks are predictions, not guarantees. Odds move, so check the price on FanDuel before you bet.<br>
+    Picks are predictions, not guarantees. Odds move, so check the price in your sportsbook app before you bet.<br>
     Only bet what you can afford to lose. Need help? Call or text <b>1-800-GAMBLER</b>.
   </footer>
 </div>
@@ -447,6 +457,15 @@ footer b { color: var(--muted); }
     left.append(pays);
     pay.append(left, ring(p.prob));
     inner.append(pay);
+    if (p.book) {
+      const where = el("div", "place-at");
+      where.append(document.createTextNode("Place it at "), el("b", null, p.book));
+      if (p.other_books && p.other_books.length) {
+        where.append(document.createTextNode(" — pays more than " +
+          p.other_books.map((o) => `${o.book} (${o.odds}, $${o.pays_on_10.toFixed(2)})`).join(", ")));
+      }
+      inner.append(where);
+    }
     const good = p.ev >= 0.03;
     inner.append(el("div", "verdict" + (good ? " good" : ""),
       good ? "✓ The bot thinks this parlay pays more than it should." : "The best two picks today, but the payout isn't better than fair."));
@@ -584,6 +603,7 @@ footer b { color: var(--muted); }
       const c = el("span"); c.append(document.createTextNode("Odds imply: "), el("b", null, pct(s.market)));
       leg.append(a, c);
       row.append(bar, leg);
+      if (s.books && s.books.length > 1) row.append(bookCompare(s.books));
       b.append(row);
     }
     if (ml.value) b.append(valueNote(ml.value));
@@ -603,7 +623,7 @@ footer b { color: var(--muted); }
     b.append(el("p", "hint", `Total combined ${t.unit} by both teams.`));
     const head = el("div", "ou-head");
     const line = el("div", "line-big num", String(t.line));
-    line.append(el("small", null, "FanDuel line"));
+    line.append(el("small", null, "Line"));
     const pred = el("div", "predict");
     pred.append(el("div", "num", t.predicted.toFixed(1)), el("small", null, "Bot predicts"));
     head.append(line, pred);
@@ -633,6 +653,7 @@ footer b { color: var(--muted); }
       const row = el("div", "row");
       row.append(el("span", "num", s.odds || "–"), el("small", null, pct(s.prob) + " chance"));
       tile.append(head, row);
+      if (s.books && s.books.length > 1) tile.append(bookCompare(s.books, side === "over" ? "O" : "U"));
       tiles.append(tile);
     }
     b.append(tiles);
@@ -669,6 +690,19 @@ footer b { color: var(--muted); }
     if (a < 22) eu.hidden = true;
     if (a > 78) eo.hidden = true;
     return g;
+  }
+
+  // Each sportsbook's price for one side; the better one is highlighted.
+  function bookCompare(books, prefix) {
+    const box = el("div", "books");
+    books.forEach((x) => {
+      const chip = el("span", "book-chip" + (x.best ? " best" : "") + (x.same_line ? "" : " off"));
+      const line = x.line != null && !x.same_line ? ` ${prefix} ${x.line}` : "";
+      chip.append(el("span", "bk", x.book + line), el("b", "num", x.odds));
+      if (x.best) chip.append(el("span", "better", "better"));
+      box.append(chip);
+    });
+    return box;
   }
 
   function newsNote(n, late) {

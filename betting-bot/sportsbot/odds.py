@@ -25,8 +25,26 @@ def fetch_odds(sport, api_key=None, regions="us", markets=MARKETS):
     return resp.json()
 
 
+def _books(book):
+    return [b for b in book.split(",") if b]
+
+
 def _is_book(bookmaker, book):
-    return book == "any" or bookmaker.get("key", "").lower() == book
+    """True if `bookmaker` is one of yours. `book` is a key, comma-separated keys, or "any"."""
+    keys = _books(book)
+    return "any" in keys or bookmaker.get("key", "").lower() in keys
+
+
+def _title(bm):
+    from .config import book_name
+    return book_name(bm.get("key", "").lower()) if bm.get("key") else bm.get("title", "")
+
+
+def _rank(bm, book):
+    """Your main book first (it sets the over/under line), then the others in the order you listed them."""
+    keys = _books(book)
+    k = bm.get("key", "").lower()
+    return keys.index(k) if k in keys else len(keys)
 
 
 def _markets(event, key):
@@ -40,22 +58,26 @@ def _markets(event, key):
 def summarize_market(event, book=BOOK):
     """Moneyline: the market's fair win chances (vig removed, averaged over all books) and the price at `book`.
 
-    Prices are (decimal_odds, book_title); (0.0, None) when `book` has no line. Returns None when no
-    bookmaker offers a two-way moneyline for the game.
+    Prices are (decimal_odds, book_title) for the best price among your books; (0.0, None) when none has a
+    line. "by_book" has each of your books' prices ({title: {team: price}}), for comparing them. Returns None
+    when no bookmaker offers a two-way moneyline for the game.
     """
     home, away = event["home_team"], event["away_team"]
     fair = {home: [], away: []}
     best = {home: (0.0, None), away: (0.0, None)}
+    by_book = {}
     for bm, market in _markets(event, "h2h"):
         prices = {o["name"]: float(o["price"]) for o in market.get("outcomes", [])}
         if set(prices) != {home, away}:
             continue  # skip 3-way markets or mismatched names
         implied = {t: 1 / p for t, p in prices.items()}
         total = sum(implied.values())  # > 1 because of the bookmaker's margin
+        if _is_book(bm, book) and "any" not in _books(book):
+            by_book[_title(bm)] = {home: prices[home], away: prices[away]}
         for team in (home, away):
             fair[team].append(implied[team] / total)
             if _is_book(bm, book) and prices[team] > best[team][0]:
-                best[team] = (prices[team], bm.get("title", bm.get("key")))
+                best[team] = (prices[team], _title(bm))
     if not fair[home]:
         return None
     return {
@@ -63,15 +85,18 @@ def summarize_market(event, book=BOOK):
         "away_prob": sum(fair[away]) / len(fair[away]),
         "home_best": best[home],
         "away_best": best[away],
+        "by_book": by_book,
         "books": len(fair[home]),
     }
 
 
 def summarize_totals(event, book=BOOK):
-    """Over/under at `book`'s line: its prices, and the market's fair over chance at that same line.
+    """Over/under at your main book's line: the best price on each side among your books at that line, and the
+    market's fair over chance at that same line.
 
-    The fair chance averages every book that offers the same line (vig removed). Returns None when `book`
-    has no over/under for the game.
+    The fair chance averages every book that offers the same line (vig removed). "by_book" has each of your
+    books' own line and prices ({title: {"line", "Over", "Under"}}): a book on a different line is shown but
+    not used for the best price. Returns None when none of your books has an over/under for the game.
     """
     lines = []  # (bookmaker, point, over_price, under_price)
     for bm, market in _markets(event, "totals"):
@@ -83,14 +108,17 @@ def summarize_totals(event, book=BOOK):
             continue
         lines.append((bm, float(point), float(sides["Over"]["price"]), float(sides["Under"]["price"])))
 
-    mine = [ln for ln in lines if _is_book(ln[0], book)]
+    mine = sorted((ln for ln in lines if _is_book(ln[0], book)), key=lambda ln: _rank(ln[0], book))
     if not mine:
         return None
-    # With "any", take the most common line and the best price on each side of it.
-    if book == "any":
+    by_book = {} if "any" in _books(book) else {
+        _title(bm): {"line": p, "Over": o, "Under": u} for bm, p, o, u in mine}
+    # With "any", take the most common line; otherwise your main book's line. Best price on each side of it.
+    if "any" in _books(book):
         common = max({ln[1] for ln in mine}, key=lambda p: sum(ln[1] == p for ln in mine))
         mine = [ln for ln in mine if ln[1] == common]
     point = mine[0][1]
+    mine = [ln for ln in mine if ln[1] == point]
     over = max(mine, key=lambda ln: ln[2])
     under = max(mine, key=lambda ln: ln[3])
 
@@ -103,7 +131,8 @@ def summarize_totals(event, book=BOOK):
         "line": point,
         "over_prob": over_prob,
         "under_prob": 1 - over_prob,
-        "over_price": (over[2], over[0].get("title", over[0].get("key"))),
-        "under_price": (under[3], under[0].get("title", under[0].get("key"))),
+        "over_price": (over[2], _title(over[0])),
+        "under_price": (under[3], _title(under[0])),
+        "by_book": by_book,
         "books": len(fair),
     }

@@ -10,7 +10,7 @@ from .config import PICKS_DIR
 FIELDS = ["date", "sport", "start", "home", "away", "market", "line", "pick", "opponent", "prob", "model_prob",
           "market_prob", "model_total", "pick_odds", "bet_on", "bet_prob", "odds", "book", "ev", "stake", "value",
           "rated", "flag", "news", "result", "bet_result", "profit"]
-PARLAY_FIELDS = ["date", "legs", "odds", "prob", "ev", "result", "profit"]
+PARLAY_FIELDS = ["date", "legs", "odds", "prob", "ev", "book", "result", "profit"]
 PARLAY_STAKE = 10.0
 
 
@@ -72,7 +72,8 @@ def save_parlay(parlay):
     if any(r["date"] == parlay["date"] for r in rows):
         return
     rows.append({"date": parlay["date"], "legs": json.dumps(parlay["legs"]), "odds": parlay["odds"],
-                 "prob": parlay["prob"], "ev": parlay["ev"], "result": "", "profit": ""})
+                 "prob": parlay["prob"], "ev": parlay["ev"], "book": parlay.get("book") or "", "result": "",
+                 "profit": ""})
     rows.sort(key=lambda r: r["date"])
     _write(parlays_path(), PARLAY_FIELDS, rows)
 

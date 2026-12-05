@@ -136,7 +136,7 @@ def _value_check(row, sides):
     priced = [s for s in sides if s[2]]
     lean = next((s for s in sides if s[0] == row["pick"]), None)
     if lean and lean[2]:
-        row["pick_odds"] = lean[2]
+        row["pick_odds"], row["pick_book"] = lean[2], lean[3]
     if not priced:
         return
     name, p, price, book = max(priced, key=lambda s: s[1] * s[2])
@@ -151,7 +151,7 @@ def _value_check(row, sides):
 def _base_row(day, sport, g, rated):
     return {"date": day.isoformat(), "sport": sport, "start": g["start"], "home": g["home"], "away": g["away"],
             "market": "moneyline", "line": "", "opponent": "", "market_prob": "", "model_total": "",
-            "pick_odds": "", "bet_on": "", "bet_prob": "", "odds": "", "book": "", "ev": "", "stake": 0.0,
+            "pick_odds": "", "pick_book": "", "prices": {}, "bet_on": "", "bet_prob": "", "odds": "", "book": "", "ev": "", "stake": 0.0,
             "value": False, "rated": rated, "flag": ""}
 
 
@@ -208,6 +208,7 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
             market_home_prob="" if mkt is None else round(p_home_mkt, 4),
             home_price=(mkt["home_best"][0] or "") if mkt else "",
             away_price=(mkt["away_best"][0] or "") if mkt else "",
+            prices=mkt.get("by_book", {}) if mkt else {},
             flag="disagree" if _disagrees(p_home_model, p_home_mkt) else "",
         )
         if mkt:
@@ -232,6 +233,7 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
                 # Both sides, for the app.
                 over_prob=round(p_over, 4), under_prob=round(p_under, 4),
                 over_price=tot["over_price"][0] or "", under_price=tot["under_price"][0] or "",
+                prices=tot.get("by_book", {}),
             )
             row["flag"] = "disagree" if _disagrees(row["model_prob"], row["market_prob"]) else ""
             _value_check(row, [("Over", p_over, *tot["over_price"]), ("Under", p_under, *tot["under_price"])])
@@ -258,6 +260,38 @@ def _legs(picks):
         out.append({"row": r, "side": side, "prob": p, "odds": price, "ev": p * price - 1,
                     "game": (r["sport"], r["home"], r["away"])})
     return out
+
+
+def leg_price(row, side, book):
+    """`book`'s decimal price for one side of a pick, or None (no price, or a different over/under line)."""
+    p = (row.get("prices") or {}).get(book)
+    if not p:
+        return None
+    if row["market"] == "total" and float(p.get("line", "nan")) != float(row["line"]):
+        return None
+    return p.get(side)
+
+
+BOOK_ABBR = {"FanDuel": "FD", "DraftKings": "DK"}
+
+
+def price_compare(row, side):
+    """e.g. '-135 DK (FD -150)': best price first, then your other books. '–' when there's no price."""
+    prices = []
+    for book, p in (row.get("prices") or {}).items():
+        if row["market"] == "total" and float(p.get("line", "nan")) != float(row["line"]):
+            if p.get(side):
+                prices.append((0, f"{BOOK_ABBR.get(book, book)} {side[0]} {float(p['line']):g} {odds.american(p[side])}"))
+            continue
+        if p.get(side):
+            prices.append((p[side], f"{BOOK_ABBR.get(book, book)} {odds.american(p[side])}"))
+    if not prices:
+        best = row.get("pick_odds") if side == row.get("pick") else None
+        return odds.american(best) if best else "–"
+    prices.sort(key=lambda x: -x[0])
+    head, rest = prices[0][1], [t for _, t in prices[1:]]
+    head = " ".join(reversed(head.split(" ", 1)))  # '-135 DK'
+    return head + (f" ({', '.join(rest)})" if rest else "")
 
 
 def parlay_candidates(picks, n_each=3):
@@ -308,16 +342,27 @@ def build_parlay(picks):
     if chosen is None:
         return None
     a, b = chosen
+    # A parlay is placed at one sportsbook: use the one paying the most for both legs together.
+    by_book = {}
+    for book in set(a["row"].get("prices") or {}) & set(b["row"].get("prices") or {}):
+        pa, pb = leg_price(a["row"], a["side"], book), leg_price(b["row"], b["side"], book)
+        if pa and pb:
+            by_book[book] = (pa, pb)
+    parlay_book = max(by_book, key=lambda k: by_book[k][0] * by_book[k][1]) if by_book else None
+    if parlay_book:
+        a, b = {**a, "odds": by_book[parlay_book][0]}, {**b, "odds": by_book[parlay_book][1]}
     price = a["odds"] * b["odds"]
     prob = a["prob"] * b["prob"]
     return {
+        "book": parlay_book,
+        "by_book": {k: round(pa * pb, 4) for k, (pa, pb) in by_book.items()},
         "date": a["row"]["date"],
         "legs": [{"sport": leg["row"]["sport"], "market": leg["row"]["market"], "start": leg["row"]["start"],
                   "home": leg["row"]["home"],
                   "away": leg["row"]["away"], "side": leg["side"], "line": leg["row"]["line"],
                   "prob": round(leg["prob"], 4), "odds": leg["odds"], "desc": describe(leg["row"], leg["side"]),
                   "detail": total_detail(leg["row"]) if leg["row"]["market"] == "total" else "",
-                  "book": leg["row"]["book"] or BOOK, "news": leg["row"].get("news", ""),
+                  "book": parlay_book or leg["row"]["book"] or BOOK, "news": leg["row"].get("news", ""),
                   "news_summary": leg["row"].get("news_summary", ""),
                   "news_sources": leg["row"].get("news_sources", [])} for leg in (a, b)],
         "odds": round(price, 4),
@@ -329,7 +374,10 @@ def build_parlay(picks):
 # ---------- output ----------
 
 def _book_label():
-    return "the best price at any US sportsbook" if BOOK == "any" else f"{BOOK.title()} odds"
+    from .config import book_name
+    if BOOK == "any":
+        return "the best price at any US sportsbook"
+    return "the better price of " + " and ".join(book_name(b) for b in BOOK.split(",") if b)
 
 
 def render_markdown(day, by_sport, parlay=None):
@@ -352,6 +400,10 @@ def render_markdown(day, by_sport, parlay=None):
         verdict = ("The bot thinks this pays more than it should." if parlay["ev"] >= MIN_EV else
                    "Not a value bet: the best two picks today, but the payout isn't better than fair.")
         lines.append("")
+        if parlay.get("book"):
+            others = ", ".join(f"{k} {odds.american(v)}" for k, v in parlay["by_book"].items() if k != parlay["book"])
+            lines.append(f"Place it at **{parlay['book']}**" + (f" (it pays more than {others})." if others else "."))
+            lines.append("")
         lines.append(f"Parlay odds **{odds.american(parlay['odds'])}**: a $10 bet pays "
                      f"**${10 * parlay['odds']:.2f}** back (${10 * (parlay['odds'] - 1):.2f} profit). "
                      f"Chance both hit: **{parlay['prob']:.0%}**. {verdict}")
@@ -396,7 +448,7 @@ def render_markdown(day, by_sport, parlay=None):
         lines.append("|---|---|---|---|---|---|")
         for p in ml:
             mk = f"{p['market_prob']:.1%}" if p["market_prob"] != "" else "–"
-            od = odds.american(p["pick_odds"]) if p["pick_odds"] else "–"
+            od = price_compare(p, p["pick"])
             flag = ("" if p["rated"] else " ⚠") + (" 🚩" if p.get("flag") else "")
             lines.append(f"| {p['pick']}{flag} | {p['opponent']} | {p['prob']:.1%} | {p['model_prob']:.1%} | {mk} | {od} |")
         lines.append("")
@@ -408,7 +460,7 @@ def render_markdown(day, by_sport, parlay=None):
             lines.append("|---|---|---|---|---|---|---|")
             u = unit(sport)
             for p in tots:
-                od = odds.american(p["pick_odds"]) if p["pick_odds"] else "–"
+                od = price_compare(p, p["pick"])
                 flag = ("" if p["rated"] else " ⚠") + (" 🚩" if p.get("flag") else "")
                 gap = float(p["model_total"]) - float(p["line"])
                 by = f"{abs(gap):.1f} {u} {'over' if gap > 0 else 'under'}" if round(gap, 1) else "right on the line"

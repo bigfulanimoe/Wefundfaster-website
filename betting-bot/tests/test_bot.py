@@ -40,18 +40,22 @@ def season(n_days=120, seed=1):
     return games
 
 
-def odds_event(home, away, home_price, away_price, when="2026-12-05T00:30:00Z", total=None):
-    """Two made-up books. BookA's key is "fanduel". total=(line, over_price, under_price) adds over/unders."""
+def odds_event(home, away, home_price, away_price, when="2026-12-05T00:30:00Z", total=None, dk_line=None):
+    """Two books: FanDuel, and DraftKings paying 0.05 more on the away side (and the under), 0.05 less at home.
+
+    total=(line, over_price, under_price) adds over/unders; dk_line gives DraftKings a different total line."""
     def book(key, title, shift):
         markets = [{"key": "h2h", "outcomes": [
             {"name": home, "price": home_price - shift}, {"name": away, "price": away_price + shift}]}]
         if total:
             line, o, u = total
+            if shift and dk_line is not None:
+                line = dk_line
             markets.append({"key": "totals", "outcomes": [
                 {"name": "Over", "price": o - shift, "point": line}, {"name": "Under", "price": u + shift, "point": line}]})
         return {"key": key, "title": title, "markets": markets}
     return {"commence_time": when, "home_team": home, "away_team": away,
-            "bookmakers": [book("fanduel", "BookA", 0.0), book("bookb", "BookB", 0.05)]}
+            "bookmakers": [book("fanduel", "FanDuel", 0.0), book("draftkings", "DraftKings", 0.05)]}
 
 
 def scoring_season(n_days=200, seed=2):
@@ -98,13 +102,13 @@ class OddsTests(unittest.TestCase):
     def test_devig_and_best_price(self):
         m = odds.summarize_market(odds_event("H", "A", 1.50, 2.70))
         self.assertAlmostEqual(m["home_prob"] + m["away_prob"], 1.0)
-        self.assertEqual(m["home_best"], (1.50, "BookA"))
-        self.assertEqual(m["away_best"], (2.75, "BookB"))
+        self.assertEqual(m["home_best"], (1.50, "FanDuel"))
+        self.assertEqual(m["away_best"], (2.75, "DraftKings"))
 
     def test_fanduel_prices_only(self):
         ev = odds_event("H", "A", 1.50, 2.70)
         m = odds.summarize_market(ev, book="fanduel")
-        self.assertEqual(m["away_best"], (2.70, "BookA"))  # BookB pays more, but only FanDuel counts
+        self.assertEqual(m["away_best"], (2.70, "FanDuel"))  # DraftKings pays more, but only FanDuel counts
         self.assertEqual(m["books"], 2)  # both books still set the fair price
         m = odds.summarize_market(ev, book="betmgm")
         self.assertEqual(m["home_best"], (0.0, None))
@@ -112,7 +116,7 @@ class OddsTests(unittest.TestCase):
     def test_totals_summary(self):
         t = odds.summarize_totals(odds_event("H", "A", 1.9, 1.9, total=(224.5, 1.95, 1.87)), book="fanduel")
         self.assertEqual(t["line"], 224.5)
-        self.assertEqual(t["over_price"], (1.95, "BookA"))
+        self.assertEqual(t["over_price"], (1.95, "FanDuel"))
         self.assertAlmostEqual(t["over_prob"] + t["under_prob"], 1.0)
         self.assertIsNone(odds.summarize_totals(odds_event("H", "A", 1.9, 1.9), book="fanduel"))
 
@@ -671,6 +675,52 @@ class LateNewsTests(unittest.TestCase):
     def test_nothing_to_check_makes_no_request(self):
         later = datetime(2026, 12, 6, 5, 0, tzinfo=timezone.utc)  # every game has started
         self.assertEqual(news.late_check(self.data, later, post=lambda *a: self.fail("asked")), {})
+
+
+class PriceCompareTests(unittest.TestCase):
+    BOOKS = "fanduel,draftkings"
+
+    def test_best_price_from_either_book(self):
+        m = odds.summarize_market(odds_event("H", "A", 1.50, 2.70), book=self.BOOKS)
+        self.assertEqual(m["home_best"], (1.50, "FanDuel"))
+        self.assertEqual(m["away_best"], (2.75, "DraftKings"))
+        self.assertEqual(m["by_book"], {"FanDuel": {"H": 1.50, "A": 2.70}, "DraftKings": {"H": 1.45, "A": 2.75}})
+
+    def test_totals_use_main_books_line(self):
+        t = odds.summarize_totals(odds_event("H", "A", 1.9, 1.9, total=(224.5, 1.95, 1.87)), book=self.BOOKS)
+        self.assertEqual((t["line"], t["under_price"][1]), (224.5, "DraftKings"))
+        self.assertAlmostEqual(t["under_price"][0], 1.92)
+        # DraftKings on another line: shown, but not used for the best price.
+        t = odds.summarize_totals(odds_event("H", "A", 1.9, 1.9, total=(224.5, 1.95, 1.87), dk_line=225.5),
+                                  book=self.BOOKS)
+        self.assertEqual((t["line"], t["under_price"]), (224.5, (1.87, "FanDuel")))
+        self.assertEqual(t["by_book"]["DraftKings"]["line"], 225.5)
+
+    def test_parlay_placed_at_the_book_paying_more_and_shown(self):
+        elo, sc = E.Elo(20, 50), SC.Scoring(0.08)
+        for g in season(300):
+            elo.update(g)
+        for g in scoring_season():
+            sc.update(g)
+        ev = [odds_event("Strong", "Weak", 1.60, 2.40, total=(205.5, 1.91, 1.91)),
+              odds_event("Low", "Mid", 1.9, 1.9, total=(215.5, 1.91, 1.91))]
+        rows = picks.make_picks("nba", DAY, elo, ev, scoring=sc)
+        for r in rows:  # the module default book is "any" in tests; give the rows both books' prices
+            src = odds.summarize_market if r["market"] == "moneyline" else odds.summarize_totals
+            e = next(x for x in ev if x["home_team"] == r["home"])
+            r["prices"] = src(e, book=self.BOOKS)["by_book"]
+        par = picks.build_parlay(rows)
+        self.assertIn(par["book"], ("FanDuel", "DraftKings"))
+        self.assertEqual(set(par["by_book"]), {"FanDuel", "DraftKings"})
+        self.assertEqual(par["odds"], max(par["by_book"].values()))
+        md = picks.render_markdown(DAY, {"nba": rows}, par)
+        self.assertIn(f"Place it at **{par['book']}**", md)
+        self.assertRegex(md, r"\| -?\+?\d+ (FD|DK) \((FD|DK) ")  # e.g. "| -167 FD (DK -182)"
+        data = app_data.build(DAY, {"nba": rows}, par, tracker.record())
+        ml = next(g for g in data["games"] if g["home"] == "Strong")["moneyline"]
+        self.assertEqual([b["book"] for b in ml["away"]["books"]], ["DraftKings", "FanDuel"])
+        self.assertTrue(ml["away"]["books"][0]["best"])
+        self.assertEqual(len(data["parlay"]["other_books"]), 1)
 
 
 if __name__ == "__main__":

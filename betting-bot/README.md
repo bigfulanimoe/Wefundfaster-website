@@ -30,8 +30,10 @@ makes money. So:
    adjusted for the opponent and weighted toward recent games, and predicts each game's combined score (a bit
    lower when a team is on the second night of a back-to-back).
 3. **Market odds.** With an [Odds API](https://the-odds-api.com) key, it pulls moneylines and over/unders from
-   all US sportsbooks and strips out the vig to get the market's fair chances. The price it quotes is your
-   sportsbook's (`SPORTSBOT_BOOK`, default `fanduel`), so a value bet is one you can actually place.
+   all US sportsbooks and strips out the vig to get the market's fair chances. The prices it quotes are your
+   sportsbooks' (`SPORTSBOT_BOOK`, default FanDuel and DraftKings), and each pick uses whichever pays more
+   ("line shopping"), so a value bet is one you can actually place. Over/unders use FanDuel's line; DraftKings
+   is compared on the same line, and shown separately when its line differs.
 4. **Blend.** Final probability = 35% model + 65% market (`SPORTSBOT_MODEL_WEIGHT`). The market gets more
    weight because it's usually right.
 5. **Value bets.** A side is flagged when *probability × best decimal odds − 1* ≥ 3% (`SPORTSBOT_MIN_EV`).
@@ -129,7 +131,7 @@ All are environment variables.
 | `ODDS_API_KEY` | – | Odds API key. Without it: winners only, no value bets |
 | `PERPLEXITY_API_KEY` | – | Perplexity key for the daily news check. Without it: no news check |
 | `SPORTSBOT_NEWS_GAMES` | `6` | How many games the daily news check covers |
-| `SPORTSBOT_BOOK` | `fanduel` | Sportsbook whose prices are used (`draftkings`, `betmgm`, ... or `any` for the best price anywhere) |
+| `SPORTSBOT_BOOK` | `fanduel,draftkings` | Your sportsbooks, main one first. Each pick uses the better price among them, and the parlay is placed at the one paying more for both legs (`betmgm`, ... or `any` for the best price anywhere) |
 | `SPORTSBOT_MARKETS` | `h2h,totals` | Bet types: `h2h` = moneyline, `totals` = over/under |
 | `SPORTSBOT_MODEL_WEIGHT` | `0.35` | Weight on the model vs. the market (0–1) |
 | `SPORTSBOT_MIN_EV` | `0.03` | Minimum expected value to flag a bet |

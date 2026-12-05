@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-05",
+ "checked": "2026-12-05T23:14:40+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Tampa Bay\u2019s Nikita Kucherov, Brandon Hagel, Anthony Cirelli and Victor Hedman are injured and will not return; Andrei Vasilevskiy is projected to start.\",\"source\":\"https://www.nhl.com/news/tampa-bay-lightning-ottawa-senators-game-preview-december-5-2026\"},{\"n\":2,\"concern\":true,\"summary\":\"Dallas lists Matt Duchene among its injured players and expects Jake Oettinger to start; Vancouver\u2019s injured list includes Thatcher Demko and Filip Chytil, with Kevin Lankinen expected to start.\",\"source\":\"https://www.nhl.com/news/dallas-stars-vancouver-canucks-game-preview-december-5-2026\"}]}",
+ "games": {
+  "nhl|Tampa Bay Lightning|Ottawa Senators": {
+   "status": "concern",
+   "summary": "Tampa Bay\u2019s Nikita Kucherov, Brandon Hagel, Anthony Cirelli and Victor Hedman are injured and will not return; Andrei Vasilevskiy is projected to start.",
+   "sources": [
+    "https://www.nhl.com/news/tampa-bay-lightning-ottawa-senators-game-preview-december-5-2026"
+   ]
+  },
+  "nhl|Dallas Stars|Vancouver Canucks": {
+   "status": "concern",
+   "summary": "Dallas lists Matt Duchene among its injured players and expects Jake Oettinger to start; Vancouver\u2019s injured list includes Thatcher Demko and Filip Chytil, with Kevin Lankinen expected to start.",
+   "sources": [
+    "https://www.nhl.com/news/dallas-stars-vancouver-canucks-game-preview-december-5-2026"
+   ]
+  }
+ }
+}

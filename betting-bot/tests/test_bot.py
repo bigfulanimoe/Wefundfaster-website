@@ -610,6 +610,17 @@ class NewsTests(unittest.TestCase):
         self.assertEqual(news.check(self.day, cands, post=lambda p, b: FakeResponse(200, {"output": []}))
                          [news.game_key(cands[0])]["status"], "unknown")
 
+    def test_each_game_gets_its_own_source(self):
+        cands = picks.parlay_candidates(self.rows)[:3]
+        reply = responses_reply([
+            {"n": 1, "concern": True, "summary": "A out.", "source": "https://example.com/one"},
+            {"n": 2, "concern": True, "summary": "B out."},
+            {"n": 3, "concern": False, "summary": "No major news found.", "source": "https://example.com/three"}])
+        found = news.check(self.day, cands, post=lambda p, b: FakeResponse(200, reply))
+        got = [found[news.game_key(g)]["sources"] for g in cands]
+        # Game 2 has news but no source of its own, and two games had news, so no guessed link.
+        self.assertEqual(got, [["https://example.com/one"], [], ["https://example.com/three"]])
+
     def test_no_key_means_no_request(self):
         news.news_path(self.day).unlink(missing_ok=True)
         with mock.patch.object(news, "API_KEY", ""), mock.patch.object(news, "_post") as post:

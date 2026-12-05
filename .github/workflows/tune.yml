@@ -12,7 +12,7 @@ on:
     inputs:
       sports:
         description: "Sports to tune (space separated: nba nfl nhl mlb ncaaf ncaab)"
-        default: "nba nhl nfl"
+        default: "nba nhl nfl ncaab ncaaf"
 
 permissions:
   contents: read
@@ -29,7 +29,7 @@ jobs:
       run:
         working-directory: betting-bot
     env:
-      SPORTS: ${{ inputs.sports || vars.SPORTSBOT_SPORTS || 'nba nhl nfl' }}
+      SPORTS: ${{ inputs.sports || vars.SPORTSBOT_SPORTS || 'nba nhl nfl ncaab ncaaf' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

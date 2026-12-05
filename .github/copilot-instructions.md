@@ -80,7 +80,7 @@ Settings, as GitHub repository secrets and variables:
 - Secret `PERPLEXITY_API_KEY` (optional, for the news check; about one request a day).
 - Secret `ODDS_API_KEY` (required for odds and value bets). The free plan allows 500 requests a month, and
   this bot uses two per sport per day (moneyline + over/under). The owner shares the key with another bot, so mind the total.
-- Variable `SPORTSBOT_SPORTS` (default `nba nhl nfl`). Choices: `nba nfl nhl mlb ncaaf ncaab`.
+- Variable `SPORTSBOT_SPORTS` (default `nba nhl nfl ncaab ncaaf`; about 62 odds requests a month per sport). Choices: `nba nfl nhl mlb ncaaf ncaab`.
 - Variable `SPORTSBOT_BANKROLL` (default `1000`).
 - Variable `SPORTSBOT_BOOK` (default `fanduel`), `SPORTSBOT_MARKETS` (default `h2h,totals`).
 

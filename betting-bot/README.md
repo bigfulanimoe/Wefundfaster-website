@@ -1,7 +1,8 @@
 # Sports picks bot
 
-Each day it picks a winner for every game and flags the few games where it thinks the betting odds are wrong
-("value bets"), with a suggested stake. It grades its own picks the next day and keeps a running record, so you
+Each day it picks a winner and an over/under for every game, builds a 2-pick parlay (one team to win plus one
+over/under, from two different games), and flags the few bets where it thinks the odds are wrong ("value bets"),
+with a suggested stake. Prices come from FanDuel by default, so every pick is one you can place there. It grades its own picks the next day and keeps a running record, so you
 can see whether it is actually beating the books before you trust it with real money.
 
 Sports: NBA, NFL, NHL, MLB, college football (`ncaaf`), men's college basketball (`ncaab`).
@@ -24,15 +25,21 @@ makes money. So:
 1. **Team ratings (Elo).** It downloads every final score from ESPN's public scoreboard (no key needed) for the
    past season or so and builds Elo ratings, with home advantage, bigger updates for bigger wins, and a pull
    back toward average between seasons. After the first run it fetches only new days.
-2. **Market odds.** With an [Odds API](https://the-odds-api.com) key, it pulls moneylines from US sportsbooks,
-   strips out the vig to get the market's fair probability, and finds the best available price for each side.
-3. **Blend.** Final probability = 35% model + 65% market (`SPORTSBOT_MODEL_WEIGHT`). The market gets more
+2. **Scoring ratings (over/unders).** From the same scores it rates how much each team scores and allows,
+   adjusted for the opponent and weighted toward recent games, and predicts each game's combined score.
+3. **Market odds.** With an [Odds API](https://the-odds-api.com) key, it pulls moneylines and over/unders from
+   all US sportsbooks and strips out the vig to get the market's fair chances. The price it quotes is your
+   sportsbook's (`SPORTSBOT_BOOK`, default `fanduel`), so a value bet is one you can actually place.
+4. **Blend.** Final probability = 35% model + 65% market (`SPORTSBOT_MODEL_WEIGHT`). The market gets more
    weight because it's usually right.
-4. **Value bets.** A side is flagged when *probability × best decimal odds − 1* ≥ 3% (`SPORTSBOT_MIN_EV`).
+5. **Value bets.** A side is flagged when *probability × best decimal odds − 1* ≥ 3% (`SPORTSBOT_MIN_EV`).
    That can be the underdog even when the favourite is the predicted winner.
-5. **Stake.** Quarter-Kelly, capped at 3% of bankroll per bet.
-6. **Grading.** Next day, each pick is marked win/loss from ESPN's final scores, and value bets get a profit
-   figure. Everything is in `picks/history.csv`.
+6. **Stake.** Quarter-Kelly, capped at 3% of bankroll per bet.
+7. **Parlay.** The best team to win and the best over/under from a different game, favourites only (at least
+   a 50% chance each). It shows the combined odds, what $10 pays and the chance both hit. Two legs at 60% each
+   both hit only about 36% of the time, and the sportsbook takes its cut on each leg.
+8. **Grading.** Next day, each pick is marked win/loss/push from ESPN's final scores, value bets get a profit
+   figure, and the parlay is graded at $10. Picks are in `picks/history.csv`, parlays in `picks/parlays.csv`.
 
 Without an odds key, it still predicts winners from the ratings alone, but it can't find value bets.
 
@@ -55,7 +62,8 @@ python -m sportsbot picks nba --date 2026-12-25
 
 The first run for each sport takes a few minutes while it downloads a season of scores. After that it's quick.
 
-Each sport uses one Odds API request per run, so 3 sports daily ≈ 90 requests a month, well within the free tier.
+Each sport uses 2 Odds API requests per run (moneyline + over/under), so 3 sports daily ≈ 180 requests a month.
+The free tier allows 500. Set `SPORTSBOT_MARKETS=h2h` to drop over/unders and halve that.
 
 ## Run it automatically every day (GitHub Actions)
 
@@ -77,6 +85,8 @@ All are environment variables.
 | Variable | Default | Meaning |
 |---|---|---|
 | `ODDS_API_KEY` | – | Odds API key. Without it: winners only, no value bets |
+| `SPORTSBOT_BOOK` | `fanduel` | Sportsbook whose prices are used (`draftkings`, `betmgm`, ... or `any` for the best price anywhere) |
+| `SPORTSBOT_MARKETS` | `h2h,totals` | Bet types: `h2h` = moneyline, `totals` = over/under |
 | `SPORTSBOT_MODEL_WEIGHT` | `0.35` | Weight on the model vs. the market (0–1) |
 | `SPORTSBOT_MIN_EV` | `0.03` | Minimum expected value to flag a bet |
 | `SPORTSBOT_KELLY_FRACTION` | `0.25` | Fraction of the Kelly stake |

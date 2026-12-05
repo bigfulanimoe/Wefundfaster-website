@@ -154,6 +154,12 @@
      "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf"
     ]
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-05T14:45:09+00:00"
    }
   },
   {
@@ -302,6 +308,21 @@
      "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/according-to-the-nba-injury-report-six-memphis/93100494007/",
      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45AM.pdf"
     ]
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Nikita Kucherov and several other key Lightning players are listed out or injured; no starting goalie was confirmed.",
+    "sources": [
+     "https://og.com/learn/lightning-vs-senators-prediction-lineups-2026-12-05",
+     "https://www.fsroundup.com/nhl/game/blue-jackets-at-predators-2026-12-05",
+     "https://oddsbay.com/nhl-injuries-goalies-lines-saturday-dec-5",
+     "https://apnews.com/article/dallas-stars-vancouver-canucks-jonathan-lekkerimaki-elias-pettersson-buffalo-sabres-24f3ab7fac5447b9b2aab99246a0f508",
+     "https://969thegame.iheart.com/content/2026-12-05-lightning-vs-senators-time-tv-live-stream-1252026/",
+     "https://www.covers.com/sport/hockey/nhl/matchup/382747",
+     "https://www.espn.com/nhl/odds/_/gameId/401892870",
+     "https://www.fsroundup.com/nhl/game/stars-at-canucks-2026-12-05"
+    ],
+    "checked": "2026-12-05T14:45:09+00:00"
    }
   },
   {
@@ -669,7 +690,22 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Vancouver is without goalie Thatcher Demko and key forwards Elias Pettersson and Filip Chytil; Jake Oettinger is confirmed for Dallas.",
+    "sources": [
+     "https://og.com/learn/lightning-vs-senators-prediction-lineups-2026-12-05",
+     "https://www.fsroundup.com/nhl/game/blue-jackets-at-predators-2026-12-05",
+     "https://oddsbay.com/nhl-injuries-goalies-lines-saturday-dec-5",
+     "https://apnews.com/article/dallas-stars-vancouver-canucks-jonathan-lekkerimaki-elias-pettersson-buffalo-sabres-24f3ab7fac5447b9b2aab99246a0f508",
+     "https://969thegame.iheart.com/content/2026-12-05-lightning-vs-senators-time-tv-live-stream-1252026/",
+     "https://www.covers.com/sport/hockey/nhl/matchup/382747",
+     "https://www.espn.com/nhl/odds/_/gameId/401892870",
+     "https://www.fsroundup.com/nhl/game/stars-at-canucks-2026-12-05"
+    ],
+    "checked": "2026-12-05T14:45:09+00:00"
+   }
   }
  ],
  "parlay": {
@@ -693,7 +729,13 @@
     "away": "Columbus Blue Jackets",
     "start": "2026-12-05T19:10:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-05T14:45:09+00:00"
+    }
    },
    {
     "sport": "nhl",
@@ -709,7 +751,22 @@
     "away": "Tampa Bay Lightning",
     "start": "2026-12-06T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "concern",
+     "summary": "Nikita Kucherov and several other key Lightning players are listed out or injured; no starting goalie was confirmed.",
+     "sources": [
+      "https://og.com/learn/lightning-vs-senators-prediction-lineups-2026-12-05",
+      "https://www.fsroundup.com/nhl/game/blue-jackets-at-predators-2026-12-05",
+      "https://oddsbay.com/nhl-injuries-goalies-lines-saturday-dec-5",
+      "https://apnews.com/article/dallas-stars-vancouver-canucks-jonathan-lekkerimaki-elias-pettersson-buffalo-sabres-24f3ab7fac5447b9b2aab99246a0f508",
+      "https://969thegame.iheart.com/content/2026-12-05-lightning-vs-senators-time-tv-live-stream-1252026/",
+      "https://www.covers.com/sport/hockey/nhl/matchup/382747",
+      "https://www.espn.com/nhl/odds/_/gameId/401892870",
+      "https://www.fsroundup.com/nhl/game/stars-at-canucks-2026-12-05"
+     ],
+     "checked": "2026-12-05T14:45:09+00:00"
+    }
    }
   ]
  },
@@ -734,5 +791,6 @@
    "wins": 0,
    "profit": 0
   }
- }
+ },
+ "late_checked": "2026-12-05T14:45:09+00:00"
 }

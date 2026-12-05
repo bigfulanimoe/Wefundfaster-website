@@ -129,7 +129,7 @@ def main(argv=None):
     n.set_defaults(fn=cmd_latenews)
 
     u = sub.add_parser("tune", help="tune each sport's settings on past seasons (saves data/tuned/<sport>.json)")
-    u.add_argument("sports", nargs="*", default=["nba", "nhl", "nfl"], metavar="SPORT")
+    u.add_argument("sports", nargs="*", default=["nba", "nhl", "nfl", "ncaab", "ncaaf"], metavar="SPORT")
     u.add_argument("--days", type=int, default=730, help="days of history to use (default 730, about two seasons)")
     u.set_defaults(fn=cmd_tune)
 

@@ -322,10 +322,12 @@ footer b { color: var(--muted); }
     return n;
   };
   const pct = (p) => (p == null ? "–" : Math.round(p * 100) + "%");
-  const SPORT = { nba: "NBA", nfl: "NFL", nhl: "NHL", mlb: "MLB", ncaaf: "NCAAF", ncaab: "NCAAB" };
+  const SPORT = { nba: "NBA", nfl: "NFL", nhl: "NHL", mlb: "MLB", ncaaf: "College Football", ncaab: "College Hoops" };
   const timeOf = (iso) => new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
   const TWO_WORD = ["Trail Blazers", "Red Wings", "Maple Leafs", "Golden Knights", "Blue Jackets", "Red Sox", "White Sox", "Blue Jays"];
-  const short = (name) => TWO_WORD.find((n) => name.endsWith(n)) || name.split(" ").slice(-1)[0];
+  // College teams keep their full name: many share a nickname ("Wildcats", "Tigers").
+  const COLLEGE = new Set();
+  const short = (name) => COLLEGE.has(name) ? name : TWO_WORD.find((n) => name.endsWith(n)) || name.split(" ").slice(-1)[0];
 
   function hue(name) {
     let h = 0;
@@ -359,7 +361,11 @@ footer b { color: var(--muted); }
 
   fetch("latest.json", { cache: "no-store" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then((d) => { DATA = d; start(); })
+    .then((d) => {
+      DATA = d;
+      (d.games || []).filter((g) => g.sport.startsWith("ncaa")).forEach((g) => { COLLEGE.add(g.home); COLLEGE.add(g.away); });
+      start();
+    })
     .catch(() => {
       $("#sub").textContent = "Couldn't load today's picks.";
       $("#app").replaceChildren(el("div", "card none", "The picks file isn't available yet. It's created each morning when the bot runs. Try again in a few minutes."));

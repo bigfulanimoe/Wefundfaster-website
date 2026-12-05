@@ -68,7 +68,7 @@ pip install -r requirements.txt
 export ODDS_API_KEY=your_key_here     # free at https://the-odds-api.com (500 requests/month)
 export SPORTSBOT_BANKROLL=500         # optional, default 1000
 
-python -m sportsbot picks nba nhl nfl # today's picks; also writes picks/YYYY-MM-DD.md
+python -m sportsbot picks nba nhl nfl ncaab ncaaf # today's picks; also writes picks/YYYY-MM-DD.md
 python -m sportsbot grade             # grade past picks and show the record
 python -m sportsbot record            # just the record
 python -m sportsbot ratings nba       # current team ratings
@@ -77,7 +77,7 @@ python -m sportsbot picks nba --date 2026-12-25
 
 The first run for each sport takes a few minutes while it downloads a season of scores. After that it's quick.
 
-Each sport uses 2 Odds API requests per run (moneyline + over/under), so 3 sports daily ≈ 180 requests a month.
+Each sport uses 2 Odds API requests per run (moneyline + over/under), so the default 5 sports daily ≈ 310 requests a month.
 The free tier allows 500. Set `SPORTSBOT_MARKETS=h2h` to drop over/unders and halve that.
 
 ## Run it automatically every day (GitHub Actions)
@@ -95,7 +95,7 @@ Each day's picks are then in the run summary and in `betting-bot/picks/`.
 
 ## Tuning on past seasons
 
-`python -m sportsbot tune nba nhl nfl` downloads about two seasons of results and replays them, predicting every
+`python -m sportsbot tune nba nhl nfl ncaab ncaaf` downloads about two seasons of results and replays them, predicting every
 game before looking at its result, with many combinations of settings (how fast ratings move, home advantage,
 the back-to-back penalties, how much recent games count for totals). It chooses the best combination on the
 older games, then checks it on the most recent third, which played no part in choosing it. New settings are

@@ -4,7 +4,7 @@ import sys
 from datetime import date, datetime
 
 from . import picks as P
-from . import app_data, tracker, tune
+from . import app_data, news, tracker, tune
 from .config import ODDS_API_KEY, PICKS_DIR, SPORTS
 
 
@@ -20,8 +20,12 @@ def cmd_picks(args):
         except Exception as exc:
             print(f"[{sport}] failed: {exc}")
             continue
-        tracker.save_picks(by_sport[sport])
-    parlay = P.build_parlay([p for ps in by_sport.values() for p in ps])
+    all_picks = [p for ps in by_sport.values() for p in ps]
+    # One Perplexity request: news on the games the parlay is most likely to use.
+    P.apply_news(all_picks, news.check(day, P.parlay_candidates(all_picks)))
+    for sport_picks in by_sport.values():
+        tracker.save_picks(sport_picks)
+    parlay = P.build_parlay(all_picks)
     if parlay:
         tracker.save_parlay(parlay)
     md = P.render_markdown(day, by_sport, parlay)

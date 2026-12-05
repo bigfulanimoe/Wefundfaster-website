@@ -24,8 +24,11 @@ def game_cards(picks):
         g = games.setdefault(key, {
             "id": f"{r['sport']}-{r['away']}-at-{r['home']}".lower().replace(" ", "-").replace(".", ""),
             "sport": r["sport"], "start": r["start"], "home": r["home"], "away": r["away"],
-            "rated": bool(r["rated"]), "moneyline": None, "total": None,
+            "rated": bool(r["rated"]), "moneyline": None, "total": None, "news": None,
         })
+        if r.get("news"):
+            g["news"] = {"status": r["news"], "summary": r.get("news_summary", ""),
+                         "sources": r.get("news_sources", [])[:3]}
         value = None
         if r["value"]:
             value = {"side": r["bet_on"], "prob": _num(r["bet_prob"]), "odds": _american(r["odds"]),
@@ -65,7 +68,8 @@ def build(day, by_sport, parlay, record):
                          "game": f"{leg['away']} at {leg['home']}",
                          # Plain fields for other programs reading this file (e.g. the news-check helper).
                          "market": leg["market"], "side": leg["side"], "line": leg["line"] or None,
-                         "home": leg["home"], "away": leg["away"], "start": leg.get("start")}
+                         "home": leg["home"], "away": leg["away"], "start": leg.get("start"),
+                         "news": leg.get("news") or None, "news_summary": leg.get("news_summary", "")}
                         for leg in parlay["legs"]]}
     return {
         "date": day.isoformat(),

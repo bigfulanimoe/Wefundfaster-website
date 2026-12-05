@@ -247,7 +247,7 @@ def _legs(picks):
     """Best bettable side of each pick: its value bet if that's a favourite, else the side it leans to."""
     out = []
     for r in picks:
-        if not r["rated"] or r.get("flag"):
+        if not r["rated"] or r.get("flag") or r.get("news") == "concern":
             continue
         if r["value"] and float(r["bet_prob"]) >= 0.5:
             side, p, price = r["bet_on"], float(r["bet_prob"]), float(r["odds"])
@@ -258,6 +258,31 @@ def _legs(picks):
         out.append({"row": r, "side": side, "prob": p, "odds": price, "ev": p * price - 1,
                     "game": (r["sport"], r["home"], r["away"])})
     return out
+
+
+def parlay_candidates(picks, n_each=3):
+    """The games the parlay is most likely to use: the top few for a team to win and for an over/under."""
+    legs = sorted(_legs(picks), key=lambda leg: -leg["ev"])
+    games = []
+    for market in ("moneyline", "total"):
+        added = 0
+        for leg in legs:
+            g = leg["row"]
+            if g["market"] != market or added == n_each:
+                continue
+            added += 1
+            if not any((x["sport"], x["home"], x["away"]) == leg["game"] for x in games):
+                games.append({"sport": g["sport"], "home": g["home"], "away": g["away"]})
+    return games
+
+
+def apply_news(picks, news_by_game):
+    """Copy news check results onto every pick for those games (a worrying one keeps the game out of the parlay)."""
+    from .news import game_key
+    for r in picks:
+        info = news_by_game.get(game_key(r))
+        if info:
+            r.update(news=info["status"], news_summary=info["summary"], news_sources=info.get("sources", []))
 
 
 def build_parlay(picks):
@@ -292,7 +317,9 @@ def build_parlay(picks):
                   "away": leg["row"]["away"], "side": leg["side"], "line": leg["row"]["line"],
                   "prob": round(leg["prob"], 4), "odds": leg["odds"], "desc": describe(leg["row"], leg["side"]),
                   "detail": total_detail(leg["row"]) if leg["row"]["market"] == "total" else "",
-                  "book": leg["row"]["book"] or BOOK} for leg in (a, b)],
+                  "book": leg["row"]["book"] or BOOK, "news": leg["row"].get("news", ""),
+                  "news_summary": leg["row"].get("news_summary", ""),
+                  "news_sources": leg["row"].get("news_sources", [])} for leg in (a, b)],
         "odds": round(price, 4),
         "prob": round(prob, 4),
         "ev": round(prob * price - 1, 4),
@@ -319,6 +346,9 @@ def render_markdown(day, by_sport, parlay=None):
             detail = f" ({leg['detail']})" if leg.get("detail") else ""
             lines.append(f"{i}. **{leg['desc']}** ({leg['sport'].upper()}): {odds.american(leg['odds'])}, "
                          f"{leg['prob']:.0%} chance{detail}")
+            if leg.get("news") in ("clear", "unknown"):
+                mark = "✅ News check" if leg["news"] == "clear" else "News check"
+                lines.append(f"   - {mark}: {leg['news_summary']}")
         verdict = ("The bot thinks this pays more than it should." if parlay["ev"] >= MIN_EV else
                    "Not a value bet: the best two picks today, but the payout isn't better than fair.")
         lines.append("")
@@ -328,6 +358,16 @@ def render_markdown(day, by_sport, parlay=None):
     else:
         lines.append("Not enough games with odds today to build one.")
     lines.append("")
+
+    worrying = [p for ps in by_sport.values() for p in ps if p.get("news") == "concern" and p["market"] == "moneyline"]
+    if worrying:
+        lines.append("**📰 Left out of the parlay because of news**")
+        lines.append("")
+        for p in worrying:
+            src = p.get("news_sources") or []
+            link = f" ([source]({src[0]}))" if src else ""
+            lines.append(f"- {p['away']} @ {p['home']}: {p['news_summary']}{link}")
+        lines.append("")
 
     for sport, picks in by_sport.items():
         lines.append(f"## {sport.upper()}")

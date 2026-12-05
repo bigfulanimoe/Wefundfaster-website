@@ -264,6 +264,17 @@ class TotalsAndParlayTests(unittest.TestCase):
         self.assertIn("2-pick parlay", md)
         self.assertIn("a $10 bet pays", md)
         self.assertIn("Over/unders", md)
+        self.assertIn("By how much", md)
+        self.assertIn("| Winner | Beats |", md)
+        total_leg = next(leg for leg in par["legs"] if leg["market"] == "total")
+        self.assertIn("bot predicts", total_leg["detail"])
+        self.assertIn(total_leg["detail"], md)
+
+    def test_total_detail_says_how_far_from_the_line(self):
+        row = {"sport": "nhl", "line": 6.5, "model_total": 7.3}
+        self.assertEqual(picks.total_detail(row), "line 6.5, bot predicts 7.3 goals: 0.8 over the line")
+        row = {"sport": "nba", "line": 224.5, "model_total": 221.9}
+        self.assertEqual(picks.total_detail(row), "line 224.5, bot predicts 221.9 points: 2.6 under the line")
 
     def test_parlay_needs_two_games(self):
         rows = picks.make_picks("nba", DAY, self.elo, [odds_event("Strong", "Weak", 1.6, 2.4)], scoring=self.sc)

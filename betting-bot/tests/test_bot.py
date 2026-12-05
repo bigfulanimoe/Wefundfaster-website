@@ -7,9 +7,11 @@ from datetime import date, datetime, timedelta, timezone
 _tmp = tempfile.mkdtemp()
 os.environ["SPORTSBOT_DATA_DIR"] = os.path.join(_tmp, "data")
 os.environ["SPORTSBOT_PICKS_DIR"] = os.path.join(_tmp, "picks")
+os.environ["SPORTSBOT_BOOK"] = "any"  # most tests use made-up sportsbooks; FanDuel-only tests pass book= directly
 
 from sportsbot import elo as E  # noqa: E402
 from sportsbot import espn, odds, picks, tracker  # noqa: E402
+from sportsbot import scoring as SC  # noqa: E402
 
 DAY = date(2026, 12, 4)
 
@@ -30,13 +32,33 @@ def season(n_days=120, seed=1):
     return games
 
 
-def odds_event(home, away, home_price, away_price, when="2026-12-05T00:30:00Z"):
-    return {"commence_time": when, "home_team": home, "away_team": away, "bookmakers": [
-        {"title": "BookA", "markets": [{"key": "h2h", "outcomes": [
-            {"name": home, "price": home_price}, {"name": away, "price": away_price}]}]},
-        {"title": "BookB", "markets": [{"key": "h2h", "outcomes": [
-            {"name": home, "price": home_price - 0.05}, {"name": away, "price": away_price + 0.05}]}]},
-    ]}
+def odds_event(home, away, home_price, away_price, when="2026-12-05T00:30:00Z", total=None):
+    """Two made-up books. BookA's key is "fanduel". total=(line, over_price, under_price) adds over/unders."""
+    def book(key, title, shift):
+        markets = [{"key": "h2h", "outcomes": [
+            {"name": home, "price": home_price - shift}, {"name": away, "price": away_price + shift}]}]
+        if total:
+            line, o, u = total
+            markets.append({"key": "totals", "outcomes": [
+                {"name": "Over", "price": o - shift, "point": line}, {"name": "Under", "price": u + shift, "point": line}]})
+        return {"key": key, "title": title, "markets": markets}
+    return {"commence_time": when, "home_team": home, "away_team": away,
+            "bookmakers": [book("fanduel", "BookA", 0.0), book("bookb", "BookB", 0.05)]}
+
+
+def scoring_season(n_days=200, seed=2):
+    """Fake results where scoring is known: games involving High go high, games involving Low go low."""
+    rng = random.Random(seed)
+    pace = {"High": 120, "Low": 90, "Mid": 105, "Mid Two": 105}
+    teams = list(pace)
+    games, start = [], datetime(2026, 5, 1, tzinfo=timezone.utc)
+    for d in range(n_days):
+        h, a = rng.sample(teams, 2)
+        mean = (pace[h] + pace[a]) / 2
+        games.append({"start": (start + timedelta(days=d)).isoformat(), "home": h, "away": a,
+                      "home_score": round(rng.gauss(mean, 3)), "away_score": round(rng.gauss(mean, 3)),
+                      "final": True, "neutral": False})
+    return games
 
 
 class EloTests(unittest.TestCase):
@@ -70,6 +92,21 @@ class OddsTests(unittest.TestCase):
         self.assertAlmostEqual(m["home_prob"] + m["away_prob"], 1.0)
         self.assertEqual(m["home_best"], (1.50, "BookA"))
         self.assertEqual(m["away_best"], (2.75, "BookB"))
+
+    def test_fanduel_prices_only(self):
+        ev = odds_event("H", "A", 1.50, 2.70)
+        m = odds.summarize_market(ev, book="fanduel")
+        self.assertEqual(m["away_best"], (2.70, "BookA"))  # BookB pays more, but only FanDuel counts
+        self.assertEqual(m["books"], 2)  # both books still set the fair price
+        m = odds.summarize_market(ev, book="betmgm")
+        self.assertEqual(m["home_best"], (0.0, None))
+
+    def test_totals_summary(self):
+        t = odds.summarize_totals(odds_event("H", "A", 1.9, 1.9, total=(224.5, 1.95, 1.87)), book="fanduel")
+        self.assertEqual(t["line"], 224.5)
+        self.assertEqual(t["over_price"], (1.95, "BookA"))
+        self.assertAlmostEqual(t["over_prob"] + t["under_prob"], 1.0)
+        self.assertIsNone(odds.summarize_totals(odds_event("H", "A", 1.9, 1.9), book="fanduel"))
 
     def test_american(self):
         self.assertEqual(odds.american(2.5), "+150")
@@ -157,9 +194,141 @@ class TrackerTests(unittest.TestCase):
         n = tracker.grade(today=DAY + timedelta(days=1), fetch_day=lambda s, d: [final] if d == DAY else [])
         self.assertEqual(n, 1)
         rec = tracker.record()
-        self.assertEqual((rec["picks"], rec["pick_wins"], rec["bets"], rec["bet_wins"]), (1, 1, 1, 1))
+        self.assertEqual((rec["moneyline"]["n"], rec["moneyline"]["wins"], rec["bets"], rec["bet_wins"]), (1, 1, 1, 1))
         self.assertAlmostEqual(rec["profit"], ps[0]["stake"] * 1.0, places=2)  # +100 odds
         self.assertIn("Value bets: 1-0", tracker.format_record(rec))
+
+
+class ScoringTests(unittest.TestCase):
+    def setUp(self):
+        self.sc = SC.Scoring(0.08)
+        for g in scoring_season():
+            self.sc.update(g)
+
+    def test_learns_scoring(self):
+        high = self.sc.expected_total("High", "Mid")
+        low = self.sc.expected_total("Low", "Mid")
+        average = 2 * self.sc.league_avg()
+        self.assertGreater(high, average + 8)
+        self.assertLess(low, average - 8)
+        self.assertIsNone(SC.Scoring(0.1).expected_total("A", "B"))
+
+    def test_over_under_probabilities(self):
+        self.assertAlmostEqual(SC.over_prob(224.5, 224.5, 18), 0.5, places=6)
+        self.assertAlmostEqual(SC.over_prob(220, 224.5, 18) + SC.under_prob(220, 224.5, 18), 1.0, places=6)
+        # a whole-number line can push, so over + under < 1
+        self.assertLess(SC.over_prob(6, 6, 2.3) + SC.under_prob(6, 6, 2.3), 1.0)
+
+    def test_roundtrip(self):
+        back = SC.Scoring.from_json(self.sc.to_json(), 0.08)
+        self.assertAlmostEqual(back.expected_total("High", "Low"), self.sc.expected_total("High", "Low"))
+
+
+class TotalsAndParlayTests(unittest.TestCase):
+    def setUp(self):
+        self.elo = E.Elo(20, 50)
+        self.sc = SC.Scoring(0.08)
+        for g in season(300):
+            self.elo.update(g)
+        for g in scoring_season():
+            self.sc.update(g)
+
+    def test_under_value_when_line_too_high(self):
+        # Low-scoring teams with a line far too high: the under should be the lean and a value bet.
+        ev = [odds_event("Low", "Mid", 1.9, 1.9, total=(215.5, 1.91, 1.91))]
+        rows = picks.make_picks("nba", DAY, self.elo, ev, scoring=self.sc)
+        (tot,) = [r for r in rows if r["market"] == "total"]
+        self.assertEqual(tot["pick"], "Under")
+        self.assertTrue(tot["value"])
+        self.assertEqual(tot["bet_on"], "Under")
+        self.assertLess(tot["model_total"], 215.5)
+
+    def test_no_totals_without_scoring_or_line(self):
+        rows = picks.make_picks("nba", DAY, self.elo, [odds_event("Low", "Mid", 1.9, 1.9, total=(200.5, 1.9, 1.9))])
+        self.assertEqual([r["market"] for r in rows], ["moneyline"])
+        rows = picks.make_picks("nba", DAY, self.elo, [odds_event("Low", "Mid", 1.9, 1.9)], scoring=self.sc)
+        self.assertEqual([r["market"] for r in rows], ["moneyline"])
+
+    def test_parlay_is_one_winner_and_one_total_from_different_games(self):
+        ev = [odds_event("Strong", "Weak", 1.60, 2.40, total=(205.5, 1.91, 1.91)),
+              odds_event("Low", "Mid", 1.9, 1.9, total=(215.5, 1.91, 1.91))]
+        rows = picks.make_picks("nba", DAY, self.elo, ev, scoring=self.sc)
+        par = picks.build_parlay(rows)
+        markets = sorted(leg["market"] for leg in par["legs"])
+        self.assertEqual(markets, ["moneyline", "total"])
+        games = {(leg["home"], leg["away"]) for leg in par["legs"]}
+        self.assertEqual(len(games), 2)
+        self.assertAlmostEqual(par["odds"], par["legs"][0]["odds"] * par["legs"][1]["odds"], places=3)
+        self.assertTrue(all(leg["prob"] >= 0.5 for leg in par["legs"]))
+        md = picks.render_markdown(DAY, {"nba": rows}, par)
+        self.assertIn("2-pick parlay", md)
+        self.assertIn("a $10 bet pays", md)
+        self.assertIn("Over/unders", md)
+
+    def test_parlay_needs_two_games(self):
+        rows = picks.make_picks("nba", DAY, self.elo, [odds_event("Strong", "Weak", 1.6, 2.4)], scoring=self.sc)
+        self.assertIsNone(picks.build_parlay(rows))
+
+
+class GradingTests(unittest.TestCase):
+    def setUp(self):
+        for f in (tracker.history_path(), tracker.parlays_path()):
+            if f.exists():
+                f.unlink()
+
+    def test_side_outcomes(self):
+        g = {"home": "H", "away": "A", "home_score": 110, "away_score": 105}
+        self.assertEqual(tracker.side_outcome("moneyline", "H", "", g), "win")
+        self.assertEqual(tracker.side_outcome("moneyline", "A", "", g), "loss")
+        self.assertEqual(tracker.side_outcome("total", "Under", "220.5", g), "win")
+        self.assertEqual(tracker.side_outcome("total", "Over", "215", g), "push")
+
+    def test_grades_totals_and_parlay(self):
+        elo, sc = E.Elo(20, 50), SC.Scoring(0.08)
+        for g in season(300):
+            elo.update(g)
+        for g in scoring_season():
+            sc.update(g)
+        ev = [odds_event("Strong", "Weak", 1.60, 2.40, total=(205.5, 1.91, 1.91)),
+              odds_event("Low", "Mid", 1.9, 1.9, total=(215.5, 1.91, 1.91))]
+        rows = picks.make_picks("nba", DAY, elo, ev, scoring=sc)
+        tracker.save_picks(rows)
+        par = picks.build_parlay(rows)
+        tracker.save_parlay(par)
+        finals = [{"home": "Strong", "away": "Weak", "home_score": 104, "away_score": 99, "final": True},
+                  {"home": "Low", "away": "Mid", "home_score": 95, "away_score": 99, "final": True}]
+        tracker.grade(today=DAY + timedelta(days=1), fetch_day=lambda s, d: finals if d == DAY else [])
+        rec = tracker.record()
+        self.assertEqual(rec["total"]["n"], 2)
+        self.assertEqual(rec["moneyline"]["n"], 2)
+        (p,) = tracker.read_parlays()
+        legs_won = all(tracker.side_outcome(leg["market"], leg["side"], leg["line"],
+                                            finals[0] if leg["home"] == "Strong" else finals[1]) == "win"
+                       for leg in par["legs"])
+        self.assertEqual(p["result"], "win" if legs_won else "loss")
+        self.assertIn("Parlays: 1-0" if legs_won else "Parlays: 0-1", tracker.format_record(rec))
+
+    def test_rerun_keeps_games_that_already_started(self):
+        elo = E.Elo(20, 50)
+        early = picks.make_picks("nba", DAY, elo, [odds_event("Strong", "Weak", 1.6, 2.4),
+                                                   odds_event("Low", "Mid", 1.9, 1.9)])
+        tracker.save_picks(early)
+        later = picks.make_picks("nba", DAY, elo, [odds_event("Low", "Mid", 1.8, 2.0)])
+        tracker.save_picks(later)
+        hist = tracker.read_history()
+        self.assertEqual(sorted(r["home"] for r in hist), ["Low", "Strong"])
+
+    def test_reads_history_saved_before_totals_existed(self):
+        path = tracker.history_path()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("date,sport,start,home,away,pick,opponent,prob,model_prob,market_prob,pick_odds,bet_on,"
+                        "odds,book,ev,stake,value,rated,result,bet_result,profit\n"
+                        "2026-12-04,nba,2026-12-05T00:30Z,H,A,H,A,0.6,0.6,,,,,,,0.0,False,True,,,\n")
+        n = tracker.grade(today=DAY + timedelta(days=1), fetch_day=lambda s, d: [
+            {"home": "H", "away": "A", "home_score": 1, "away_score": 0, "final": True}])
+        self.assertEqual(n, 1)
+        (r,) = tracker.read_history()
+        self.assertEqual((r["market"], r["result"]), ("moneyline", "win"))
 
 
 if __name__ == "__main__":

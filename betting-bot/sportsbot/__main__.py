@@ -21,7 +21,10 @@ def cmd_picks(args):
             print(f"[{sport}] failed: {exc}")
             continue
         tracker.save_picks(by_sport[sport])
-    md = P.render_markdown(day, by_sport)
+    parlay = P.build_parlay([p for ps in by_sport.values() for p in ps])
+    if parlay:
+        tracker.save_parlay(parlay)
+    md = P.render_markdown(day, by_sport, parlay)
     out = PICKS_DIR / f"{day.isoformat()}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(md)

@@ -24,23 +24,29 @@ This repository holds two separate projects. Keep them separate.
 
 ### 2. The sports picks bot (`betting-bot/`)
 
-A Python bot that picks a winner for every game each day and flags "value bets".
+A Python bot that picks a winner and an over/under for every game each day, builds a 2-pick parlay (one team
+to win plus one over/under from a different game), and flags "value bets". The owner bets on FanDuel.
 
 How it works:
 1. **Team ratings (Elo).** Downloads final scores from ESPN's public scoreboard (no key needed) and rates every
    team. Wins raise a rating, losses lower it, and big wins and home games are accounted for.
-2. **Betting odds.** Gets moneyline odds from The Odds API using the GitHub secret `ODDS_API_KEY`. Removes the
-   bookmaker's margin to get the market's fair chances, and finds the best price at any sportsbook.
-3. **Blend.** Final chance = 35% ratings + 65% market (`SPORTSBOT_MODEL_WEIGHT`).
-4. **Picks.** A predicted winner for every game. A value bet is flagged when expected value is at least 3%
+2. **Scoring ratings.** Rates how much each team scores and allows (adjusted for opponent, weighted to recent
+   games) to predict each game's total for over/unders (`sportsbot/scoring.py`).
+3. **Betting odds.** Gets moneyline and over/under odds from The Odds API using the GitHub secret
+   `ODDS_API_KEY`. All US books set the market's fair chances; prices quoted are FanDuel's (`SPORTSBOT_BOOK`).
+4. **Blend.** Final chance = 35% ratings + 65% market (`SPORTSBOT_MODEL_WEIGHT`).
+5. **Picks.** A predicted winner for every game. A value bet is flagged when expected value is at least 3%
    (`SPORTSBOT_MIN_EV`). The stake is quarter-Kelly, capped at 3% of the bankroll.
-5. **Grading.** The next day it checks final scores and records results in `betting-bot/picks/history.csv`.
+6. **Parlay.** Best team to win + best over/under from another game, favourites only; graded at $10.
+7. **Grading.** The next day it checks final scores and records results in `betting-bot/picks/history.csv`
+   and `betting-bot/picks/parlays.csv`.
 
 Files:
 - `sportsbot/config.py`: settings for each sport and the defaults.
 - `sportsbot/espn.py`: scores and schedules.
 - `sportsbot/odds.py`: odds and market math.
-- `sportsbot/elo.py`: the rating system.
+- `sportsbot/elo.py`: the win rating system.
+- `sportsbot/scoring.py`: scoring ratings for over/unders.
 - `sportsbot/picks.py`: builds the picks and the daily markdown page.
 - `sportsbot/tracker.py`: saves, grades and summarizes the record.
 - `sportsbot/__main__.py`: command line (`python -m sportsbot picks|grade|record|ratings`).
@@ -53,9 +59,10 @@ them to the run summary, and commits `betting-bot/picks/` and `betting-bot/data/
 
 Settings, as GitHub repository secrets and variables:
 - Secret `ODDS_API_KEY` (required for odds and value bets). The free plan allows 500 requests a month, and
-  this bot uses one request per sport per day. The owner shares the key with another bot, so mind the total.
+  this bot uses two per sport per day (moneyline + over/under). The owner shares the key with another bot, so mind the total.
 - Variable `SPORTSBOT_SPORTS` (default `nba nhl nfl`). Choices: `nba nfl nhl mlb ncaaf ncaab`.
 - Variable `SPORTSBOT_BANKROLL` (default `1000`).
+- Variable `SPORTSBOT_BOOK` (default `fanduel`), `SPORTSBOT_MARKETS` (default `h2h,totals`).
 
 ## Rules for changes
 

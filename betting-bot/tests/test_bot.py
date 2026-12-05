@@ -281,6 +281,33 @@ class TotalsAndParlayTests(unittest.TestCase):
         self.assertIsNone(picks.build_parlay(rows))
 
 
+class AppDataTests(unittest.TestCase):
+    def test_game_cards_combine_moneyline_and_total(self):
+        from sportsbot import app_data
+        elo, sc = E.Elo(20, 50), SC.Scoring(0.08)
+        for g in season(300):
+            elo.update(g)
+        for g in scoring_season():
+            sc.update(g)
+        ev = [odds_event("Strong", "Weak", 1.60, 2.40, total=(205.5, 1.91, 1.91)),
+              odds_event("Low", "Mid", 1.9, 1.9, total=(215.5, 1.91, 1.91))]
+        rows = picks.make_picks("nba", DAY, elo, ev, scoring=sc)
+        rec = tracker.record(rows=[], parlays=[])
+        data = app_data.build(DAY, {"nba": rows}, picks.build_parlay(rows), rec)
+        self.assertEqual(len(data["games"]), 2)
+        g = next(g for g in data["games"] if g["home"] == "Low")
+        self.assertEqual(g["moneyline"]["home"]["odds"], "-111")
+        self.assertAlmostEqual(g["moneyline"]["home"]["prob"] + g["moneyline"]["away"]["prob"], 1.0, places=3)
+        self.assertEqual(g["total"]["line"], 215.5)
+        self.assertEqual(g["total"]["lean"], "Under")
+        self.assertLess(g["total"]["gap"], 0)
+        self.assertEqual(g["total"]["over"]["odds"], "-110")
+        self.assertEqual(len(data["parlay"]["legs"]), 2)
+        self.assertEqual(data["parlay"]["pays_on_10"], round(10 * data["parlay"]["decimal"], 2))
+        import json
+        json.dumps(data)  # must be valid JSON for the app
+
+
 class GradingTests(unittest.TestCase):
     def setUp(self):
         for f in (tracker.history_path(), tracker.parlays_path()):

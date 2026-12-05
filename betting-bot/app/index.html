@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090d1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Daily Picks</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2343e3a4'/%3E%3Cstop offset='1' stop-color='%236c7bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M36 10 20 36h11l-3 18 16-26H33z' fill='%23090d1a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #090d1a;
+  --bg-2: #0e1428;
+  --card: rgba(255, 255, 255, 0.045);
+  --card-strong: rgba(255, 255, 255, 0.07);
+  --line: rgba(255, 255, 255, 0.09);
+  --text: #eef1f8;
+  --muted: #8f98b3;
+  --faint: #5d6684;
+  --green: #43e3a4;
+  --blue: #6c7bff;
+  --violet: #a77bff;
+  --amber: #ffc25c;
+  --pink: #ff7aa8;
+  --red: #ff6b7a;
+  --radius: 20px;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); }
+body {
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 15px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  background: var(--bg);
+}
+/* Glows stay put while the page scrolls (a fixed layer works on iPhone, unlike background-attachment). */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(900px 520px at 85% -10%, rgba(108, 123, 255, 0.22), transparent 60%),
+    radial-gradient(700px 480px at -10% 10%, rgba(67, 227, 164, 0.16), transparent 60%),
+    radial-gradient(800px 600px at 50% 110%, rgba(167, 123, 255, 0.16), transparent 60%);
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: calc(20px + env(safe-area-inset-top)) 18px 48px; }
+.num { font-family: var(--display); font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+
+/* Header */
+.top { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+.logo {
+  width: 46px; height: 46px; border-radius: 14px; flex: none;
+  background: linear-gradient(135deg, var(--green), var(--blue));
+  display: grid; place-items: center;
+  box-shadow: 0 10px 30px -8px rgba(108, 123, 255, 0.6);
+}
+.logo svg { width: 24px; height: 24px; }
+.top h1 { font-family: var(--display); font-size: 26px; line-height: 1.1; margin: 0; letter-spacing: -0.02em; }
+.top .sub { color: var(--muted); font-size: 13px; margin-top: 3px; }
+.book-pill {
+  margin-left: auto; flex: none; font-size: 12px; font-weight: 600; color: #b9f5dc;
+  background: rgba(67, 227, 164, 0.12); border: 1px solid rgba(67, 227, 164, 0.3);
+  padding: 6px 11px; border-radius: 999px; white-space: nowrap;
+}
+
+/* Cards */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 20px 50px -30px rgba(0, 0, 0, 0.8);
+}
+section { margin-bottom: 18px; }
+.eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+  display: flex; align-items: center; gap: 8px; margin-bottom: 12px;
+}
+.eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+/* Parlay hero */
+.parlay {
+  position: relative; border-radius: 24px; padding: 1.5px;
+  background: linear-gradient(135deg, var(--amber), var(--pink) 50%, var(--violet));
+  box-shadow: 0 24px 60px -24px rgba(255, 122, 168, 0.45);
+}
+.parlay-inner {
+  border-radius: 22.5px; padding: 22px 20px 20px;
+  background:
+    radial-gradient(500px 200px at 100% 0%, rgba(255, 194, 92, 0.14), transparent 70%),
+    linear-gradient(180deg, #141a33, #0f1427);
+}
+.parlay .eyebrow { color: var(--amber); }
+.legs { display: grid; gap: 10px; }
+.leg {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center;
+  padding: 12px 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line);
+}
+.leg-n {
+  width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  font-family: var(--display); font-weight: 700; font-size: 13px; color: #1a1300;
+  background: linear-gradient(135deg, var(--amber), #ff9f6b);
+}
+.leg-title { font-weight: 600; }
+.leg-meta { color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.leg-odds { text-align: right; }
+.leg-odds .num { font-size: 17px; font-weight: 600; }
+.leg-odds small { display: block; color: var(--muted); font-size: 11.5px; }
+.payout { display: flex; align-items: center; gap: 18px; margin-top: 18px; flex-wrap: wrap; }
+.payout .big { font-size: 44px; font-weight: 700; line-height: 1; background: linear-gradient(135deg, #fff, #ffd9a0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.payout .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; }
+.payout .pays { font-size: 15px; margin-top: 4px; }
+.payout .pays b { color: var(--amber); }
+.ring { margin-left: auto; position: relative; width: 78px; height: 78px; flex: none; }
+.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.ring .val { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
+.ring .val .num { font-size: 19px; font-weight: 700; line-height: 1; }
+.ring .val small { display: block; font-size: 9.5px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 2px; }
+.verdict { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.verdict.good { color: #b9f5dc; }
+
+/* Picker */
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.chip {
+  font: 600 13px var(--body); color: var(--muted); cursor: pointer;
+  padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.03);
+  transition: all 0.15s ease;
+}
+.chip:hover { color: var(--text); }
+.chip[aria-pressed="true"] { color: #0b1020; background: var(--text); border-color: var(--text); }
+.select-wrap { position: relative; }
+.select-wrap select {
+  width: 100%; appearance: none; -webkit-appearance: none;
+  font: 600 15px var(--body); color: var(--text);
+  padding: 16px 44px 16px 16px; text-overflow: ellipsis; border-radius: 16px; cursor: pointer;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  outline: none;
+}
+.select-wrap select:focus-visible { border-color: var(--blue); box-shadow: 0 0 0 4px rgba(108, 123, 255, 0.25); }
+.select-wrap select option { background: var(--bg-2); color: var(--text); }
+.select-wrap::after {
+  content: ""; position: absolute; right: 20px; top: 50%; width: 9px; height: 9px; pointer-events: none;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: translateY(-70%) rotate(45deg);
+}
+
+/* Game detail */
+.matchup { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; text-align: center; }
+.team { display: grid; justify-items: center; gap: 8px; min-width: 0; }
+.badge {
+  width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center;
+  font-family: var(--display); font-weight: 700; font-size: 20px; color: #fff; letter-spacing: 0.02em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 12px 24px -12px rgba(0, 0, 0, 0.8);
+}
+.team-name { font-weight: 600; font-size: 14.5px; line-height: 1.25; }
+.team-role { color: var(--faint); font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; }
+.vs { display: grid; gap: 4px; justify-items: center; }
+.vs .at { font-family: var(--display); font-size: 22px; color: var(--faint); }
+.vs .time { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+.sport-tag { font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; padding: 3px 8px; border-radius: 6px; background: rgba(255, 255, 255, 0.08); color: var(--muted); }
+
+.block { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+.block h3 { margin: 0 0 4px; font-family: var(--display); font-size: 18px; letter-spacing: -0.01em; }
+.block .hint { color: var(--muted); font-size: 12.5px; margin: 0 0 14px; }
+
+.ml-row {
+  display: grid; grid-template-columns: 1fr auto; gap: 6px 14px; align-items: center;
+  padding: 12px 14px; border-radius: 14px; border: 1px solid transparent; margin-bottom: 8px;
+}
+.ml-row.picked { background: rgba(67, 227, 164, 0.07); border-color: rgba(67, 227, 164, 0.25); }
+.ml-team { font-weight: 600; display: flex; align-items: center; gap: 8px; min-width: 0; }
+.ml-team .mini { width: 22px; height: 22px; border-radius: 7px; flex: none; }
+.ml-team .tname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tag-pick { font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; color: #0b1020; background: var(--green); padding: 2px 7px; border-radius: 6px; text-transform: uppercase; flex: none; }
+.odds-pill { font-family: var(--display); font-weight: 600; font-size: 16px; padding: 6px 12px; border-radius: 10px; background: rgba(255, 255, 255, 0.07); min-width: 66px; text-align: center; }
+.bar { grid-column: 1 / -1; position: relative; height: 8px; border-radius: 99px; background: rgba(255, 255, 255, 0.07); overflow: visible; }
+.bar .fill { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: linear-gradient(90deg, var(--blue), var(--green)); }
+.bar .tick { position: absolute; top: -4px; width: 2px; height: 16px; background: var(--text); opacity: 0.55; border-radius: 2px; }
+.bar-legend { grid-column: 1 / -1; display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.bar-legend b { color: var(--text); font-weight: 600; }
+
+.ou-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.line-big { font-size: 40px; font-weight: 700; line-height: 1; }
+.line-big small { font-family: var(--body); font-size: 13px; color: var(--muted); font-weight: 500; margin-left: 6px; }
+.predict { text-align: right; }
+.predict .num { font-size: 22px; font-weight: 600; }
+.predict small { display: block; color: var(--muted); font-size: 12px; }
+.gauge { position: relative; height: 56px; margin: 18px 4px 6px; }
+.gauge .track { position: absolute; left: 0; right: 0; top: 26px; height: 6px; border-radius: 99px; background: linear-gradient(90deg, rgba(167, 123, 255, 0.35), rgba(255, 255, 255, 0.08) 50%, rgba(67, 227, 164, 0.35)); }
+.gauge .span { position: absolute; top: 26px; height: 6px; border-radius: 99px; }
+.gauge .mark { position: absolute; top: 14px; width: 2px; height: 30px; background: var(--text); border-radius: 2px; transform: translateX(-1px); }
+.gauge .mark-label { position: absolute; top: 46px; transform: translateX(-50%); font-size: 11px; color: var(--muted); white-space: nowrap; }
+.gauge .dot { position: absolute; top: 19px; width: 20px; height: 20px; border-radius: 50%; transform: translateX(-10px); border: 3px solid var(--bg-2); box-shadow: 0 0 0 2px currentColor, 0 0 18px currentColor; background: currentColor; }
+.gauge .dot-label { position: absolute; top: -2px; transform: translateX(-50%); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.gauge .end { position: absolute; top: 46px; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 700; }
+.gap-line { font-size: 14.5px; margin: 14px 0 14px; }
+.gap-line b { font-family: var(--display); }
+.ou-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.ou-tile { padding: 14px; border-radius: 14px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.03); }
+.ou-tile.lean { border-color: currentColor; background: rgba(255, 255, 255, 0.06); }
+.ou-tile.over { color: var(--green); }
+.ou-tile.under { color: var(--violet); }
+.ou-tile .side { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; }
+.ou-tile.over .tag-pick { background: var(--green); }
+.ou-tile.under .tag-pick { background: var(--violet); }
+.ou-tile .side { gap: 6px; white-space: nowrap; }
+.ou-tile .row { display: flex; flex-wrap: wrap; gap: 2px 8px; justify-content: space-between; align-items: baseline; margin-top: 8px; color: var(--text); }
+.ou-tile .row small { white-space: nowrap; }
+.ou-tile .row .num { font-size: 22px; font-weight: 600; }
+.ou-tile .row small { color: var(--muted); font-size: 12px; }
+
+.value {
+  margin-top: 14px; padding: 12px 14px; border-radius: 14px; font-size: 13.5px;
+  background: linear-gradient(90deg, rgba(67, 227, 164, 0.14), rgba(67, 227, 164, 0.04));
+  border: 1px solid rgba(67, 227, 164, 0.3); color: #d6fbea;
+  display: flex; gap: 10px; align-items: flex-start;
+}
+.value svg { flex: none; margin-top: 1px; }
+.none { color: var(--muted); font-size: 13.5px; padding: 10px 0 2px; }
+.warn { color: var(--amber); font-size: 12.5px; margin-top: 12px; }
+
+/* Board */
+.board { display: grid; gap: 8px; }
+.board-row {
+  display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; align-items: center; text-align: left;
+  width: 100%; padding: 12px 14px; border-radius: 14px; cursor: pointer;
+  font: inherit; color: inherit; background: rgba(255, 255, 255, 0.03); border: 1px solid var(--line);
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+.board-row:hover { background: rgba(255, 255, 255, 0.06); }
+.board-row[aria-current="true"] { border-color: rgba(108, 123, 255, 0.7); background: rgba(108, 123, 255, 0.1); }
+.board-row .when { color: var(--muted); font-size: 12px; line-height: 1.3; }
+.board-row .when b { display: block; color: var(--text); font-size: 13px; font-weight: 600; }
+.board-row .teams { min-width: 0; }
+.board-row .teams div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; }
+.board-row .teams .w { font-weight: 700; }
+.board-row .teams .l { color: var(--muted); }
+.board-row .leans { text-align: right; font-size: 12px; color: var(--muted); display: grid; gap: 3px; justify-items: end; }
+.mini-pill { font-weight: 700; font-size: 11.5px; padding: 3px 8px; border-radius: 7px; background: rgba(255, 255, 255, 0.07); color: var(--text); white-space: nowrap; }
+.mini-pill.v { background: rgba(67, 227, 164, 0.16); color: var(--green); }
+
+/* Record */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat { padding: 16px; border-radius: 16px; background: rgba(255, 255, 255, 0.035); border: 1px solid var(--line); }
+.stat .k { color: var(--muted); font-size: 12px; font-weight: 600; }
+.stat .v { font-size: 28px; font-weight: 700; margin-top: 6px; line-height: 1; }
+.stat .s { color: var(--faint); font-size: 12px; margin-top: 6px; }
+.pos { color: var(--green); }
+.neg { color: var(--red); }
+
+footer { color: var(--faint); font-size: 12px; text-align: center; margin-top: 28px; line-height: 1.6; }
+footer b { color: var(--muted); }
+
+/* States */
+.skeleton { border-radius: 12px; background: linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.09), rgba(255,255,255,0.04)); background-size: 200% 100%; animation: shimmer 1.4s infinite linear; }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+.fade-in { animation: fade 0.35s ease both; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .skeleton, .fade-in { animation: none; } }
+@media (max-width: 420px) {
+  .wrap { padding-left: 14px; padding-right: 14px; }
+  .card { padding: 16px; }
+  .badge { width: 54px; height: 54px; font-size: 17px; border-radius: 17px; }
+  .payout .big { font-size: 38px; }
+  .book-pill { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M13.5 2 5 13.5h6L9.5 22 19 9.5h-6.2z" fill="#090d1a"/></svg>
+    </div>
+    <div>
+      <h1>Daily Picks</h1>
+      <div class="sub" id="sub">Loading today's games…</div>
+    </div>
+    <div class="book-pill" id="book" hidden></div>
+  </header>
+
+  <main id="app">
+    <div class="card"><div class="skeleton" style="height:150px"></div></div>
+  </main>
+
+  <footer>
+    Picks are predictions, not guarantees. Odds move, so check the price on FanDuel before you bet.<br>
+    Only bet what you can afford to lose. Need help? Call or text <b>1-800-GAMBLER</b>.
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  };
+  const pct = (p) => (p == null ? "–" : Math.round(p * 100) + "%");
+  const SPORT = { nba: "NBA", nfl: "NFL", nhl: "NHL", mlb: "MLB", ncaaf: "NCAAF", ncaab: "NCAAB" };
+  const timeOf = (iso) => new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  const TWO_WORD = ["Trail Blazers", "Red Wings", "Maple Leafs", "Golden Knights", "Blue Jackets", "Red Sox", "White Sox", "Blue Jays"];
+  const short = (name) => TWO_WORD.find((n) => name.endsWith(n)) || name.split(" ").slice(-1)[0];
+
+  function hue(name) {
+    let h = 0;
+    for (const c of name) h = (h * 31 + c.charCodeAt(0)) % 360;
+    return h;
+  }
+  function teamColor(name) {
+    const h = hue(name);
+    return `linear-gradient(135deg, hsl(${h} 72% 58%), hsl(${(h + 40) % 360} 70% 40%))`;
+  }
+  function initials(name) {
+    const words = name.replace(/[^A-Za-z ]/g, "").split(" ").filter(Boolean);
+    return (words.length > 1 ? words.map((w) => w[0]).join("") : name.slice(0, 3)).slice(0, 3).toUpperCase();
+  }
+  function badge(name, cls = "badge") {
+    const b = el("div", cls, cls === "badge" ? initials(name) : null);
+    b.style.background = teamColor(name);
+    b.setAttribute("aria-hidden", "true");
+    return b;
+  }
+  const valueIcon = () => {
+    const s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("width", "18"); s.setAttribute("height", "18");
+    s.innerHTML = '<path d="M12 2l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 16.9 6.1 20l1.3-6.5L2.5 8.9l6.6-.8z" fill="#43e3a4"/>';
+    return s;
+  };
+
+  let DATA = null;
+  let sportFilter = "all";
+  let selected = null;
+
+  fetch("latest.json", { cache: "no-store" })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => { DATA = d; start(); })
+    .catch(() => {
+      $("#sub").textContent = "Couldn't load today's picks.";
+      $("#app").replaceChildren(el("div", "card none", "The picks file isn't available yet. It's created each morning when the bot runs. Try again in a few minutes."));
+    });
+
+  function start() {
+    const day = new Date(DATA.date + "T12:00:00");
+    const updated = new Date(DATA.generated);
+    $("#sub").textContent = day.toLocaleDateString([], { weekday: "long", month: "long", day: "numeric" }) +
+      " · updated " + updated.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+    const book = $("#book");
+    book.textContent = DATA.book + " odds";
+    book.hidden = false;
+
+    const fromHash = decodeURIComponent(location.hash.slice(1));
+    const games = DATA.games;
+    selected = (games.find((g) => g.id === fromHash) || bestGame(games) || {}).id || null;
+    render();
+  }
+
+  function bestGame(games) {
+    const withValue = games.filter((g) => (g.moneyline && g.moneyline.value) || (g.total && g.total.value));
+    return withValue[0] || games[0];
+  }
+
+  function visibleGames() {
+    return DATA.games.filter((g) => sportFilter === "all" || g.sport === sportFilter);
+  }
+
+  function render() {
+    const app = $("#app");
+    app.replaceChildren();
+    app.append(parlaySection(), pickerSection(), detailSection(), boardSection(), recordSection());
+  }
+
+  /* ---------- parlay ---------- */
+  function parlaySection() {
+    const sec = el("section");
+    const outer = el("div", "parlay fade-in");
+    const inner = el("div", "parlay-inner");
+    outer.append(inner);
+    sec.append(outer);
+    const eb = el("div", "eyebrow");
+    eb.append(el("span", "dot"), document.createTextNode("Today's 2-pick parlay"));
+    inner.append(eb);
+    const p = DATA.parlay;
+    if (!p) {
+      inner.append(el("div", "none", "Not enough games with odds today to build a parlay."));
+      return sec;
+    }
+    const legs = el("div", "legs");
+    p.legs.forEach((leg, i) => {
+      const row = el("div", "leg");
+      row.append(el("div", "leg-n", String(i + 1)));
+      const mid = el("div");
+      mid.append(el("div", "leg-title", leg.desc.replace(/ \(.*\)$/, "")));
+      mid.append(el("div", "leg-meta", (SPORT[leg.sport] || leg.sport.toUpperCase()) + " · " + leg.game));
+      if (leg.detail) mid.append(el("div", "leg-meta", "Bot predicts " + leg.detail.split("predicts ")[1]));
+      const right = el("div", "leg-odds");
+      right.append(el("span", "num", leg.odds));
+      right.append(el("small", null, pct(leg.prob) + " chance"));
+      row.append(mid, right);
+      legs.append(row);
+    });
+    inner.append(legs);
+
+    const pay = el("div", "payout");
+    const left = el("div");
+    left.append(el("div", "label", "Parlay odds"));
+    left.append(el("div", "big num", p.odds));
+    const pays = el("div", "pays");
+    pays.append(document.createTextNode("$10 bet pays "));
+    pays.append(el("b", "num", "$" + p.pays_on_10.toFixed(2)));
+    left.append(pays);
+    pay.append(left, ring(p.prob));
+    inner.append(pay);
+    const good = p.ev >= 0.03;
+    inner.append(el("div", "verdict" + (good ? " good" : ""),
+      good ? "✓ The bot thinks this parlay pays more than it should." : "The best two picks today, but the payout isn't better than fair."));
+    return sec;
+  }
+
+  function ring(prob) {
+    const wrap = el("div", "ring");
+    const r = 32, c = 2 * Math.PI * r;
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 78 78");
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", pct(prob) + " chance both picks hit");
+    const defs = document.createElementNS(ns, "defs");
+    defs.innerHTML = '<linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc25c"/><stop offset="1" stop-color="#ff7aa8"/></linearGradient>';
+    const bg = document.createElementNS(ns, "circle");
+    bg.setAttribute("cx", 39); bg.setAttribute("cy", 39); bg.setAttribute("r", r);
+    bg.setAttribute("fill", "none"); bg.setAttribute("stroke", "rgba(255,255,255,0.1)"); bg.setAttribute("stroke-width", 7);
+    const fg = bg.cloneNode();
+    fg.setAttribute("stroke", "url(#rg)"); fg.setAttribute("stroke-linecap", "round");
+    fg.setAttribute("stroke-dasharray", `${c * prob} ${c}`);
+    svg.append(defs, bg, fg);
+    const val = el("div", "val");
+    const inner = el("div");
+    inner.append(el("div", "num", pct(prob)), el("small", null, "both hit"));
+    val.append(inner);
+    wrap.append(svg, val);
+    return wrap;
+  }
+
+  /* ---------- picker ---------- */
+  function pickerSection() {
+    const sec = el("section", "card");
+    const eb = el("div", "eyebrow");
+    eb.append(el("span", "dot"), document.createTextNode("Pick a game"));
+    sec.append(eb);
+    const sports = [...new Set(DATA.games.map((g) => g.sport))];
+    if (sports.length > 1) {
+      const chips = el("div", "chips");
+      for (const s of ["all", ...sports]) {
+        const b = el("button", "chip", s === "all" ? "All games" : SPORT[s] || s.toUpperCase());
+        b.type = "button";
+        b.setAttribute("aria-pressed", String(sportFilter === s));
+        b.addEventListener("click", () => {
+          sportFilter = s;
+          const vis = visibleGames();
+          if (!vis.some((g) => g.id === selected)) selected = vis[0] ? vis[0].id : null;
+          render();
+        });
+        chips.append(b);
+      }
+      sec.append(chips);
+    }
+    const games = visibleGames();
+    if (!games.length) {
+      sec.append(el("div", "none", "No games today."));
+      return sec;
+    }
+    const wrap = el("div", "select-wrap");
+    const sel = el("select");
+    sel.setAttribute("aria-label", "Choose a game");
+    for (const g of games) {
+      const o = new Option(`${timeOf(g.start)} · ${SPORT[g.sport] || g.sport.toUpperCase()} · ${short(g.away)} @ ${short(g.home)}`, g.id);
+      sel.append(o);
+    }
+    sel.value = selected;
+    sel.addEventListener("change", () => select(sel.value));
+    wrap.append(sel);
+    sec.append(wrap);
+    return sec;
+  }
+
+  function select(id, scroll) {
+    selected = id;
+    history.replaceState(null, "", "#" + encodeURIComponent(id));
+    render();
+    if (scroll) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  /* ---------- game detail ---------- */
+  function detailSection() {
+    const sec = el("section", "card fade-in");
+    sec.id = "detail";
+    const g = DATA.games.find((x) => x.id === selected);
+    if (!g) {
+      sec.append(el("div", "none", "Choose a game above."));
+      return sec;
+    }
+    const m = el("div", "matchup");
+    const team = (name, role) => {
+      const t = el("div", "team");
+      t.append(badge(name), el("div", "team-name", name), el("div", "team-role", role));
+      return t;
+    };
+    const vs = el("div", "vs");
+    vs.append(el("span", "sport-tag", SPORT[g.sport] || g.sport.toUpperCase()), el("div", "at", "@"), el("div", "time", timeOf(g.start)));
+    m.append(team(g.away, "Away"), vs, team(g.home, "Home"));
+    sec.append(m);
+
+    sec.append(moneylineBlock(g));
+    sec.append(totalBlock(g));
+    if (!g.rated) sec.append(el("div", "warn", "⚠ One of these teams has no rating yet, so the bot is mostly guessing on this game."));
+    return sec;
+  }
+
+  function moneylineBlock(g) {
+    const b = el("div", "block");
+    b.append(el("h3", null, "Who wins"));
+    b.append(el("p", "hint", "Moneyline. The bar is the bot's win chance; the white mark is what the odds imply."));
+    const ml = g.moneyline;
+    if (!ml) { b.append(el("div", "none", "No moneyline for this game.")); return b; }
+    for (const side of ["away", "home"]) {
+      const name = g[side], s = ml[side];
+      const row = el("div", "ml-row" + (ml.pick === name ? " picked" : ""));
+      const t = el("div", "ml-team");
+      t.append(badge(name, "mini"), el("span", "tname", name));
+      if (ml.pick === name) t.append(el("span", "tag-pick", "Pick"));
+      row.append(t, el("div", "odds-pill", s.odds || "–"));
+      const bar = el("div", "bar");
+      const fill = el("div", "fill");
+      fill.style.width = Math.round((s.prob || 0) * 100) + "%";
+      bar.append(fill);
+      if (s.market != null) {
+        const tick = el("div", "tick");
+        tick.style.left = `calc(${(s.market * 100).toFixed(1)}% - 1px)`;
+        bar.append(tick);
+      }
+      bar.setAttribute("role", "img");
+      bar.setAttribute("aria-label", `${name}: bot ${pct(s.prob)}, odds imply ${pct(s.market)}`);
+      const leg = el("div", "bar-legend");
+      const a = el("span"); a.append(document.createTextNode("Bot: "), el("b", null, pct(s.prob)));
+      const c = el("span"); c.append(document.createTextNode("Odds imply: "), el("b", null, pct(s.market)));
+      leg.append(a, c);
+      row.append(bar, leg);
+      b.append(row);
+    }
+    if (ml.value) b.append(valueNote(ml.value));
+    return b;
+  }
+
+  function totalBlock(g) {
+    const b = el("div", "block");
+    b.append(el("h3", null, "Over / Under"));
+    const t = g.total;
+    if (!t) {
+      b.append(el("p", "hint", "Total combined score."));
+      b.append(el("div", "none", "No over/under posted for this game yet."));
+      return b;
+    }
+    b.append(el("p", "hint", `Total combined ${t.unit} by both teams.`));
+    const head = el("div", "ou-head");
+    const line = el("div", "line-big num", String(t.line));
+    line.append(el("small", null, "FanDuel line"));
+    const pred = el("div", "predict");
+    pred.append(el("div", "num", t.predicted.toFixed(1)), el("small", null, "Bot predicts"));
+    head.append(line, pred);
+    b.append(head);
+    b.append(gauge(t));
+
+    const gl = el("div", "gap-line");
+    if (Math.abs(t.gap) < 0.05) {
+      gl.append(document.createTextNode("The bot's prediction is right on the line: a coin flip."));
+    } else {
+      const over = t.gap > 0;
+      gl.append(document.createTextNode("Bot expects "));
+      const n = el("b", over ? "pos" : null, `${Math.abs(t.gap).toFixed(1)} ${t.unit} ${over ? "over" : "under"}`);
+      if (!over) n.style.color = "var(--violet)";
+      gl.append(n, document.createTextNode(" the line."));
+    }
+    b.append(gl);
+
+    const tiles = el("div", "ou-tiles");
+    for (const side of ["over", "under"]) {
+      const s = t[side];
+      const isLean = t.lean.toLowerCase() === side;
+      const tile = el("div", `ou-tile ${side}` + (isLean ? " lean" : ""));
+      const head = el("div", "side");
+      head.append(el("span", null, `${side === "over" ? "Over" : "Under"} ${t.line}`));
+      if (isLean) head.append(el("span", "tag-pick", "Lean"));
+      const row = el("div", "row");
+      row.append(el("span", "num", s.odds || "–"), el("small", null, pct(s.prob) + " chance"));
+      tile.append(head, row);
+      tiles.append(tile);
+    }
+    b.append(tiles);
+    if (t.value) b.append(valueNote(t.value));
+    return b;
+  }
+
+  function gauge(t) {
+    const g = el("div", "gauge");
+    g.setAttribute("role", "img");
+    g.setAttribute("aria-label", `Line ${t.line}, bot predicts ${t.predicted.toFixed(1)}`);
+    const base = { points: 12, goals: 1.5, runs: 2 }[t.unit] || 10;
+    const half = Math.max(base, Math.abs(t.gap) * 1.6);
+    const lo = t.line - half, hi = t.line + half;
+    const x = (v) => Math.min(98, Math.max(2, ((v - lo) / (hi - lo)) * 100));
+    const over = t.gap >= 0;
+    const color = over ? "var(--green)" : "var(--violet)";
+    const track = el("div", "track");
+    const span = el("div", "span");
+    const a = x(t.line), c = x(t.predicted);
+    span.style.left = Math.min(a, c) + "%";
+    span.style.width = Math.abs(c - a) + "%";
+    span.style.background = color;
+    span.style.boxShadow = `0 0 14px ${color}`;
+    const mark = el("div", "mark"); mark.style.left = a + "%";
+    const ml = el("div", "mark-label", "Line " + t.line); ml.style.left = a + "%";
+    const dot = el("div", "dot"); dot.style.left = c + "%"; dot.style.color = color;
+    const dl = el("div", "dot-label num", t.predicted.toFixed(1)); dl.style.left = c + "%"; dl.style.color = color;
+    const eu = el("div", "end", "Under"); eu.style.left = "0"; eu.style.color = "var(--violet)";
+    const eo = el("div", "end", "Over"); eo.style.right = "0"; eo.style.color = "var(--green)";
+    g.append(track, span, mark, ml, dot, dl, eu, eo);
+    // Keep the end labels clear of the line label when the line sits near an edge.
+    if (a < 22) eu.hidden = true;
+    if (a > 78) eo.hidden = true;
+    return g;
+  }
+
+  function valueNote(v) {
+    const n = el("div", "value");
+    n.append(valueIcon());
+    const txt = el("div");
+    const head = el("b", null, "Value bet: " + v.desc.replace(/ \(.*\)$/, "") + " " + v.odds);
+    txt.append(head, document.createTextNode(
+      ` — the bot gives it a ${pct(v.prob)} chance, so the payout looks too generous. Suggested bet: $${(v.stake || 0).toFixed(0)}.`));
+    n.append(txt);
+    return n;
+  }
+
+  /* ---------- board ---------- */
+  function boardSection() {
+    const sec = el("section", "card");
+    const eb = el("div", "eyebrow");
+    eb.append(el("span", "dot"), document.createTextNode("All of today's games"));
+    sec.append(eb);
+    const games = visibleGames();
+    if (!games.length) { sec.append(el("div", "none", "No games today.")); return sec; }
+    const board = el("div", "board");
+    for (const g of games) {
+      const row = el("button", "board-row");
+      row.type = "button";
+      row.setAttribute("aria-current", String(g.id === selected));
+      const when = el("div", "when");
+      when.append(el("b", null, timeOf(g.start)), document.createTextNode(SPORT[g.sport] || g.sport.toUpperCase()));
+      const teams = el("div", "teams");
+      const pick = g.moneyline && g.moneyline.pick;
+      for (const side of ["away", "home"]) {
+        const d = el("div", g[side] === pick ? "w" : "l", (side === "home" ? "@ " : "") + short(g[side]));
+        d.title = g[side];
+        teams.append(d);
+      }
+      const leans = el("div", "leans");
+      if (g.moneyline) {
+        const p = g.moneyline[g.moneyline.pick === g.home ? "home" : "away"].prob;
+        leans.append(el("span", "mini-pill" + (g.moneyline.value ? " v" : ""), `${short(g.moneyline.pick)} ${pct(p)}`));
+      }
+      if (g.total) {
+        leans.append(el("span", "mini-pill" + (g.total.value ? " v" : ""), `${g.total.lean[0]} ${g.total.line} · ${g.total.predicted.toFixed(1)}`));
+      }
+      row.append(when, teams, leans);
+      row.addEventListener("click", () => select(g.id, true));
+      board.append(row);
+    }
+    sec.append(board);
+    return sec;
+  }
+
+  /* ---------- record ---------- */
+  function recordSection() {
+    const sec = el("section", "card");
+    const eb = el("div", "eyebrow");
+    eb.append(el("span", "dot"), document.createTextNode("The bot's record"));
+    sec.append(eb);
+    const r = DATA.record;
+    const stats = el("div", "stats");
+    const wl = (x) => (x.n ? `${x.wins}–${x.n - x.wins}` : "0–0");
+    const rate = (x) => (x.n ? `${Math.round((x.wins / x.n) * 100)}% right` : "None graded yet");
+    const stat = (k, v, s, cls) => {
+      const d = el("div", "stat");
+      d.append(el("div", "k", k), el("div", "v num" + (cls ? " " + cls : ""), v), el("div", "s", s));
+      return d;
+    };
+    const money = (v) => (v >= 0 ? "+$" : "−$") + Math.abs(v).toFixed(2);
+    stats.append(
+      stat("Winners", wl(r.winners), rate(r.winners)),
+      stat("Over/unders", wl(r.totals), rate(r.totals)),
+      stat("Parlays ($10 each)", wl(r.parlays), r.parlays.n ? money(r.parlays.profit) + " profit" : "None graded yet",
+        r.parlays.n ? (r.parlays.profit >= 0 ? "pos" : "neg") : ""),
+      stat("Value bets", money(r.value_bets.profit), r.value_bets.n ? `${r.value_bets.wins}–${r.value_bets.losses} · ${(r.value_bets.roi * 100).toFixed(1)}% return` : "None graded yet",
+        r.value_bets.n ? (r.value_bets.profit >= 0 ? "pos" : "neg") : ""),
+    );
+    sec.append(stats);
+    return sec;
+  }
+})();
+</script>
+</body>
+</html>

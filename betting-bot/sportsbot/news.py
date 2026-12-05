@@ -55,7 +55,8 @@ def _question(day, games, late=False):
     return (
         intro + "\n".join(lines) + "\n\n"
         "Reply with ONLY this JSON and nothing else:\n"
-        '{"games": [{"n": 1, "concern": true, "summary": "one short sentence"}]}\n'
+        '{"games": [{"n": 1, "concern": true, "summary": "one short sentence", "source": "https://..."}]}\n'
+        '"source" is the web address of the article the summary comes from (leave it "" if there is none).\n'
         'Use "concern": true only for significant news about an important player or the starting goalie or '
         'quarterback. If nothing significant was found, use "concern": false and "summary": "No major news found."'
     )
@@ -145,7 +146,8 @@ def parse_answer(text, n_games):
             continue
         if 1 <= n <= n_games:
             summary = re.sub(r"\s*\[(web:)?\d+\]", "", str(g.get("summary") or "")).strip()
-            out[n] = (g.get("concern") is True, summary or "No details given.")
+            source = g.get("source") if isinstance(g.get("source"), str) and g["source"].startswith("http") else ""
+            out[n] = (g.get("concern") is True, summary or "No details given.", source)
     return out
 
 
@@ -178,10 +180,12 @@ def check(day, games, post=None, late_at=None):
     result = {}
     for i, k in enumerate(keys, 1):
         if i in found:
-            concern, summary = found[i]
-            # Perplexity gives one list of sources for the whole answer, so show it only where news was found.
-            result[k] = {"status": "concern" if concern else "clear", "summary": summary,
-                         "sources": urls if concern else []}
+            concern, summary, source = found[i]
+            # Each game's own source if given; otherwise the answer's sources, but only when one game had news
+            # (with several, there's no telling which link is which game's).
+            n_concerns = sum(1 for f in found.values() if f[0])
+            sources = [source] if source else (urls if concern and n_concerns == 1 else [])
+            result[k] = {"status": "concern" if concern else "clear", "summary": summary, "sources": sources}
         else:
             result[k] = {"status": "unknown", "summary": "The news check didn't cover this game.", "sources": []}
     path.parent.mkdir(parents=True, exist_ok=True)

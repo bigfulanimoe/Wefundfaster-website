@@ -62,7 +62,11 @@ def build(day, by_sport, parlay, record):
                "ev": parlay["ev"], "pays_on_10": round(10 * parlay["odds"], 2),
                "legs": [{"sport": leg["sport"], "desc": leg["desc"], "detail": leg.get("detail", ""),
                          "odds": odds.american(leg["odds"]), "prob": leg["prob"],
-                         "game": f"{leg['away']} at {leg['home']}"} for leg in parlay["legs"]]}
+                         "game": f"{leg['away']} at {leg['home']}",
+                         # Plain fields for other programs reading this file (e.g. the news-check helper).
+                         "market": leg["market"], "side": leg["side"], "line": leg["line"] or None,
+                         "home": leg["home"], "away": leg["away"], "start": leg.get("start")}
+                        for leg in parlay["legs"]]}
     return {
         "date": day.isoformat(),
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),

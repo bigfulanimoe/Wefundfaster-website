@@ -287,7 +287,8 @@ def build_parlay(picks):
     prob = a["prob"] * b["prob"]
     return {
         "date": a["row"]["date"],
-        "legs": [{"sport": leg["row"]["sport"], "market": leg["row"]["market"], "home": leg["row"]["home"],
+        "legs": [{"sport": leg["row"]["sport"], "market": leg["row"]["market"], "start": leg["row"]["start"],
+                  "home": leg["row"]["home"],
                   "away": leg["row"]["away"], "side": leg["side"], "line": leg["row"]["line"],
                   "prob": round(leg["prob"], 4), "odds": leg["odds"], "desc": describe(leg["row"], leg["side"]),
                   "detail": total_detail(leg["row"]) if leg["row"]["market"] == "total" else "",

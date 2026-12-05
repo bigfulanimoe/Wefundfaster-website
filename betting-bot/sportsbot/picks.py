@@ -95,6 +95,22 @@ def _local_day(iso_ts):
     return datetime.fromisoformat(iso_ts.replace("Z", "+00:00")).astimezone(TZ).date()
 
 
+UNITS = {"nhl": "goals", "mlb": "runs"}
+
+
+def unit(sport):
+    return UNITS.get(sport, "points")
+
+
+def total_detail(row):
+    """e.g. 'line 6.5, bot predicts 7.3 goals: 0.8 over the line'."""
+    line, predicted = float(row["line"]), float(row["model_total"])
+    gap = predicted - line
+    where = "over" if gap > 0 else "under" if gap < 0 else "right on"
+    by = f"{abs(gap):.1f} {where} the line" if gap else "right on the line"
+    return f"line {line:g}, bot predicts {predicted:.1f} {unit(row['sport'])}: {by}"
+
+
 def describe(row, side=None):
     """Plain description of a bet, e.g. 'Boston Celtics to win' or 'Under 224.5 (Pistons @ Celtics)'."""
     side = side or row["pick"]
@@ -252,6 +268,7 @@ def build_parlay(picks):
         "legs": [{"sport": leg["row"]["sport"], "market": leg["row"]["market"], "home": leg["row"]["home"],
                   "away": leg["row"]["away"], "side": leg["side"], "line": leg["row"]["line"],
                   "prob": round(leg["prob"], 4), "odds": leg["odds"], "desc": describe(leg["row"], leg["side"]),
+                  "detail": total_detail(leg["row"]) if leg["row"]["market"] == "total" else "",
                   "book": leg["row"]["book"] or BOOK} for leg in (a, b)],
         "odds": round(price, 4),
         "prob": round(prob, 4),
@@ -276,8 +293,9 @@ def render_markdown(day, by_sport, parlay=None):
     lines.append("")
     if parlay:
         for i, leg in enumerate(parlay["legs"], 1):
+            detail = f" ({leg['detail']})" if leg.get("detail") else ""
             lines.append(f"{i}. **{leg['desc']}** ({leg['sport'].upper()}): {odds.american(leg['odds'])}, "
-                         f"{leg['prob']:.0%} chance")
+                         f"{leg['prob']:.0%} chance{detail}")
         verdict = ("The bot thinks this pays more than it should." if parlay["ev"] >= MIN_EV else
                    "Not a value bet: the best two picks today, but the payout isn't better than fair.")
         lines.append("")
@@ -304,14 +322,14 @@ def render_markdown(day, by_sport, parlay=None):
                     opp = p["away"] if p["bet_on"] == p["home"] else p["home"]
                     desc = f"{p['bet_on']} to win vs {opp}"
                 else:
-                    desc = describe(p, p["bet_on"])
+                    desc = f"{describe(p, p['bet_on'])}: {total_detail(p)}"
                 lines.append(f"| {desc} | {float(p['bet_prob']):.1%} | {odds.american(p['odds'])} | "
                              f"{p['book']} | {p['ev']:+.1%} | ${p['stake']:.2f} |")
             lines.append("")
         ml = [p for p in picks if p["market"] == "moneyline"]
         lines.append("**Every game: predicted winner**")
         lines.append("")
-        lines.append("| Winner | over | Win prob | Model | Market | Odds |")
+        lines.append("| Winner | Beats | Win prob | Model | Market | Odds |")
         lines.append("|---|---|---|---|---|---|")
         for p in ml:
             mk = f"{p['market_prob']:.1%}" if p["market_prob"] != "" else "–"
@@ -323,13 +341,19 @@ def render_markdown(day, by_sport, parlay=None):
         if tots:
             lines.append("**Over/unders**")
             lines.append("")
-            lines.append("| Game | Line | Bot predicts | Lean | Chance | Odds |")
-            lines.append("|---|---|---|---|---|---|")
+            lines.append(f"| Game | Line | Bot predicts | By how much | Lean | Chance | Odds |")
+            lines.append("|---|---|---|---|---|---|---|")
+            u = unit(sport)
             for p in tots:
                 od = odds.american(p["pick_odds"]) if p["pick_odds"] else "–"
                 flag = "" if p["rated"] else " ⚠"
-                lines.append(f"| {p['away']} @ {p['home']}{flag} | {float(p['line']):g} | {p['model_total']} | "
-                             f"{p['pick']} | {p['prob']:.1%} | {od} |")
+                gap = float(p["model_total"]) - float(p["line"])
+                by = f"{abs(gap):.1f} {u} {'over' if gap > 0 else 'under'}" if round(gap, 1) else "right on the line"
+                lines.append(f"| {p['away']} @ {p['home']}{flag} | {float(p['line']):g} | {float(p['model_total']):.1f} | "
+                             f"{by} | {p['pick']} {float(p['line']):g} | {p['prob']:.1%} | {od} |")
+            lines.append("")
+            lines.append("_Lean mixes the bot's predicted total with the betting market, so when the prediction is "
+                         "close to the line the lean can point the other way._")
             lines.append("")
     lines.append("⚠ = a team has no rating yet, so the model is guessing. "
                  "Odds move; check the price before betting. Bet only what you can afford to lose.")

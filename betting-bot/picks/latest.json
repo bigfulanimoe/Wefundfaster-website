@@ -1,0 +1,668 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T07:22:53+00:00",
+ "book": "FanDuel",
+ "sports": [
+  "nba",
+  "nhl",
+  "nfl"
+ ],
+ "games": [
+  {
+   "id": "nhl-detroit-red-wings-at-boston-bruins",
+   "sport": "nhl",
+   "start": "2026-12-05T18:10:00Z",
+   "home": "Boston Bruins",
+   "away": "Detroit Red Wings",
+   "rated": true,
+   "moneyline": {
+    "pick": "Boston Bruins",
+    "home": {
+     "odds": "-175",
+     "prob": 0.6119,
+     "model": 0.6328,
+     "market": 0.6006
+    },
+    "away": {
+     "odds": "+146",
+     "prob": 0.3881,
+     "model": 0.3672,
+     "market": 0.3994
+    },
+    "value": null
+   },
+   "total": {
+    "line": 5.5,
+    "predicted": 5.3,
+    "unit": "goals",
+    "gap": -0.2,
+    "lean": "Over",
+    "detail": "line 5.5, bot predicts 5.3 goals: 0.2 under the line",
+    "over": {
+     "odds": "-130",
+     "prob": 0.5109
+    },
+    "under": {
+     "odds": "+106",
+     "prob": 0.4891
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-florida-panthers-at-montreal-canadiens",
+   "sport": "nhl",
+   "start": "2026-12-05T18:10:00Z",
+   "home": "Montreal Canadiens",
+   "away": "Florida Panthers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Montreal Canadiens",
+    "home": {
+     "odds": "-108",
+     "prob": 0.5219,
+     "model": 0.5609,
+     "market": 0.5009
+    },
+    "away": {
+     "odds": "-111",
+     "prob": 0.4781,
+     "model": 0.4391,
+     "market": 0.4991
+    },
+    "value": null
+   },
+   "total": {
+    "line": 5.5,
+    "predicted": 5.4,
+    "unit": "goals",
+    "gap": -0.1,
+    "lean": "Over",
+    "detail": "line 5.5, bot predicts 5.4 goals: 0.1 under the line",
+    "over": {
+     "odds": "-128",
+     "prob": 0.5183
+    },
+    "under": {
+     "odds": "+104",
+     "prob": 0.4817
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-columbus-blue-jackets-at-nashville-predators",
+   "sport": "nhl",
+   "start": "2026-12-05T19:10:00Z",
+   "home": "Nashville Predators",
+   "away": "Columbus Blue Jackets",
+   "rated": true,
+   "moneyline": {
+    "pick": "Nashville Predators",
+    "home": {
+     "odds": "-132",
+     "prob": 0.561,
+     "model": 0.585,
+     "market": 0.5481
+    },
+    "away": {
+     "odds": "+110",
+     "prob": 0.439,
+     "model": 0.415,
+     "market": 0.4519
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 5.5,
+    "unit": "goals",
+    "gap": -1.0,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 5.5 goals: 1.0 under the line",
+    "over": {
+     "odds": "+112",
+     "prob": 0.4106
+    },
+    "under": {
+     "odds": "-139",
+     "prob": 0.5894
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-new-jersey-devils-at-pittsburgh-penguins",
+   "sport": "nhl",
+   "start": "2026-12-05T20:10:00Z",
+   "home": "Pittsburgh Penguins",
+   "away": "New Jersey Devils",
+   "rated": true,
+   "moneyline": {
+    "pick": "New Jersey Devils",
+    "home": {
+     "odds": "+118",
+     "prob": 0.4386,
+     "model": 0.4512,
+     "market": 0.4318
+    },
+    "away": {
+     "odds": "-143",
+     "prob": 0.5614,
+     "model": 0.5488,
+     "market": 0.5682
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 7.3,
+    "unit": "goals",
+    "gap": 0.8,
+    "lean": "Over",
+    "detail": "line 6.5, bot predicts 7.3 goals: 0.8 over the line",
+    "over": {
+     "odds": "-114",
+     "prob": 0.555
+    },
+    "under": {
+     "odds": "-106",
+     "prob": 0.445
+    },
+    "value": {
+     "side": "Over",
+     "prob": 0.555,
+     "odds": "-114",
+     "ev": 0.0434,
+     "stake": 12.34,
+     "desc": "Over 6.5 (New Jersey Devils @ Pittsburgh Penguins)"
+    }
+   }
+  },
+  {
+   "id": "nhl-washington-capitals-at-calgary-flames",
+   "sport": "nhl",
+   "start": "2026-12-05T20:40:00Z",
+   "home": "Calgary Flames",
+   "away": "Washington Capitals",
+   "rated": true,
+   "moneyline": {
+    "pick": "Washington Capitals",
+    "home": {
+     "odds": "+132",
+     "prob": 0.4261,
+     "model": 0.4538,
+     "market": 0.4112
+    },
+    "away": {
+     "odds": "-161",
+     "prob": 0.5739,
+     "model": 0.5462,
+     "market": 0.5888
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.0,
+    "unit": "goals",
+    "gap": -0.5,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.0 goals: 0.5 under the line",
+    "over": {
+     "odds": "+100",
+     "prob": 0.4561
+    },
+    "under": {
+     "odds": "-122",
+     "prob": 0.5439
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-tampa-bay-lightning-at-ottawa-senators",
+   "sport": "nhl",
+   "start": "2026-12-06T00:00:00Z",
+   "home": "Ottawa Senators",
+   "away": "Tampa Bay Lightning",
+   "rated": true,
+   "moneyline": {
+    "pick": "Ottawa Senators",
+    "home": {
+     "odds": "-130",
+     "prob": 0.5286,
+     "model": 0.512,
+     "market": 0.5376
+    },
+    "away": {
+     "odds": "+108",
+     "prob": 0.4714,
+     "model": 0.488,
+     "market": 0.4624
+    },
+    "value": null
+   },
+   "total": {
+    "line": 5.5,
+    "predicted": 5.8,
+    "unit": "goals",
+    "gap": 0.3,
+    "lean": "Over",
+    "detail": "line 5.5, bot predicts 5.8 goals: 0.3 over the line",
+    "over": {
+     "odds": "-118",
+     "prob": 0.5389
+    },
+    "under": {
+     "odds": "-104",
+     "prob": 0.4611
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-toronto-maple-leafs-at-carolina-hurricanes",
+   "sport": "nhl",
+   "start": "2026-12-06T00:10:00Z",
+   "home": "Carolina Hurricanes",
+   "away": "Toronto Maple Leafs",
+   "rated": true,
+   "moneyline": {
+    "pick": "Carolina Hurricanes",
+    "home": {
+     "odds": "-294",
+     "prob": 0.7318,
+     "model": 0.7645,
+     "market": 0.7141
+    },
+    "away": {
+     "odds": "+235",
+     "prob": 0.2682,
+     "model": 0.2355,
+     "market": 0.2859
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.4,
+    "unit": "goals",
+    "gap": -0.1,
+    "lean": "Over",
+    "detail": "line 6.5, bot predicts 6.4 goals: 0.1 under the line",
+    "over": {
+     "odds": "-112",
+     "prob": 0.5054
+    },
+    "under": {
+     "odds": "-108",
+     "prob": 0.4946
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-colorado-avalanche-at-new-york-rangers",
+   "sport": "nhl",
+   "start": "2026-12-06T00:10:00Z",
+   "home": "New York Rangers",
+   "away": "Colorado Avalanche",
+   "rated": true,
+   "moneyline": {
+    "pick": "Colorado Avalanche",
+    "home": {
+     "odds": "+122",
+     "prob": 0.4284,
+     "model": 0.4241,
+     "market": 0.4308
+    },
+    "away": {
+     "odds": "-147",
+     "prob": 0.5716,
+     "model": 0.5759,
+     "market": 0.5692
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.0,
+    "unit": "goals",
+    "gap": -0.5,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.0 goals: 0.5 under the line",
+    "over": {
+     "odds": "+114",
+     "prob": 0.4423
+    },
+    "under": {
+     "odds": "-141",
+     "prob": 0.5577
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-winnipeg-jets-at-vegas-golden-knights",
+   "sport": "nhl",
+   "start": "2026-12-06T00:10:00Z",
+   "home": "Vegas Golden Knights",
+   "away": "Winnipeg Jets",
+   "rated": true,
+   "moneyline": {
+    "pick": "Vegas Golden Knights",
+    "home": {
+     "odds": "-161",
+     "prob": 0.6079,
+     "model": 0.6345,
+     "market": 0.5936
+    },
+    "away": {
+     "odds": "+134",
+     "prob": 0.3921,
+     "model": 0.3655,
+     "market": 0.4064
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.9,
+    "unit": "goals",
+    "gap": 0.4,
+    "lean": "Over",
+    "detail": "line 6.5, bot predicts 6.9 goals: 0.4 over the line",
+    "over": {
+     "odds": "+100",
+     "prob": 0.5163
+    },
+    "under": {
+     "odds": "-122",
+     "prob": 0.4837
+    },
+    "value": {
+     "side": "Over",
+     "prob": 0.5163,
+     "odds": "+100",
+     "ev": 0.0326,
+     "stake": 8.16,
+     "desc": "Over 6.5 (Winnipeg Jets @ Vegas Golden Knights)"
+    }
+   }
+  },
+  {
+   "id": "nba-boston-celtics-at-detroit-pistons",
+   "sport": "nba",
+   "start": "2026-12-06T00:40:00Z",
+   "home": "Detroit Pistons",
+   "away": "Boston Celtics",
+   "rated": true,
+   "moneyline": {
+    "pick": "Boston Celtics",
+    "home": {
+     "odds": "+158",
+     "prob": 0.4417,
+     "model": 0.5526,
+     "market": 0.382
+    },
+    "away": {
+     "odds": "-189",
+     "prob": 0.5583,
+     "model": 0.4474,
+     "market": 0.618
+    },
+    "value": {
+     "side": "Detroit Pistons",
+     "prob": 0.4417,
+     "odds": "+158",
+     "ev": 0.1396,
+     "stake": 22.09,
+     "desc": "Detroit Pistons to win"
+    }
+   },
+   "total": {
+    "line": 206.5,
+    "predicted": 206.1,
+    "unit": "points",
+    "gap": -0.4,
+    "lean": "Under",
+    "detail": "line 206.5, bot predicts 206.1 points: 0.4 under the line",
+    "over": {
+     "odds": "-106",
+     "prob": 0.4957
+    },
+    "under": {
+     "odds": "-114",
+     "prob": 0.5043
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-philadelphia-flyers-at-minnesota-wild",
+   "sport": "nhl",
+   "start": "2026-12-06T01:10:00Z",
+   "home": "Minnesota Wild",
+   "away": "Philadelphia Flyers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Minnesota Wild",
+    "home": {
+     "odds": "-233",
+     "prob": 0.6793,
+     "model": 0.6965,
+     "market": 0.67
+    },
+    "away": {
+     "odds": "+190",
+     "prob": 0.3207,
+     "model": 0.3035,
+     "market": 0.33
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.4,
+    "unit": "goals",
+    "gap": -0.1,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.4 goals: 0.1 under the line",
+    "over": {
+     "odds": "+112",
+     "prob": 0.4597
+    },
+    "under": {
+     "odds": "-139",
+     "prob": 0.5403
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nba-memphis-grizzlies-at-portland-trail-blazers",
+   "sport": "nba",
+   "start": "2026-12-06T03:10:00Z",
+   "home": "Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "rated": true,
+   "moneyline": {
+    "pick": "Portland Trail Blazers",
+    "home": {
+     "odds": "-164",
+     "prob": 0.6478,
+     "model": 0.7242,
+     "market": 0.6067
+    },
+    "away": {
+     "odds": "+138",
+     "prob": 0.3522,
+     "model": 0.2758,
+     "market": 0.3933
+    },
+    "value": {
+     "side": "Portland Trail Blazers",
+     "prob": 0.6478,
+     "odds": "-164",
+     "ev": 0.043,
+     "stake": 17.62,
+     "desc": "Portland Trail Blazers to win"
+    }
+   },
+   "total": {
+    "line": 224.5,
+    "predicted": 221.9,
+    "unit": "points",
+    "gap": -2.6,
+    "lean": "Under",
+    "detail": "line 224.5, bot predicts 221.9 points: 2.6 under the line",
+    "over": {
+     "odds": "-106",
+     "prob": 0.4763
+    },
+    "under": {
+     "odds": "-114",
+     "prob": 0.5237
+    },
+    "value": null
+   }
+  },
+  {
+   "id": "nhl-utah-mammoth-at-los-angeles-kings",
+   "sport": "nhl",
+   "start": "2026-12-06T03:10:00Z",
+   "home": "Los Angeles Kings",
+   "away": "Utah Mammoth",
+   "rated": true,
+   "moneyline": {
+    "pick": "Los Angeles Kings",
+    "home": {
+     "odds": "-111",
+     "prob": 0.5061,
+     "model": 0.5015,
+     "market": 0.5085
+    },
+    "away": {
+     "odds": "-108",
+     "prob": 0.4939,
+     "model": 0.4985,
+     "market": 0.4915
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.9,
+    "unit": "goals",
+    "gap": 0.4,
+    "lean": "Over",
+    "detail": "line 6.5, bot predicts 6.9 goals: 0.4 over the line",
+    "over": {
+     "odds": "+104",
+     "prob": 0.5106
+    },
+    "under": {
+     "odds": "-128",
+     "prob": 0.4894
+    },
+    "value": {
+     "side": "Over",
+     "prob": 0.5106,
+     "odds": "+104",
+     "ev": 0.0416,
+     "stake": 10.0,
+     "desc": "Over 6.5 (Utah Mammoth @ Los Angeles Kings)"
+    }
+   }
+  },
+  {
+   "id": "nhl-dallas-stars-at-vancouver-canucks",
+   "sport": "nhl",
+   "start": "2026-12-06T03:10:00Z",
+   "home": "Vancouver Canucks",
+   "away": "Dallas Stars",
+   "rated": true,
+   "moneyline": {
+    "pick": "Dallas Stars",
+    "home": {
+     "odds": "+280",
+     "prob": 0.2709,
+     "model": 0.3017,
+     "market": 0.2543
+    },
+    "away": {
+     "odds": "-357",
+     "prob": 0.7291,
+     "model": 0.6983,
+     "market": 0.7457
+    },
+    "value": null
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.5,
+    "unit": "goals",
+    "gap": 0.0,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.5 goals: right on the line",
+    "over": {
+     "odds": "+104",
+     "prob": 0.4747
+    },
+    "under": {
+     "odds": "-128",
+     "prob": 0.5253
+    },
+    "value": null
+   }
+  }
+ ],
+ "parlay": {
+  "odds": "+203",
+  "decimal": 3.0268,
+  "prob": 0.3595,
+  "ev": 0.0882,
+  "pays_on_10": 30.27,
+  "legs": [
+   {
+    "sport": "nba",
+    "desc": "Portland Trail Blazers to win",
+    "detail": "",
+    "odds": "-164",
+    "prob": 0.6478,
+    "game": "Memphis Grizzlies at Portland Trail Blazers"
+   },
+   {
+    "sport": "nhl",
+    "desc": "Over 6.5 (New Jersey Devils @ Pittsburgh Penguins)",
+    "detail": "line 6.5, bot predicts 7.3 goals: 0.8 over the line",
+    "odds": "-114",
+    "prob": 0.555,
+    "game": "New Jersey Devils at Pittsburgh Penguins"
+   }
+  ]
+ },
+ "record": {
+  "winners": {
+   "n": 4,
+   "wins": 4
+  },
+  "totals": {
+   "n": 0,
+   "wins": 0
+  },
+  "value_bets": {
+   "n": 0,
+   "wins": 0,
+   "losses": 0,
+   "profit": 0,
+   "roi": 0.0
+  },
+  "parlays": {
+   "n": 0,
+   "wins": 0,
+   "profit": 0
+  }
+ }
+}

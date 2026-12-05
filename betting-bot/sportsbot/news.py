@@ -169,9 +169,11 @@ def check(day, games, post=None):
     for i, k in enumerate(keys, 1):
         if i in found:
             concern, summary = found[i]
-            result[k] = {"status": "concern" if concern else "clear", "summary": summary, "sources": urls}
+            # Perplexity gives one list of sources for the whole answer, so show it only where news was found.
+            result[k] = {"status": "concern" if concern else "clear", "summary": summary,
+                         "sources": urls if concern else []}
         else:
-            result[k] = {"status": "unknown", "summary": "The news check didn't cover this game.", "sources": urls}
+            result[k] = {"status": "unknown", "summary": "The news check didn't cover this game.", "sources": []}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"date": day.isoformat(), "checked": datetime.now(timezone.utc).isoformat(
         timespec="seconds"), "request_form": form, "answer": text, "games": result}, indent=1) + "\n")

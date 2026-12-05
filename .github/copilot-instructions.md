@@ -82,7 +82,8 @@ Settings, as GitHub repository secrets and variables:
   this bot uses two per sport per day (moneyline + over/under). The owner shares the key with another bot, so mind the total.
 - Variable `SPORTSBOT_SPORTS` (default `nba nhl nfl ncaab ncaaf`; about 62 odds requests a month per sport). Choices: `nba nfl nhl mlb ncaaf ncaab`.
 - Variable `SPORTSBOT_BANKROLL` (default `1000`).
-- Variable `SPORTSBOT_BOOK` (default `fanduel`), `SPORTSBOT_MARKETS` (default `h2h,totals`).
+- Variable `SPORTSBOT_BOOK` (default `fanduel,draftkings`: the owner has both apps; picks use the better price,
+  the parlay names the one book paying more for both legs), `SPORTSBOT_MARKETS` (default `h2h,totals`).
 
 ## Rules for changes
 

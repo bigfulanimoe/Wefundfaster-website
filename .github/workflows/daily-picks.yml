@@ -70,7 +70,7 @@ jobs:
       - name: Build the app folder
         run: |
           mkdir -p _site
-          cp betting-bot/app/index.html _site/
+          cp betting-bot/app/* _site/
           cp betting-bot/picks/latest.json _site/
       - uses: actions/upload-pages-artifact@v3
         with:

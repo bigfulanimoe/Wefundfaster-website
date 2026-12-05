@@ -1,0 +1,7 @@
+date,sport,start,home,away,pick,opponent,prob,model_prob,market_prob,pick_odds,bet_on,odds,book,ev,stake,value,rated,result,bet_result,profit
+2026-12-04,nba,2026-12-05T00:00Z,Atlanta Hawks,Philadelphia 76ers,Atlanta Hawks,Philadelphia 76ers,0.5164,0.5164,,,,,,,0.0,False,True,,,
+2026-12-04,nba,2026-12-05T02:30Z,Dallas Mavericks,San Antonio Spurs,San Antonio Spurs,Dallas Mavericks,0.6529,0.6529,,,,,,,0.0,False,True,,,
+2026-12-04,nhl,2026-12-05T00:00Z,New York Islanders,San Jose Sharks,New York Islanders,San Jose Sharks,0.6012,0.6012,,,,,,,0.0,False,True,,,
+2026-12-04,nhl,2026-12-05T01:00Z,St. Louis Blues,Chicago Blackhawks,St. Louis Blues,Chicago Blackhawks,0.6506,0.6506,,,,,,,0.0,False,True,,,
+2026-12-04,nhl,2026-12-05T02:00Z,Vancouver Canucks,Buffalo Sabres,Buffalo Sabres,Vancouver Canucks,0.6661,0.6661,,,,,,,0.0,False,True,,,
+2026-12-04,nhl,2026-12-05T03:00Z,Anaheim Ducks,Seattle Kraken,Anaheim Ducks,Seattle Kraken,0.5395,0.5395,,,,,,,0.0,False,True,,,

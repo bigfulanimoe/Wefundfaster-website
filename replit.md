@@ -33,7 +33,8 @@ Preferred communication style: Simple, everyday language.
 - `/client` - React frontend application
 - `/server` - Express backend API
 - `/shared` - Shared types, schemas, and route definitions
-- `/script` - Build scripts
+- `/script` - Build scripts (`npm run build` runs `script/build.ts`)
+- `netlify.toml` - Netlify builds the front end and publishes `dist/public`
 
 ### Key Design Patterns
 - **Shared Schema**: Database schema and API routes are defined in `/shared` for type safety across frontend and backend

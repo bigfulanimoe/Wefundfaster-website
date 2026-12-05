@@ -1,0 +1,80 @@
+"""Command line: python -m sportsbot [picks|grade|record|ratings] ..."""
+import argparse
+import sys
+from datetime import date, datetime
+
+from . import picks as P
+from . import tracker
+from .config import ODDS_API_KEY, PICKS_DIR, SPORTS
+
+
+def cmd_picks(args):
+    day = date.fromisoformat(args.date) if args.date else datetime.now(P.TZ).date()
+    if not ODDS_API_KEY:
+        print("Note: ODDS_API_KEY is not set, so picks use the model only (no odds, no value bets).\n")
+    by_sport = {}
+    for sport in args.sports:
+        print(f"[{sport}] updating ratings and building picks...")
+        try:
+            by_sport[sport] = P.make_picks(sport, day)
+        except Exception as exc:
+            print(f"[{sport}] failed: {exc}")
+            continue
+        tracker.save_picks(by_sport[sport])
+    md = P.render_markdown(day, by_sport)
+    out = PICKS_DIR / f"{day.isoformat()}.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(md)
+    print()
+    print(md)
+    print(f"Saved to {out}")
+
+
+def cmd_grade(_args):
+    n = tracker.grade()
+    print(f"Graded {n} picks.\n")
+    print(tracker.format_record(tracker.record()))
+
+
+def cmd_record(_args):
+    print(tracker.format_record(tracker.record()))
+
+
+def cmd_ratings(args):
+    elo = P.load_ratings(args.sport)
+    top = sorted(elo.ratings.items(), key=lambda kv: -kv[1])[: args.top]
+    print(f"{args.sport.upper()} Elo ratings ({elo.games} games)")
+    for i, (team, r) in enumerate(top, 1):
+        print(f"{i:>3}. {team:<35} {r:7.1f}")
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="sportsbot", description="Daily sports picks from Elo ratings + betting market odds.")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    p = sub.add_parser("picks", help="make picks for a date (default today)")
+    p.add_argument("sports", nargs="*", default=["nba", "nhl"], metavar="SPORT",
+                   help=f"one or more of: {', '.join(SPORTS)} (default: nba nhl)")
+    p.add_argument("--date", help="YYYY-MM-DD")
+    p.set_defaults(fn=cmd_picks)
+
+    g = sub.add_parser("grade", help="grade past picks against final scores and show the record")
+    g.set_defaults(fn=cmd_grade)
+
+    r = sub.add_parser("record", help="show the running record")
+    r.set_defaults(fn=cmd_record)
+
+    t = sub.add_parser("ratings", help="show team ratings for a sport")
+    t.add_argument("sport", choices=list(SPORTS))
+    t.add_argument("--top", type=int, default=40)
+    t.set_defaults(fn=cmd_ratings)
+
+    args = ap.parse_args(argv)
+    bad = [s for s in getattr(args, "sports", []) if s not in SPORTS]
+    if bad:
+        ap.error(f"unknown sport(s): {', '.join(bad)}. Choose from: {', '.join(SPORTS)}")
+    args.fn(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

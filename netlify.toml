@@ -1,0 +1,14 @@
+# Netlify hosts the React front end as a static site.
+[build]
+  command = "npm run build"
+  publish = "dist/public"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Single-page app: send every page (e.g. /dscr, /refinance) to index.html so the app's router handles it.
+# Real files such as /privacy.html and /terms.html are still served as-is.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

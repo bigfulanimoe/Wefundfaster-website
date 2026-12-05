@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T07:24:42+00:00",
+ "generated": "2026-12-05T14:04:48+00:00",
  "book": "FanDuel",
  "sports": [
   "nba",
@@ -18,35 +18,37 @@
    "moneyline": {
     "pick": "Boston Bruins",
     "home": {
-     "odds": "-175",
-     "prob": 0.6119,
+     "odds": "-167",
+     "prob": 0.6083,
      "model": 0.6328,
-     "market": 0.6006
+     "market": 0.5952
     },
     "away": {
-     "odds": "+146",
-     "prob": 0.3881,
+     "odds": "+138",
+     "prob": 0.3917,
      "model": 0.3672,
-     "market": 0.3994
+     "market": 0.4048
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 5.5,
-    "predicted": 5.3,
+    "predicted": 5.6,
     "unit": "goals",
-    "gap": -0.2,
+    "gap": 0.1,
     "lean": "Over",
-    "detail": "line 5.5, bot predicts 5.3 goals: 0.2 under the line",
+    "detail": "line 5.5, bot predicts 5.6 goals: 0.1 over the line",
     "over": {
      "odds": "-130",
-     "prob": 0.5109
+     "prob": 0.5292
     },
     "under": {
      "odds": "+106",
-     "prob": 0.4891
+     "prob": 0.4708
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -59,35 +61,37 @@
    "moneyline": {
     "pick": "Montreal Canadiens",
     "home": {
-     "odds": "-108",
-     "prob": 0.5219,
+     "odds": "-114",
+     "prob": 0.5235,
      "model": 0.5609,
-     "market": 0.5009
+     "market": 0.5033
     },
     "away": {
-     "odds": "-111",
-     "prob": 0.4781,
+     "odds": "-106",
+     "prob": 0.4765,
      "model": 0.4391,
-     "market": 0.4991
+     "market": 0.4967
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 5.5,
-    "predicted": 5.4,
+    "predicted": 5.8,
     "unit": "goals",
-    "gap": -0.1,
+    "gap": 0.3,
     "lean": "Over",
-    "detail": "line 5.5, bot predicts 5.4 goals: 0.1 under the line",
+    "detail": "line 5.5, bot predicts 5.8 goals: 0.3 over the line",
     "over": {
      "odds": "-128",
-     "prob": 0.5183
+     "prob": 0.5422
     },
     "under": {
      "odds": "+104",
-     "prob": 0.4817
+     "prob": 0.4578
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -101,34 +105,36 @@
     "pick": "Nashville Predators",
     "home": {
      "odds": "-132",
-     "prob": 0.561,
+     "prob": 0.56,
      "model": 0.585,
-     "market": 0.5481
+     "market": 0.5465
     },
     "away": {
      "odds": "+110",
-     "prob": 0.439,
+     "prob": 0.44,
      "model": 0.415,
-     "market": 0.4519
+     "market": 0.4535
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 6.5,
-    "predicted": 5.5,
+    "predicted": 5.7,
     "unit": "goals",
-    "gap": -1.0,
+    "gap": -0.8,
     "lean": "Under",
-    "detail": "line 6.5, bot predicts 5.5 goals: 1.0 under the line",
+    "detail": "line 6.5, bot predicts 5.7 goals: 0.8 under the line",
     "over": {
      "odds": "+112",
-     "prob": 0.4106
+     "prob": 0.42
     },
     "under": {
      "odds": "-139",
-     "prob": 0.5894
+     "prob": 0.58
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -141,42 +147,37 @@
    "moneyline": {
     "pick": "New Jersey Devils",
     "home": {
-     "odds": "+118",
-     "prob": 0.4386,
+     "odds": "+122",
+     "prob": 0.4383,
      "model": 0.4512,
-     "market": 0.4318
+     "market": 0.4314
     },
     "away": {
-     "odds": "-143",
-     "prob": 0.5614,
+     "odds": "-147",
+     "prob": 0.5617,
      "model": 0.5488,
-     "market": 0.5682
+     "market": 0.5686
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 6.5,
-    "predicted": 7.3,
+    "predicted": 7.0,
     "unit": "goals",
-    "gap": 0.8,
+    "gap": 0.5,
     "lean": "Over",
-    "detail": "line 6.5, bot predicts 7.3 goals: 0.8 over the line",
+    "detail": "line 6.5, bot predicts 7.0 goals: 0.5 over the line",
     "over": {
-     "odds": "-114",
-     "prob": 0.555
+     "odds": "-115",
+     "prob": 0.5356
     },
     "under": {
-     "odds": "-106",
-     "prob": 0.445
+     "odds": "-105",
+     "prob": 0.4644
     },
-    "value": {
-     "side": "Over",
-     "prob": 0.555,
-     "odds": "-114",
-     "ev": 0.0434,
-     "stake": 12.34,
-     "desc": "Over 6.5 (New Jersey Devils @ Pittsburgh Penguins)"
-    }
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -189,35 +190,37 @@
    "moneyline": {
     "pick": "Washington Capitals",
     "home": {
-     "odds": "+132",
-     "prob": 0.4261,
+     "odds": "+134",
+     "prob": 0.4211,
      "model": 0.4538,
-     "market": 0.4112
+     "market": 0.4035
     },
     "away": {
      "odds": "-161",
-     "prob": 0.5739,
+     "prob": 0.5789,
      "model": 0.5462,
-     "market": 0.5888
+     "market": 0.5965
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 6.5,
-    "predicted": 6.0,
+    "predicted": 6.2,
     "unit": "goals",
-    "gap": -0.5,
+    "gap": -0.3,
     "lean": "Under",
-    "detail": "line 6.5, bot predicts 6.0 goals: 0.5 under the line",
+    "detail": "line 6.5, bot predicts 6.2 goals: 0.3 under the line",
     "over": {
-     "odds": "+100",
-     "prob": 0.4561
+     "odds": "-102",
+     "prob": 0.4675
     },
     "under": {
-     "odds": "-122",
-     "prob": 0.5439
+     "odds": "-120",
+     "prob": 0.5325
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -231,34 +234,36 @@
     "pick": "Ottawa Senators",
     "home": {
      "odds": "-130",
-     "prob": 0.5286,
+     "prob": 0.5271,
      "model": 0.512,
-     "market": 0.5376
+     "market": 0.5353
     },
     "away": {
      "odds": "+108",
-     "prob": 0.4714,
+     "prob": 0.4729,
      "model": 0.488,
-     "market": 0.4624
+     "market": 0.4647
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 5.5,
-    "predicted": 5.8,
+    "predicted": 6.0,
     "unit": "goals",
-    "gap": 0.3,
+    "gap": 0.5,
     "lean": "Over",
-    "detail": "line 5.5, bot predicts 5.8 goals: 0.3 over the line",
+    "detail": "line 5.5, bot predicts 6.0 goals: 0.5 over the line",
     "over": {
      "odds": "-118",
-     "prob": 0.5389
+     "prob": 0.5435
     },
     "under": {
      "odds": "-104",
-     "prob": 0.4611
+     "prob": 0.4565
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -272,34 +277,36 @@
     "pick": "Carolina Hurricanes",
     "home": {
      "odds": "-294",
-     "prob": 0.7318,
+     "prob": 0.7314,
      "model": 0.7645,
-     "market": 0.7141
+     "market": 0.7136
     },
     "away": {
      "odds": "+235",
-     "prob": 0.2682,
+     "prob": 0.2686,
      "model": 0.2355,
-     "market": 0.2859
+     "market": 0.2864
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 6.5,
-    "predicted": 6.4,
+    "predicted": 6.6,
     "unit": "goals",
-    "gap": -0.1,
+    "gap": 0.1,
     "lean": "Over",
-    "detail": "line 6.5, bot predicts 6.4 goals: 0.1 under the line",
+    "detail": "line 6.5, bot predicts 6.6 goals: 0.1 over the line",
     "over": {
      "odds": "-112",
-     "prob": 0.5054
+     "prob": 0.514
     },
     "under": {
      "odds": "-108",
-     "prob": 0.4946
+     "prob": 0.486
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -312,35 +319,37 @@
    "moneyline": {
     "pick": "Colorado Avalanche",
     "home": {
-     "odds": "+122",
-     "prob": 0.4284,
+     "odds": "+120",
+     "prob": 0.4301,
      "model": 0.4241,
-     "market": 0.4308
+     "market": 0.4333
     },
     "away": {
-     "odds": "-147",
-     "prob": 0.5716,
+     "odds": "-145",
+     "prob": 0.5699,
      "model": 0.5759,
-     "market": 0.5692
+     "market": 0.5667
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
-    "line": 6.5,
-    "predicted": 6.0,
+    "line": 5.5,
+    "predicted": 6.1,
     "unit": "goals",
-    "gap": -0.5,
-    "lean": "Under",
-    "detail": "line 6.5, bot predicts 6.0 goals: 0.5 under the line",
+    "gap": 0.6,
+    "lean": "Over",
+    "detail": "line 5.5, bot predicts 6.1 goals: 0.6 over the line",
     "over": {
-     "odds": "+114",
-     "prob": 0.4423
+     "odds": "-141",
+     "prob": 0.574
     },
     "under": {
-     "odds": "-141",
-     "prob": 0.5577
+     "odds": "+114",
+     "prob": 0.426
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -353,42 +362,37 @@
    "moneyline": {
     "pick": "Vegas Golden Knights",
     "home": {
-     "odds": "-161",
-     "prob": 0.6079,
+     "odds": "-167",
+     "prob": 0.6072,
      "model": 0.6345,
-     "market": 0.5936
+     "market": 0.5925
     },
     "away": {
-     "odds": "+134",
-     "prob": 0.3921,
+     "odds": "+138",
+     "prob": 0.3928,
      "model": 0.3655,
-     "market": 0.4064
+     "market": 0.4075
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 6.5,
-    "predicted": 6.9,
+    "predicted": 6.5,
     "unit": "goals",
-    "gap": 0.4,
-    "lean": "Over",
-    "detail": "line 6.5, bot predicts 6.9 goals: 0.4 over the line",
+    "gap": 0.0,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.5 goals: right on the line",
     "over": {
      "odds": "+100",
-     "prob": 0.5163
+     "prob": 0.495
     },
     "under": {
      "odds": "-122",
-     "prob": 0.4837
+     "prob": 0.505
     },
-    "value": {
-     "side": "Over",
-     "prob": 0.5163,
-     "odds": "+100",
-     "ev": 0.0326,
-     "stake": 8.16,
-     "desc": "Over 6.5 (Winnipeg Jets @ Vegas Golden Knights)"
-    }
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -401,42 +405,37 @@
    "moneyline": {
     "pick": "Boston Celtics",
     "home": {
-     "odds": "+158",
-     "prob": 0.4417,
-     "model": 0.5526,
-     "market": 0.382
+     "odds": "+168",
+     "prob": 0.4088,
+     "model": 0.5206,
+     "market": 0.3486
     },
     "away": {
-     "odds": "-189",
-     "prob": 0.5583,
-     "model": 0.4474,
-     "market": 0.618
+     "odds": "-200",
+     "prob": 0.5912,
+     "model": 0.4794,
+     "market": 0.6514
     },
-    "value": {
-     "side": "Detroit Pistons",
-     "prob": 0.4417,
-     "odds": "+158",
-     "ev": 0.1396,
-     "stake": 22.09,
-     "desc": "Detroit Pistons to win"
-    }
+    "value": null,
+    "flag": "disagree"
    },
    "total": {
-    "line": 206.5,
-    "predicted": 206.1,
+    "line": 207.5,
+    "predicted": 207.8,
     "unit": "points",
-    "gap": -0.4,
+    "gap": 0.3,
     "lean": "Under",
-    "detail": "line 206.5, bot predicts 206.1 points: 0.4 under the line",
+    "detail": "line 207.5, bot predicts 207.8 points: 0.3 over the line",
     "over": {
-     "odds": "-106",
-     "prob": 0.4954
+     "odds": "-104",
+     "prob": 0.4955
     },
     "under": {
-     "odds": "-114",
-     "prob": 0.5046
+     "odds": "-118",
+     "prob": 0.5045
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -450,34 +449,36 @@
     "pick": "Minnesota Wild",
     "home": {
      "odds": "-233",
-     "prob": 0.6793,
+     "prob": 0.6759,
      "model": 0.6965,
-     "market": 0.67
+     "market": 0.6648
     },
     "away": {
      "odds": "+190",
-     "prob": 0.3207,
+     "prob": 0.3241,
      "model": 0.3035,
-     "market": 0.33
+     "market": 0.3352
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 6.5,
-    "predicted": 6.4,
+    "predicted": 6.1,
     "unit": "goals",
-    "gap": -0.1,
+    "gap": -0.4,
     "lean": "Under",
-    "detail": "line 6.5, bot predicts 6.4 goals: 0.1 under the line",
+    "detail": "line 6.5, bot predicts 6.1 goals: 0.4 under the line",
     "over": {
      "odds": "+112",
-     "prob": 0.4597
+     "prob": 0.4401
     },
     "under": {
      "odds": "-139",
-     "prob": 0.5403
+     "prob": 0.5599
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -490,42 +491,37 @@
    "moneyline": {
     "pick": "Portland Trail Blazers",
     "home": {
-     "odds": "-164",
-     "prob": 0.6486,
-     "model": 0.7242,
-     "market": 0.6079
+     "odds": "-172",
+     "prob": 0.6368,
+     "model": 0.6816,
+     "market": 0.6127
     },
     "away": {
-     "odds": "+138",
-     "prob": 0.3514,
-     "model": 0.2758,
-     "market": 0.3921
+     "odds": "+144",
+     "prob": 0.3632,
+     "model": 0.3184,
+     "market": 0.3873
     },
-    "value": {
-     "side": "Portland Trail Blazers",
-     "prob": 0.6486,
-     "odds": "-164",
-     "ev": 0.0443,
-     "stake": 18.15,
-     "desc": "Portland Trail Blazers to win"
-    }
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 224.5,
-    "predicted": 221.9,
+    "predicted": 223.6,
     "unit": "points",
-    "gap": -2.6,
+    "gap": -0.9,
     "lean": "Under",
-    "detail": "line 224.5, bot predicts 221.9 points: 2.6 under the line",
+    "detail": "line 224.5, bot predicts 223.6 points: 0.9 under the line",
     "over": {
      "odds": "-106",
-     "prob": 0.4772
+     "prob": 0.488
     },
     "under": {
      "odds": "-114",
-     "prob": 0.5228
+     "prob": 0.512
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -538,42 +534,37 @@
    "moneyline": {
     "pick": "Los Angeles Kings",
     "home": {
-     "odds": "-111",
-     "prob": 0.5061,
+     "odds": "-115",
+     "prob": 0.5058,
      "model": 0.5015,
-     "market": 0.5085
+     "market": 0.5081
     },
     "away": {
-     "odds": "-108",
-     "prob": 0.4939,
+     "odds": "-104",
+     "prob": 0.4942,
      "model": 0.4985,
-     "market": 0.4915
+     "market": 0.4919
     },
-    "value": null
+    "value": null,
+    "flag": ""
    },
    "total": {
     "line": 6.5,
-    "predicted": 6.9,
+    "predicted": 6.6,
     "unit": "goals",
-    "gap": 0.4,
-    "lean": "Over",
-    "detail": "line 6.5, bot predicts 6.9 goals: 0.4 over the line",
+    "gap": 0.1,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.6 goals: 0.1 over the line",
     "over": {
-     "odds": "+104",
-     "prob": 0.5106
+     "odds": "+102",
+     "prob": 0.4956
     },
     "under": {
-     "odds": "-128",
-     "prob": 0.4894
+     "odds": "-123",
+     "prob": 0.5044
     },
-    "value": {
-     "side": "Over",
-     "prob": 0.5106,
-     "odds": "+104",
-     "ev": 0.0416,
-     "stake": 10.0,
-     "desc": "Over 6.5 (Utah Mammoth @ Los Angeles Kings)"
-    }
+    "value": null,
+    "flag": ""
    }
   },
   {
@@ -586,60 +577,81 @@
    "moneyline": {
     "pick": "Dallas Stars",
     "home": {
-     "odds": "+280",
-     "prob": 0.2709,
+     "odds": "+290",
+     "prob": 0.2668,
      "model": 0.3017,
-     "market": 0.2543
+     "market": 0.248
     },
     "away": {
-     "odds": "-357",
-     "prob": 0.7291,
+     "odds": "-370",
+     "prob": 0.7332,
      "model": 0.6983,
-     "market": 0.7457
+     "market": 0.752
     },
-    "value": null
+    "value": {
+     "side": "Vancouver Canucks",
+     "prob": 0.2668,
+     "odds": "+290",
+     "ev": 0.0405,
+     "stake": 3.49,
+     "desc": "Vancouver Canucks to win"
+    },
+    "flag": ""
    },
    "total": {
     "line": 6.5,
-    "predicted": 6.5,
+    "predicted": 6.3,
     "unit": "goals",
-    "gap": 0.0,
+    "gap": -0.2,
     "lean": "Under",
-    "detail": "line 6.5, bot predicts 6.5 goals: right on the line",
+    "detail": "line 6.5, bot predicts 6.3 goals: 0.2 under the line",
     "over": {
      "odds": "+104",
-     "prob": 0.4747
+     "prob": 0.463
     },
     "under": {
      "odds": "-128",
-     "prob": 0.5253
+     "prob": 0.537
     },
-    "value": null
+    "value": null,
+    "flag": ""
    }
   }
  ],
  "parlay": {
-  "odds": "+203",
-  "decimal": 3.0268,
-  "prob": 0.36,
-  "ev": 0.0896,
-  "pays_on_10": 30.27,
+  "odds": "+192",
+  "decimal": 2.923,
+  "prob": 0.3461,
+  "ev": 0.0117,
+  "pays_on_10": 29.23,
   "legs": [
    {
     "sport": "nba",
     "desc": "Portland Trail Blazers to win",
     "detail": "",
-    "odds": "-164",
-    "prob": 0.6486,
-    "game": "Memphis Grizzlies at Portland Trail Blazers"
+    "odds": "-172",
+    "prob": 0.6368,
+    "game": "Memphis Grizzlies at Portland Trail Blazers",
+    "market": "moneyline",
+    "side": "Portland Trail Blazers",
+    "line": null,
+    "home": "Portland Trail Blazers",
+    "away": "Memphis Grizzlies",
+    "start": "2026-12-06T03:10:00Z"
    },
    {
     "sport": "nhl",
-    "desc": "Over 6.5 (New Jersey Devils @ Pittsburgh Penguins)",
-    "detail": "line 6.5, bot predicts 7.3 goals: 0.8 over the line",
-    "odds": "-114",
-    "prob": 0.555,
-    "game": "New Jersey Devils at Pittsburgh Penguins"
+    "desc": "Over 5.5 (Tampa Bay Lightning @ Ottawa Senators)",
+    "detail": "line 5.5, bot predicts 6.0 goals: 0.5 over the line",
+    "odds": "-118",
+    "prob": 0.5435,
+    "game": "Tampa Bay Lightning at Ottawa Senators",
+    "market": "total",
+    "side": "Over",
+    "line": 5.5,
+    "home": "Ottawa Senators",
+    "away": "Tampa Bay Lightning",
+    "start": "2026-12-06T00:00:00Z"
    }
   ]
  },

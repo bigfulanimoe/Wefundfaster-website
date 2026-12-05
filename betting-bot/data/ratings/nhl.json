@@ -34,5 +34,44 @@
   "Tampa Bay Lightning": 1547.578978367524
  },
  "last_game": "2026-12-05T03:00Z",
- "games": 1745
+ "games": 1745,
+ "last_played": {
+  "Vegas Golden Knights": "2026-12-03",
+  "Colorado Avalanche": "2026-12-03",
+  "Washington Capitals": "2026-12-03",
+  "New York Islanders": "2026-12-04",
+  "Anaheim Ducks": "2026-12-04",
+  "Detroit Red Wings": "2026-12-03",
+  "Boston Bruins": "2026-12-01",
+  "Carolina Hurricanes": "2026-12-03",
+  "Winnipeg Jets": "2026-12-02",
+  "Pittsburgh Penguins": "2026-12-02",
+  "Nashville Predators": "2026-12-03",
+  "Calgary Flames": "2026-12-03",
+  "San Jose Sharks": "2026-12-04",
+  "Florida Panthers": "2026-12-03",
+  "Dallas Stars": "2026-12-03",
+  "Buffalo Sabres": "2026-12-04",
+  "Montreal Canadiens": "2026-12-02",
+  "Ottawa Senators": "2026-12-03",
+  "Philadelphia Flyers": "2026-12-03",
+  "Toronto Maple Leafs": "2026-12-03",
+  "Columbus Blue Jackets": "2026-12-03",
+  "St. Louis Blues": "2026-12-04",
+  "Minnesota Wild": "2026-12-03",
+  "Vancouver Canucks": "2026-12-04",
+  "Los Angeles Kings": "2026-12-03",
+  "New Jersey Devils": "2026-12-03",
+  "Edmonton Oilers": "2026-12-03",
+  "Chicago Blackhawks": "2026-12-04",
+  "Seattle Kraken": "2026-12-04",
+  "New York Rangers": "2026-12-03",
+  "Utah Mammoth": "2026-12-03",
+  "Tampa Bay Lightning": "2026-12-02"
+ },
+ "params": {
+  "k": 8,
+  "hfa": 35,
+  "b2b": 0.0
+ }
 }

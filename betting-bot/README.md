@@ -51,6 +51,10 @@ makes money. So:
    injuries, resting stars, goalie or quarterback changes for the ~6 games the parlay is most likely to use.
    A game with worrying news is left out of the parlay, and the app shows what was found with source links.
    One request a day; if it fails, the picks still go out. Results are saved in `picks/news/`.
+   **Late check:** the **Late news check** workflow asks again about the parlay and value-bet games that
+   haven't started yet, at about 6:15 PM Eastern every day and also about 12:15 PM on weekends, for final injury
+   reports and scratches. Bad news shows as "🚩 Late news — think twice" in the app. The parlay itself isn't
+   changed then, since you may already have bet it. No odds requests (`python -m sportsbot latenews`).
 
 Without an odds key, it still predicts winners from the ratings alone, but it can't find value bets.
 

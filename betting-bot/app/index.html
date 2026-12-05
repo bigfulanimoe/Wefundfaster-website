@@ -231,6 +231,7 @@ section { margin-bottom: 18px; }
 .none { color: var(--muted); font-size: 13.5px; padding: 10px 0 2px; }
 .warn { color: var(--amber); font-size: 12.5px; margin-top: 12px; }
 .leg-news { color: var(--green); font-size: 12px; margin-top: 3px; }
+.leg-late { color: var(--pink); font-size: 12.5px; font-weight: 600; margin-top: 4px; }
 .news { margin-top: 14px; padding: 12px 14px; border-radius: 14px; font-size: 13px; line-height: 1.45;
   background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
 .news b { display: block; margin-bottom: 3px; }
@@ -417,7 +418,11 @@ footer b { color: var(--muted); }
       mid.append(el("div", "leg-title", leg.desc.replace(/ \(.*\)$/, "")));
       mid.append(el("div", "leg-meta", (SPORT[leg.sport] || leg.sport.toUpperCase()) + " · " + leg.game));
       if (leg.detail) mid.append(el("div", "leg-meta", "Bot predicts " + leg.detail.split("predicts ")[1]));
-      if (leg.news === "clear") mid.append(el("div", "leg-news", "✅ News checked: " + leg.news_summary));
+      if (leg.late_news && leg.late_news.status === "concern") {
+        mid.append(el("div", "leg-late", `🚩 Late news (${timeOf(leg.late_news.checked)}): ${leg.late_news.summary} Think twice before betting this.`));
+      } else if (leg.late_news && leg.late_news.status === "clear") {
+        mid.append(el("div", "leg-news", `✅ Late check (${timeOf(leg.late_news.checked)}): ${leg.late_news.summary}`));
+      } else if (leg.news === "clear") mid.append(el("div", "leg-news", "✅ News checked: " + leg.news_summary));
       const right = el("div", "leg-odds");
       right.append(el("span", "num", leg.odds));
       right.append(el("small", null, pct(leg.prob) + " chance"));
@@ -538,7 +543,8 @@ footer b { color: var(--muted); }
 
     sec.append(moneylineBlock(g));
     sec.append(totalBlock(g));
-    if (g.news) sec.append(newsNote(g.news));
+    if (g.late_news) sec.append(newsNote(g.late_news, true));
+    if (g.news && !(g.late_news && g.late_news.status === "concern")) sec.append(newsNote(g.news));
     if (!g.rated) sec.append(el("div", "warn", "⚠ One of these teams has no rating yet, so the bot is mostly guessing on this game."));
     return sec;
   }
@@ -659,10 +665,11 @@ footer b { color: var(--muted); }
     return g;
   }
 
-  function newsNote(n) {
+  function newsNote(n, late) {
     const box = el("div", "news " + n.status);
-    const head = n.status === "concern" ? "📰 News worth knowing — left out of the parlay" :
-      n.status === "clear" ? "✅ News checked" : "News check";
+    const when = late ? ` (late check, ${timeOf(n.checked)})` : "";
+    const head = n.status === "concern" ? (late ? "🚩 Late news — think twice" : "📰 News worth knowing — left out of the parlay") + when :
+      n.status === "clear" ? "✅ News checked" + when : "News check" + when;
     box.append(el("b", null, head), el("div", null, n.summary));
     if (n.sources && n.sources.length) {
       const src = el("div", "news-src");

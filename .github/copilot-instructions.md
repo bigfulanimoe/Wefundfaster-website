@@ -51,6 +51,9 @@ How it works:
    optional) about the ~6 likeliest parlay games. Games with worrying news (`news` = `concern`) are kept out of
    the parlay; results cached in `betting-bot/picks/news/<date>.json`. Never let it fail the picks run. The
    owner chose this instead of the Replit bot (Replit charges for everything), and doesn't want Telegram.
+   Late check: `python -m sportsbot latenews` via `.github/workflows/late-news.yml` (daily ~6:15 PM ET, weekends
+   also ~12:15 PM ET) re-asks about upcoming parlay/value-bet games, adds `late_news` to `latest.json`, appends to
+   the day's markdown, and redeploys the app. No odds requests; it warns but doesn't change the parlay.
 
 Files:
 - `sportsbot/config.py`: settings for each sport and the defaults.

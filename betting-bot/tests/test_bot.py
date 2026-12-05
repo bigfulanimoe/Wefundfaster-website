@@ -617,5 +617,50 @@ class NewsTests(unittest.TestCase):
             post.assert_not_called()
 
 
+class LateNewsTests(unittest.TestCase):
+    def setUp(self):
+        self.now = datetime(2026, 12, 5, 23, 13, tzinfo=timezone.utc)
+        self.addCleanup(lambda: news.news_path(date(2026, 12, 5), self.now).unlink(missing_ok=True))
+        leg = lambda h, a, start: {"sport": "nba", "home": h, "away": a, "start": start, "desc": h}  # noqa: E731
+        self.data = {
+            "date": "2026-12-05",
+            "parlay": {"legs": [leg("Late", "L2", "2026-12-06T00:30:00Z"), leg("Early", "E2", "2026-12-05T23:00:00Z")]},
+            "games": [{"sport": "nba", "home": "Late", "away": "L2", "start": "2026-12-06T00:30:00Z",
+                       "moneyline": None, "total": None},
+                      {"sport": "nba", "home": "Early", "away": "E2", "start": "2026-12-05T23:00:00Z",
+                       "moneyline": None, "total": None},
+                      {"sport": "nba", "home": "Value", "away": "V2", "start": "2026-12-06T02:00:00Z",
+                       "moneyline": {"value": {"side": "Value"}}, "total": None},
+                      {"sport": "nba", "home": "Other", "away": "O2", "start": "2026-12-06T02:00:00Z",
+                       "moneyline": {"value": None}, "total": None}],
+        }
+
+    def test_checks_upcoming_parlay_and_value_games_only(self):
+        asked = []
+
+        def post(path, body):
+            asked.append(body["input"])
+            return FakeResponse(200, responses_reply([
+                {"n": 1, "concern": True, "summary": "Starting center ruled out."},
+                {"n": 2, "concern": False, "summary": "No major news found."}]))
+
+        results = news.late_check(self.data, self.now, post=post)
+        self.assertEqual(len(asked), 1)
+        self.assertIn("last 12 hours", asked[0])
+        self.assertIn("L2 at Late", asked[0])
+        self.assertIn("V2 at Value", asked[0])
+        self.assertNotIn("Early", asked[0])  # already started
+        self.assertNotIn("Other", asked[0])  # not a bet
+        self.assertEqual(len(results), 2)
+        late_leg = self.data["parlay"]["legs"][0]["late_news"]
+        self.assertEqual((late_leg["status"], late_leg["checked"]), ("concern", self.now.isoformat()))
+        self.assertNotIn("late_news", self.data["parlay"]["legs"][1])
+        self.assertEqual(self.data["games"][2]["late_news"]["status"], "clear")
+
+    def test_nothing_to_check_makes_no_request(self):
+        later = datetime(2026, 12, 6, 5, 0, tzinfo=timezone.utc)  # every game has started
+        self.assertEqual(news.late_check(self.data, later, post=lambda *a: self.fail("asked")), {})
+
+
 if __name__ == "__main__":
     unittest.main()

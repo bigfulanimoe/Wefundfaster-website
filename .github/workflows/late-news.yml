@@ -1,0 +1,68 @@
+name: Late news check
+
+# Re-checks news (final injury reports, scratches, starting goalies) on the parlay and value-bet games close to
+# game time, and updates the app. One Perplexity request per run and no Odds API requests.
+
+on:
+  schedule:
+    - cron: "13 23 * * *"   # every day, about 6:13 PM Eastern (7:13 PM in summer): before most evening games
+    - cron: "13 17 * * 0,6" # Saturday and Sunday, about 12:13 PM Eastern: before early NFL and college games
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: daily-picks # never at the same time as the morning picks
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: betting-bot
+    env:
+      PERPLEXITY_API_KEY: ${{ secrets.PERPLEXITY_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Check late news
+        run: python -m sportsbot latenews | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save
+        run: |
+          git config user.name "sports-picks-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add picks
+          git diff --cached --quiet || git commit -m "Late news $(TZ=America/New_York date '+%F %H:%M')"
+          git pull --rebase
+          git push
+
+  app:
+    needs: news
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Build the app folder
+        run: |
+          mkdir -p _site
+          cp betting-bot/app/* _site/
+          cp betting-bot/picks/latest.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

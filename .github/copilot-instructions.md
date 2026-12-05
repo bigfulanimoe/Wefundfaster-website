@@ -29,17 +29,24 @@ to win plus one over/under from a different game), and flags "value bets". The o
 
 How it works:
 1. **Team ratings (Elo).** Downloads final scores from ESPN's public scoreboard (no key needed) and rates every
-   team. Wins raise a rating, losses lower it, and big wins and home games are accounted for.
+   team. Wins raise a rating, losses lower it, and big wins, home games and back-to-backs (second night in a
+   row) are accounted for.
 2. **Scoring ratings.** Rates how much each team scores and allows (adjusted for opponent, weighted to recent
    games) to predict each game's total for over/unders (`sportsbot/scoring.py`).
 3. **Betting odds.** Gets moneyline and over/under odds from The Odds API using the GitHub secret
    `ODDS_API_KEY`. All US books set the market's fair chances; prices quoted are FanDuel's (`SPORTSBOT_BOOK`).
 4. **Blend.** Final chance = 35% ratings + 65% market (`SPORTSBOT_MODEL_WEIGHT`).
 5. **Picks.** A predicted winner for every game. A value bet is flagged when expected value is at least 3%
-   (`SPORTSBOT_MIN_EV`). The stake is quarter-Kelly, capped at 3% of the bankroll.
+   (`SPORTSBOT_MIN_EV`). The stake is quarter-Kelly, capped at 3% of the bankroll. If the ratings and the market
+   differ by more than 15 points (`SPORTSBOT_MAX_DISAGREE`), the pick is flagged 🚩 (`flag` = `disagree`) and
+   kept out of value bets and the parlay: the bot is probably missing news.
 6. **Parlay.** Best team to win + best over/under from another game, favourites only; graded at $10.
 7. **Grading.** The next day it checks final scores and records results in `betting-bot/picks/history.csv`
    and `betting-bot/picks/parlays.csv`.
+8. **Tuning.** `python -m sportsbot tune` replays ~2 seasons from ESPN, picks settings on older games and keeps
+   them only if they also beat the current settings on the most recent games. Saved to
+   `betting-bot/data/tuned/<sport>.json`, read via `config.sport_config()`. Saved ratings record the settings they
+   were built with and are rebuilt when those change. Workflow: `.github/workflows/tune.yml` (monthly + by hand).
 
 Files:
 - `sportsbot/config.py`: settings for each sport and the defaults.
@@ -49,7 +56,8 @@ Files:
 - `sportsbot/scoring.py`: scoring ratings for over/unders.
 - `sportsbot/picks.py`: builds the picks and the daily markdown page.
 - `sportsbot/tracker.py`: saves, grades and summarizes the record.
-- `sportsbot/__main__.py`: command line (`python -m sportsbot picks|grade|record|ratings`).
+- `sportsbot/tune.py`: tunes settings on past seasons.
+- `sportsbot/__main__.py`: command line (`python -m sportsbot picks|grade|record|ratings|tune`).
 - `tests/test_bot.py`: tests. Run with `cd betting-bot && python -m unittest -v tests.test_bot`.
 - Daily output: `betting-bot/picks/YYYY-MM-DD.md`, and `betting-bot/picks/latest.json` for the app.
 - `sportsbot/app_data.py`: builds `latest.json` (one entry per game: moneyline and over/under side by side).

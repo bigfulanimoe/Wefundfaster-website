@@ -1,4 +1,5 @@
 """Per-sport settings and global defaults."""
+import json
 import os
 from pathlib import Path
 
@@ -43,3 +44,25 @@ MIN_EV = float(os.environ.get("SPORTSBOT_MIN_EV", "0.03"))
 KELLY_FRACTION = float(os.environ.get("SPORTSBOT_KELLY_FRACTION", "0.25"))
 MAX_STAKE_PCT = float(os.environ.get("SPORTSBOT_MAX_STAKE_PCT", "0.03"))
 BANKROLL = float(os.environ.get("SPORTSBOT_BANKROLL", "1000"))
+
+# Skip value bets and parlay legs when the bot's own chance differs from the market's by more than this.
+# A gap that big usually means the bot is missing news (an injury, a resting star, a goalie change), not
+# that the sportsbook is wrong.
+MAX_DISAGREE = float(os.environ.get("SPORTSBOT_MAX_DISAGREE", "0.15"))
+
+# Defaults for the settings `python -m sportsbot tune` can change. b2b: Elo points lost on the second night
+# of a back-to-back. b2b_pts: share of points a team scores less on that night.
+TUNABLE_DEFAULTS = {"b2b": 0.0, "b2b_pts": 0.0}
+
+
+def tuned_path(sport):
+    return DATA_DIR / "tuned" / f"{sport}.json"
+
+
+def sport_config(sport):
+    """A sport's settings: the defaults above, overridden by any settings tuning has saved and validated."""
+    cfg = {**TUNABLE_DEFAULTS, **SPORTS[sport]}
+    path = tuned_path(sport)
+    if path.exists():
+        cfg.update(json.loads(path.read_text()).get("params") or {})
+    return cfg

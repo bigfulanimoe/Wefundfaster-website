@@ -6,8 +6,9 @@ from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from . import espn, odds
-from .config import (BANKROLL, BOOK, DATA_DIR, KELLY_FRACTION, MAX_STAKE_PCT, MIN_EV, MODEL_WEIGHT, SPORTS)
-from .elo import Elo
+from .config import (BANKROLL, BOOK, DATA_DIR, KELLY_FRACTION, MAX_DISAGREE, MAX_STAKE_PCT, MIN_EV, MODEL_WEIGHT,
+                     sport_config)
+from .elo import Elo, saved_params
 from .scoring import Scoring, over_prob, under_prob
 
 TZ = ZoneInfo(os.environ.get("SPORTSBOT_TZ", "America/New_York"))
@@ -26,21 +27,24 @@ def scoring_path(sport):
 def load_models(sport, today=None, fetch=None):
     """Load the win ratings and scoring ratings and bring both up to date through yesterday.
 
-    If either is missing (e.g. the first run after scoring ratings were added), both are rebuilt from scratch.
+    If either is missing, or was built with different settings (e.g. after tuning), both are rebuilt from scratch.
     """
-    cfg = SPORTS[sport]
+    cfg = sport_config(sport)
     fetch = fetch or espn.fetch_range
     today = today or datetime.now(TZ).date()
     path, spath = ratings_path(sport), scoring_path(sport)
     through_file = path.with_suffix(".through")
 
-    if path.exists() and spath.exists() and through_file.exists():
-        elo = Elo.from_json(path.read_text(), cfg["k"], cfg["hfa"])
-        scoring = Scoring.from_json(spath.read_text(), cfg["alpha"])
+    fresh_elo = Elo(cfg["k"], cfg["hfa"], b2b=cfg["b2b"])
+    fresh_scoring = Scoring(cfg["alpha"], b2b=cfg["b2b_pts"])
+    if (path.exists() and spath.exists() and through_file.exists()
+            and saved_params(path.read_text()) == fresh_elo.params()
+            and saved_params(spath.read_text()) == fresh_scoring.params()):
+        elo = Elo.from_json(path.read_text(), cfg["k"], cfg["hfa"], cfg["b2b"])
+        scoring = Scoring.from_json(spath.read_text(), cfg["alpha"], cfg["b2b_pts"])
         start = date.fromisoformat(through_file.read_text().strip()) + timedelta(days=1)
     else:
-        elo = Elo(cfg["k"], cfg["hfa"])
-        scoring = Scoring(cfg["alpha"])
+        elo, scoring = fresh_elo, fresh_scoring
         start = today - timedelta(days=cfg["history_days"])
 
     end = today - timedelta(days=1)
@@ -119,8 +123,16 @@ def describe(row, side=None):
     return f"{side} to win"
 
 
+def _disagrees(model_p, market_p):
+    """True when the bot and the market are so far apart that the bot is probably missing news."""
+    return market_p not in ("", None) and abs(float(model_p) - float(market_p)) > MAX_DISAGREE
+
+
 def _value_check(row, sides):
-    """sides: [(name, prob, price, book)]. Flag the best-EV side as a value bet, else record the lean's price."""
+    """sides: [(name, prob, price, book)]. Flag the best-EV side as a value bet, else record the lean's price.
+
+    No value bet when the row is flagged as a big bot/market disagreement.
+    """
     priced = [s for s in sides if s[2]]
     lean = next((s for s in sides if s[0] == row["pick"]), None)
     if lean and lean[2]:
@@ -129,7 +141,7 @@ def _value_check(row, sides):
         return
     name, p, price, book = max(priced, key=lambda s: s[1] * s[2])
     ev = p * price - 1
-    if ev >= MIN_EV and row["rated"]:
+    if ev >= MIN_EV and row["rated"] and not row["flag"]:
         row.update(value=True, bet_on=name, bet_prob=round(p, 4), odds=price, book=book, ev=round(ev, 4),
                    stake=kelly_stake(p, price))
     elif lean and lean[2]:
@@ -140,7 +152,7 @@ def _base_row(day, sport, g, rated):
     return {"date": day.isoformat(), "sport": sport, "start": g["start"], "home": g["home"], "away": g["away"],
             "market": "moneyline", "line": "", "opponent": "", "market_prob": "", "model_total": "",
             "pick_odds": "", "bet_on": "", "bet_prob": "", "odds": "", "book": "", "ev": "", "stake": 0.0,
-            "value": False, "rated": rated}
+            "value": False, "rated": rated, "flag": ""}
 
 
 # ---------- picks ----------
@@ -180,7 +192,7 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
         home, away, mkt = g["home"], g["away"], g["market"]
 
         # Moneyline: who wins.
-        p_home_model = elo.home_win_prob(home, away, g["neutral"])
+        p_home_model = elo.win_prob_on(home, away, day, g["neutral"])
         p_home_mkt = mkt["home_prob"] if mkt else None
         p_home = blend(p_home_model, p_home_mkt)
         side_home = p_home >= 0.5
@@ -196,6 +208,7 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
             market_home_prob="" if mkt is None else round(p_home_mkt, 4),
             home_price=(mkt["home_best"][0] or "") if mkt else "",
             away_price=(mkt["away_best"][0] or "") if mkt else "",
+            flag="disagree" if _disagrees(p_home_model, p_home_mkt) else "",
         )
         if mkt:
             _value_check(row, [(home, p_home, *mkt["home_best"]), (away, 1 - p_home, *mkt["away_best"])])
@@ -203,9 +216,9 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
 
         # Over/under: total points.
         tot = g["totals"]
-        expected = scoring.expected_total(home, away) if scoring else None
+        expected = scoring.expected_on(home, away, day) if scoring else None
         if tot and expected is not None:
-            sd, line = SPORTS[sport]["total_sd"], tot["line"]
+            sd, line = sport_config(sport)["total_sd"], tot["line"]
             p_over = blend(over_prob(expected, line, sd), tot["over_prob"])
             p_under = blend(under_prob(expected, line, sd), tot["under_prob"])
             lean_over = p_over >= p_under
@@ -220,6 +233,7 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
                 over_prob=round(p_over, 4), under_prob=round(p_under, 4),
                 over_price=tot["over_price"][0] or "", under_price=tot["under_price"][0] or "",
             )
+            row["flag"] = "disagree" if _disagrees(row["model_prob"], row["market_prob"]) else ""
             _value_check(row, [("Over", p_over, *tot["over_price"]), ("Under", p_under, *tot["under_price"])])
             picks.append(row)
 
@@ -233,7 +247,7 @@ def _legs(picks):
     """Best bettable side of each pick: its value bet if that's a favourite, else the side it leans to."""
     out = []
     for r in picks:
-        if not r["rated"]:
+        if not r["rated"] or r.get("flag"):
             continue
         if r["value"] and float(r["bet_prob"]) >= 0.5:
             side, p, price = r["bet_on"], float(r["bet_prob"]), float(r["odds"])
@@ -342,7 +356,7 @@ def render_markdown(day, by_sport, parlay=None):
         for p in ml:
             mk = f"{p['market_prob']:.1%}" if p["market_prob"] != "" else "–"
             od = odds.american(p["pick_odds"]) if p["pick_odds"] else "–"
-            flag = "" if p["rated"] else " ⚠"
+            flag = ("" if p["rated"] else " ⚠") + (" 🚩" if p.get("flag") else "")
             lines.append(f"| {p['pick']}{flag} | {p['opponent']} | {p['prob']:.1%} | {p['model_prob']:.1%} | {mk} | {od} |")
         lines.append("")
         tots = [p for p in picks if p["market"] == "total"]
@@ -354,7 +368,7 @@ def render_markdown(day, by_sport, parlay=None):
             u = unit(sport)
             for p in tots:
                 od = odds.american(p["pick_odds"]) if p["pick_odds"] else "–"
-                flag = "" if p["rated"] else " ⚠"
+                flag = ("" if p["rated"] else " ⚠") + (" 🚩" if p.get("flag") else "")
                 gap = float(p["model_total"]) - float(p["line"])
                 by = f"{abs(gap):.1f} {u} {'over' if gap > 0 else 'under'}" if round(gap, 1) else "right on the line"
                 lines.append(f"| {p['away']} @ {p['home']}{flag} | {float(p['line']):g} | {float(p['model_total']):.1f} | "
@@ -363,6 +377,10 @@ def render_markdown(day, by_sport, parlay=None):
             lines.append("_Lean mixes the bot's predicted total with the betting market, so when the prediction is "
                          "close to the line the lean can point the other way._")
             lines.append("")
+    lines.append(f"🚩 = the bot and the betting market disagree by more than {MAX_DISAGREE:.0%}. That usually means "
+                 "news the bot can't see (injuries, rest, a goalie or pitcher change), so it is left out of value bets "
+                 "and the parlay.")
+    lines.append("")
     lines.append("⚠ = a team has no rating yet, so the model is guessing. "
                  "Odds move; check the price before betting. Bet only what you can afford to lose.")
     return "\n".join(lines) + "\n"

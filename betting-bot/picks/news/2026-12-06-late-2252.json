@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-06",
+ "checked": "2026-12-06T22:52:50+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/06/1282489-nc-state-vs-tennessee-live-wolfpack-and-volunteers-score-updates-in-college-basketball.html\"},{\"n\":2,\"concern\":true,\"summary\":\"Texans receiver Tank Dell and Steelers receiver Michael Pittman Jr. are questionable; tight end Pat Freiermuth is also questionable but reportedly expected to play.\",\"source\":\"https://www.fsroundup.com/nfl/game/houston-texans-at-pittsburgh-steelers-2026-12-06\"},{\"n\":3,\"concern\":true,\"summary\":\"Anthony Edwards is ruled out for Minnesota, while Bradley Beal is out for the Clippers.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://parlaygeeks.com/event/ncaab/vanderbilt-commodores-at-california-golden-bears/4b623e9b4f63cef0f5a8d05d8656e5ef\"}]}",
+ "games": {
+  "ncaab|NC State Wolfpack|Tennessee Volunteers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/06/1282489-nc-state-vs-tennessee-live-wolfpack-and-volunteers-score-updates-in-college-basketball.html"
+   ]
+  },
+  "nfl|Houston Texans|Pittsburgh Steelers": {
+   "status": "concern",
+   "summary": "Texans receiver Tank Dell and Steelers receiver Michael Pittman Jr. are questionable; tight end Pat Freiermuth is also questionable but reportedly expected to play.",
+   "sources": [
+    "https://www.fsroundup.com/nfl/game/houston-texans-at-pittsburgh-steelers-2026-12-06"
+   ]
+  },
+  "nba|LA Clippers|Minnesota Timberwolves": {
+   "status": "concern",
+   "summary": "Anthony Edwards is ruled out for Minnesota, while Bradley Beal is out for the Clippers.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf"
+   ]
+  },
+  "ncaab|Vanderbilt Commodores|California Golden Bears": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://parlaygeeks.com/event/ncaab/vanderbilt-commodores-at-california-golden-bears/4b623e9b4f63cef0f5a8d05d8656e5ef"
+   ]
+  }
+ }
+}

@@ -289,7 +289,20 @@ footer b { color: var(--muted); }
 .fade-in { animation: fade 0.35s ease both; }
 @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .skeleton, .fade-in { animation: none; } }
+.refresh {
+  flex: none; width: 42px; height: 42px; border-radius: 14px; display: grid; place-items: center; cursor: pointer;
+  color: #fff; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+  -webkit-tap-highlight-color: transparent;
+}
+.book-pill + .refresh { margin-left: 0; }
+.refresh:active { transform: scale(.94); }
+.refresh.spin svg { animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 10;
+  background: #1b2340; border: 1px solid rgba(255,255,255,.14); color: #fff; font-size: 13.5px;
+  padding: 10px 16px; border-radius: 999px; box-shadow: 0 12px 30px -10px rgba(0,0,0,.6); }
 @media (max-width: 420px) {
+  .refresh { margin-left: auto; }
   .wrap { padding-left: 14px; padding-right: 14px; }
   .card { padding: 16px; }
   .badge { width: 54px; height: 54px; font-size: 17px; border-radius: 17px; }
@@ -309,6 +322,11 @@ footer b { color: var(--muted); }
       <div class="sub" id="sub">Loading today's games…</div>
     </div>
     <div class="book-pill" id="book" hidden></div>
+    <button class="refresh" id="refresh" type="button" aria-label="Refresh picks" title="Refresh">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor"
+        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"
+        d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+    </button>
   </header>
 
   <main id="app">
@@ -369,21 +387,43 @@ footer b { color: var(--muted); }
   let sportFilter = "all";
   let selected = null;
 
-  fetch("latest.json", { cache: "no-store" })
-    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then((d) => {
-      DATA = d;
-      (d.games || []).filter((g) => g.sport.startsWith("ncaa")).forEach((g) => { COLLEGE.add(g.home); COLLEGE.add(g.away); });
-      start();
-    })
-    .catch(() => {
-      $("#sub").textContent = "Couldn't load today's picks.";
-      $("#app").replaceChildren(el("div", "card none", "The picks file isn't available yet. It's created each morning when the bot runs. Try again in a few minutes."));
-    });
+  // Loads the latest picks. The refresh button calls this again; "?t=" makes sure the phone doesn't reuse an old copy.
+  function load(fromButton) {
+    const btn = $("#refresh");
+    btn.classList.add("spin");
+    btn.disabled = true;
+    const before = DATA && (DATA.late_checked || DATA.generated);
+    return fetch("latest.json?t=" + Date.now(), { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((d) => {
+        DATA = d;
+        (d.games || []).filter((g) => g.sport.startsWith("ncaa")).forEach((g) => { COLLEGE.add(g.home); COLLEGE.add(g.away); });
+        start();
+        if (fromButton) toast((d.late_checked || d.generated) === before ? "Already up to date" : "Updated ✓");
+      })
+      .catch(() => {
+        if (fromButton && DATA) { toast("Couldn't refresh. Check your connection."); return; }
+        $("#sub").textContent = "Couldn't load today's picks.";
+        $("#app").replaceChildren(el("div", "card none", "The picks file isn't available yet. It's created each morning when the bot runs. Try again in a few minutes."));
+      })
+      .finally(() => { btn.classList.remove("spin"); btn.disabled = false; });
+  }
+
+  function toast(text) {
+    const t = el("div", "toast", text);
+    t.setAttribute("role", "status");
+    document.body.append(t);
+    setTimeout(() => t.remove(), 2200);
+  }
+
+  $("#refresh").addEventListener("click", () => load(true));
+  // Coming back to the app (e.g. from the home screen) also checks for new picks.
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && DATA) load(false); });
+  load(false);
 
   function start() {
     const day = new Date(DATA.date + "T12:00:00");
-    const updated = new Date(DATA.generated);
+    const updated = new Date(DATA.late_checked && DATA.late_checked > DATA.generated ? DATA.late_checked : DATA.generated);
     $("#sub").textContent = day.toLocaleDateString([], { weekday: "long", month: "long", day: "numeric" }) +
       " · updated " + updated.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
     const book = $("#book");

@@ -157,10 +157,12 @@ def _base_row(day, sport, g, rated):
 
 # ---------- picks ----------
 
-def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scoring=None):
+def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scoring=None, now=None):
     """Picks for every game on `day`: a moneyline row and, where there's a line, an over/under row.
 
     `odds_events` / `schedule` / ratings can be passed in (used by tests); otherwise they are loaded.
+    `now`: skip games that have already started (their odds are live in-game odds). Earlier picks for those
+    games stay in the history.
     """
     day = day or datetime.now(TZ).date()
     if elo is None:
@@ -172,6 +174,8 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
     games = []
     for ev in odds_events:
         if _local_day(ev["commence_time"]) != day:
+            continue
+        if now and datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00")) <= now:
             continue
         games.append({
             "start": ev["commence_time"],
@@ -185,7 +189,9 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
     if not games:  # no odds key or no lines posted: fall back to the ESPN schedule, model only
         if schedule is None:
             schedule = espn.fetch_day(sport, day)
-        games = [{**g, "market": None, "totals": None} for g in schedule if not g["final"]]
+        games = [{**g, "market": None, "totals": None} for g in schedule if not g["final"]
+                 and not (now and g.get("start")
+                          and datetime.fromisoformat(g["start"].replace("Z", "+00:00")) <= now)]
 
     picks = []
     for g in games:

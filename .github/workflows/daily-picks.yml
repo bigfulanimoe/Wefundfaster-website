@@ -3,6 +3,10 @@ name: Daily sports picks
 on:
   schedule:
     - cron: "17 15 * * *" # every day at 15:17 UTC (about 10:17 AM US Eastern)
+    # Backups: GitHub sometimes starts scheduled runs hours late or skips them. A backup run does nothing if
+    # today's picks are already made, so it costs no odds requests.
+    - cron: "43 16 * * *" # about 11:43 AM Eastern
+    - cron: "11 18 * * *" # about 1:11 PM Eastern
   workflow_dispatch:
     inputs:
       sports:
@@ -34,16 +38,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Already done today?
+        id: done
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "picks/$(TZ=America/New_York date +%F).md" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Today's picks were already made by an earlier run; nothing to do." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
       - run: pip install -r requirements.txt
+        if: steps.done.outputs.skip != 'true'
       - run: python -m unittest -q tests.test_bot
+        if: steps.done.outputs.skip != 'true'
       - name: Grade yesterday's picks
+        if: steps.done.outputs.skip != 'true'
         run: python -m sportsbot grade
       - name: Make today's picks
+        if: steps.done.outputs.skip != 'true'
         run: |
           python -m sportsbot picks $SPORTS
           cat "picks/$(TZ=America/New_York date +%F).md" >> "$GITHUB_STEP_SUMMARY"
           python -m sportsbot record >> "$GITHUB_STEP_SUMMARY"
       - name: Save picks and ratings
+        if: steps.done.outputs.skip != 'true'
         run: |
           git config user.name "sports-picks-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

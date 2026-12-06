@@ -723,5 +723,22 @@ class PriceCompareTests(unittest.TestCase):
         self.assertEqual(len(data["parlay"]["other_books"]), 1)
 
 
+class LiveGameTests(unittest.TestCase):
+    def test_price_of_one_is_ignored_not_a_crash(self):
+        ev = odds_event("H", "A", 1.0, 15.0)  # in play, all but decided
+        self.assertIsNone(odds.summarize_market(ev, book="fanduel,draftkings"))
+        self.assertEqual(odds.american(1.0), "–")
+        tot = odds_event("H", "A", 1.9, 1.9, total=(5.5, 1.0, 12.0))
+        self.assertIsNone(odds.summarize_totals(tot, book="fanduel"))
+
+    def test_games_already_started_are_skipped(self):
+        elo = E.Elo(20, 50)
+        ev = [odds_event("Strong", "Weak", 1.6, 2.4, when="2026-12-04T18:00:00Z"),
+              odds_event("Mid", "Mid Two", 1.9, 1.9, when="2026-12-05T00:30:00Z")]
+        now = datetime(2026, 12, 4, 20, 0, tzinfo=timezone.utc)
+        rows = picks.make_picks("nba", DAY, elo, ev, now=now)
+        self.assertEqual([r["home"] for r in rows], ["Mid"])
+
+
 if __name__ == "__main__":
     unittest.main()

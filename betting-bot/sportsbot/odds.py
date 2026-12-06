@@ -7,6 +7,8 @@ URL = "https://api.the-odds-api.com/v4/sports/{key}/odds"
 
 
 def american(decimal_odds):
+    if not decimal_odds or decimal_odds <= 1:
+        return "–"  # no real price (books show 1.00 on games that are all but decided)
     if decimal_odds >= 2:
         return f"+{round((decimal_odds - 1) * 100)}"
     return f"{round(-100 / (decimal_odds - 1))}"
@@ -70,6 +72,8 @@ def summarize_market(event, book=BOOK):
         prices = {o["name"]: float(o["price"]) for o in market.get("outcomes", [])}
         if set(prices) != {home, away}:
             continue  # skip 3-way markets or mismatched names
+        if min(prices.values()) <= 1.0:
+            continue  # not a real price: the game is live and all but decided, or the market is suspended
         implied = {t: 1 / p for t, p in prices.items()}
         total = sum(implied.values())  # > 1 because of the bookmaker's margin
         if _is_book(bm, book) and "any" not in _books(book):
@@ -105,6 +109,8 @@ def summarize_totals(event, book=BOOK):
             continue
         point = sides["Over"].get("point")
         if point is None or sides["Under"].get("point") != point:
+            continue
+        if float(sides["Over"]["price"]) <= 1.0 or float(sides["Under"]["price"]) <= 1.0:
             continue
         lines.append((bm, float(point), float(sides["Over"]["price"]), float(sides["Under"]["price"])))
 

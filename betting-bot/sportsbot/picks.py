@@ -67,16 +67,23 @@ def load_ratings(sport, today=None, fetch=None):
 # ---------- helpers ----------
 
 def _norm(name):
-    return re.sub(r"[^a-z0-9 ]", "", name.lower().replace("&", "and")).strip()
+    n = re.sub(r"[^a-z0-9 ]", "", name.lower().replace("&", "and")).strip()
+    return re.sub(r"^los angeles ", "la ", n)  # ESPN says "LA Clippers", the sportsbooks "Los Angeles Clippers"
 
 
 def match_team(name, known):
-    """Map a bookmaker team name onto the ESPN name used in the ratings."""
+    """Map a bookmaker team name onto the ESPN name used in the ratings.
+
+    A near match must share the team's nickname (last word), so "Los Angeles Clippers" can never become the
+    "Los Angeles Lakers". No match: the name is kept as is (the team shows as unrated rather than mistaken).
+    """
     lookup = {_norm(k): k for k in known}
     n = _norm(name)
     if n in lookup:
         return lookup[n]
-    close = difflib.get_close_matches(n, lookup.keys(), n=1, cutoff=0.8)
+    nickname = n.split()[-1] if n else ""
+    same_nickname = [k for k in lookup if k.split() and k.split()[-1] == nickname]
+    close = difflib.get_close_matches(n, same_nickname, n=1, cutoff=0.8)
     return lookup[close[0]] if close else name
 
 
@@ -181,10 +188,22 @@ def make_picks(sport, day=None, elo=None, odds_events=None, schedule=None, scori
             "start": ev["commence_time"],
             "home": match_team(ev["home_team"], known),
             "away": match_team(ev["away_team"], known),
+            "raw": {"home": ev["home_team"], "away": ev["away_team"]},
             "neutral": False,
             "market": odds.summarize_market(ev),
             "totals": odds.summarize_totals(ev),
         })
+
+    # One team can't play twice on the same day: if two bookmaker names were matched to the same rated team,
+    # undo those matches (the teams then show as unrated instead of using someone else's rating).
+    seen = {}
+    for g in games:
+        for side in ("home", "away"):
+            seen.setdefault(g[side], []).append((g, side))
+    for uses in seen.values():
+        if len(uses) > 1:
+            for g, side in uses:
+                g[side] = g["raw"][side]
 
     if not games:  # no odds key or no lines posted: fall back to the ESPN schedule, model only
         if schedule is None:

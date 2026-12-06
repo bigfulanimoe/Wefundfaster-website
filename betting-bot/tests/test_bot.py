@@ -178,6 +178,19 @@ class PickTests(unittest.TestCase):
     def test_team_name_matching(self):
         self.assertEqual(picks.match_team("LA Clippers", {"LA Clippers", "Los Angeles Lakers"}), "LA Clippers")
         self.assertEqual(picks.match_team("St. Louis Blues", {"St Louis Blues"}), "St Louis Blues")
+        # The sportsbooks' "Los Angeles Clippers" is ESPN's "LA Clippers", never the Lakers.
+        nba = {"LA Clippers", "Los Angeles Lakers"}
+        self.assertEqual(picks.match_team("Los Angeles Clippers", nba), "LA Clippers")
+        self.assertEqual(picks.match_team("Los Angeles Clippers", {"Los Angeles Lakers"}), "Los Angeles Clippers")
+        self.assertEqual(picks.match_team("Los Angeles Lakers", nba), "Los Angeles Lakers")
+
+    def test_one_team_never_used_for_two_games(self):
+        elo = E.Elo(20, 50, {"Los Angeles Lakers": 1600, "Minnesota Timberwolves": 1500, "Oklahoma City Thunder": 1700})
+        ev = [odds_event("Minnesota Timberwolves", "LA Lakers", 1.9, 1.9),  # both names match the Lakers
+              odds_event("Oklahoma City Thunder", "Los Angeles Lakers", 1.5, 2.6)]
+        rows = picks.make_picks("nba", DAY, elo, ev)
+        # The doubtful name doesn't borrow the Lakers' rating (it shows as unrated); the exact one keeps it.
+        self.assertEqual({r["away"]: r["rated"] for r in rows}, {"LA Lakers": False, "Los Angeles Lakers": True})
 
     def test_markdown_renders(self):
         ps = picks.make_picks("nba", DAY, self.elo, [odds_event("Strong", "Weak", 2.0, 1.9)])

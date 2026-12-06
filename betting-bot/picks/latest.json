@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-06T22:42:21+00:00",
+ "generated": "2026-12-06T22:51:59+00:00",
  "book": "FanDuel + DraftKings",
  "sports": [
   "nba",
@@ -20,98 +20,100 @@
    "moneyline": {
     "pick": "Cleveland Cavaliers",
     "home": {
-     "odds": "-112",
-     "prob": 0.5093,
+     "odds": "-118",
+     "prob": 0.5153,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-112",
-       "decimal": 1.89,
+       "odds": "-118",
+       "decimal": 1.85,
        "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "DraftKings",
-       "odds": "-118",
-       "decimal": 1.85,
+       "odds": "-120",
+       "decimal": 1.83,
        "line": null,
        "same_line": true
       }
      ],
      "model": 0.4999,
-     "market": 0.5143
+     "market": 0.5236
     },
     "away": {
-     "odds": "-101",
+     "odds": "+102",
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-101",
-       "decimal": 1.99,
+       "odds": "+102",
+       "decimal": 2.02,
        "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "FanDuel",
-       "odds": "-106",
-       "decimal": 1.94,
+       "odds": "+100",
+       "decimal": 2.0,
        "line": null,
        "same_line": true
       }
      ],
-     "prob": 0.4907,
+     "prob": 0.4847,
      "model": 0.5001,
-     "market": 0.4857
+     "market": 0.4764
     },
     "value": null,
     "flag": ""
    },
    "total": {
-    "line": 221.5,
+    "line": 220.5,
     "predicted": 224.3,
     "unit": "points",
-    "gap": 2.8,
+    "gap": 3.8,
     "lean": "Over",
-    "detail": "line 221.5, bot predicts 224.3 points: 2.8 over the line",
+    "detail": "line 220.5, bot predicts 224.3 points: 3.8 over the line",
     "over": {
-     "odds": "-110",
-     "prob": 0.5186,
+     "odds": "-111",
+     "prob": 0.5259,
      "books": [
       {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 221.5,
-       "same_line": true
+       "book": "DraftKings",
+       "odds": "-111",
+       "decimal": 1.9,
+       "line": 220.5,
+       "same_line": true,
+       "best": true
       },
       {
-       "book": "DraftKings",
-       "odds": "-115",
-       "decimal": 1.87,
+       "book": "FanDuel",
+       "odds": "-112",
+       "decimal": 1.89,
        "line": 220.5,
-       "same_line": false
+       "same_line": true
       }
      ]
     },
     "under": {
-     "odds": "-110",
-     "prob": 0.4814,
+     "odds": "-108",
+     "prob": 0.4741,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 221.5,
-       "same_line": true
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 220.5,
+       "same_line": true,
+       "best": true
       },
       {
        "book": "DraftKings",
-       "odds": "-105",
-       "decimal": 1.95,
+       "odds": "-109",
+       "decimal": 1.92,
        "line": 220.5,
-       "same_line": false
+       "same_line": true
       }
      ]
     },
@@ -131,7 +133,7 @@
     "pick": "New York Knicks",
     "home": {
      "odds": "-370",
-     "prob": 0.7805,
+     "prob": 0.7817,
      "books": [
       {
        "book": "FanDuel",
@@ -150,7 +152,7 @@
       }
      ],
      "model": 0.8195,
-     "market": 0.7595
+     "market": 0.7614
     },
     "away": {
      "odds": "+303",
@@ -171,9 +173,9 @@
        "same_line": true
       }
      ],
-     "prob": 0.2195,
+     "prob": 0.2183,
      "model": 0.1805,
-     "market": 0.2405
+     "market": 0.2386
     },
     "value": null,
     "flag": ""
@@ -187,7 +189,7 @@
     "detail": "line 216.5, bot predicts 221.2 points: 4.7 over the line",
     "over": {
      "odds": "-108",
-     "prob": 0.5327,
+     "prob": 0.5331,
      "books": [
       {
        "book": "DraftKings",
@@ -208,7 +210,7 @@
     },
     "under": {
      "odds": "-105",
-     "prob": 0.4673,
+     "prob": 0.4669,
      "books": [
       {
        "book": "FanDuel",
@@ -232,9 +234,9 @@
    },
    "news": {
     "status": "concern",
-    "summary": "Knicks forward OG Anunoby is questionable with hamstring tightness, and Wizards center Deandre Ayton is questionable with an illness.",
+    "summary": "OG Anunoby and Deandre Ayton were ruled out, with Ayton sidelined by illness.",
     "sources": [
-     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45AM.pdf"
+     "https://ca.sports.yahoo.com/news/washington-wizards-rule-deandre-ayton-202233989.html"
     ]
    }
   },
@@ -450,17 +452,17 @@
    }
   },
   {
-   "id": "nba-los-angeles-lakers-at-minnesota-timberwolves",
+   "id": "nba-la-clippers-at-minnesota-timberwolves",
    "sport": "nba",
    "start": "2026-12-07T00:10:00Z",
    "home": "Minnesota Timberwolves",
-   "away": "Los Angeles Lakers",
+   "away": "LA Clippers",
    "rated": true,
    "moneyline": {
     "pick": "Minnesota Timberwolves",
     "home": {
      "odds": "-233",
-     "prob": 0.6479,
+     "prob": 0.7222,
      "books": [
       {
        "book": "FanDuel",
@@ -478,36 +480,36 @@
        "same_line": true
       }
      ],
-     "model": 0.5789,
-     "market": 0.6851
+     "model": 0.7903,
+     "market": 0.6855
     },
     "away": {
      "odds": "+206",
      "books": [],
-     "prob": 0.3521,
-     "model": 0.4211,
-     "market": 0.3149
+     "prob": 0.2778,
+     "model": 0.2097,
+     "market": 0.3145
     },
     "value": {
-     "side": "Los Angeles Lakers",
-     "prob": 0.3521,
-     "odds": "+206",
-     "ev": 0.0773,
-     "stake": 9.38,
-     "desc": "Los Angeles Lakers to win"
+     "side": "Minnesota Timberwolves",
+     "prob": 0.7222,
+     "odds": "-233",
+     "ev": 0.0327,
+     "stake": 19.01,
+     "desc": "Minnesota Timberwolves to win"
     },
     "flag": ""
    },
    "total": {
     "line": 216.5,
-    "predicted": 222.2,
+    "predicted": 222.7,
     "unit": "points",
-    "gap": 5.7,
+    "gap": 6.2,
     "lean": "Over",
-    "detail": "line 216.5, bot predicts 222.2 points: 5.7 over the line",
+    "detail": "line 216.5, bot predicts 222.7 points: 6.2 over the line",
     "over": {
      "odds": "-110",
-     "prob": 0.5393,
+     "prob": 0.5422,
      "books": [
       {
        "book": "FanDuel",
@@ -527,7 +529,7 @@
     },
     "under": {
      "odds": "-110",
-     "prob": 0.4607,
+     "prob": 0.4578,
      "books": [
       {
        "book": "FanDuel",
@@ -547,18 +549,20 @@
     },
     "value": {
      "side": "Over",
-     "prob": 0.5393,
+     "prob": 0.5422,
      "odds": "-110",
-     "ev": 0.03,
-     "stake": 8.25,
-     "desc": "Over 216.5 (Los Angeles Lakers @ Minnesota Timberwolves)"
+     "ev": 0.0357,
+     "stake": 9.8,
+     "desc": "Over 216.5 (LA Clippers @ Minnesota Timberwolves)"
     },
     "flag": ""
    },
    "news": {
-    "status": "clear",
-    "summary": "No major news found.",
-    "sources": []
+    "status": "concern",
+    "summary": "Anthony Edwards is out after right knee surgery, and Bradley Beal is also ruled out.",
+    "sources": [
+     "https://ca.sports.yahoo.com/news/clippers-vs-timberwolves-injury-report-175057910.html"
+    ]
    }
   },
   {
@@ -571,13 +575,13 @@
    "moneyline": {
     "pick": "Los Angeles Lakers",
     "home": {
-     "odds": "-116",
-     "prob": 0.4962,
+     "odds": "-118",
+     "prob": 0.4986,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-116",
-       "decimal": 1.86,
+       "odds": "-118",
+       "decimal": 1.85,
        "line": null,
        "same_line": true,
        "best": true
@@ -591,7 +595,7 @@
       }
      ],
      "model": 0.4515,
-     "market": 0.5202
+     "market": 0.5239
     },
     "away": {
      "odds": "+103",
@@ -606,15 +610,15 @@
       },
       {
        "book": "FanDuel",
-       "odds": "-102",
-       "decimal": 1.98,
+       "odds": "+100",
+       "decimal": 2.0,
        "line": null,
        "same_line": true
       }
      ],
-     "prob": 0.5038,
+     "prob": 0.5014,
      "model": 0.5485,
-     "market": 0.4798
+     "market": 0.4761
     },
     "value": null,
     "flag": ""
@@ -639,9 +643,9 @@
       },
       {
        "book": "DraftKings",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 223.5,
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 224.5,
        "same_line": false
       }
      ]
@@ -659,9 +663,9 @@
       },
       {
        "book": "DraftKings",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 223.5,
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 224.5,
        "same_line": false
       }
      ]
@@ -669,13 +673,7 @@
     "value": null,
     "flag": ""
    },
-   "news": {
-    "status": "concern",
-    "summary": "Thunder starters Chet Holmgren and Jalen Williams are listed out with injuries.",
-    "sources": [
-     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45AM.pdf"
-    ]
-   }
+   "news": null
   },
   {
    "id": "nhl-edmonton-oilers-at-chicago-blackhawks",
@@ -797,34 +795,33 @@
    "moneyline": {
     "pick": "Montreal Canadiens",
     "home": {
-     "odds": "-118",
-     "prob": 0.5347,
+     "odds": "-122",
+     "prob": 0.5354,
      "books": [],
      "model": 0.5536,
-     "market": 0.5245
+     "market": 0.5255
     },
     "away": {
      "odds": "+102",
      "books": [
       {
+       "book": "DraftKings",
+       "odds": "+102",
+       "decimal": 2.02,
+       "line": null,
+       "same_line": true
+      },
+      {
        "book": "FanDuel",
        "odds": "+102",
        "decimal": 2.02,
        "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-102",
-       "decimal": 1.98,
-       "line": null,
        "same_line": true
       }
      ],
-     "prob": 0.4653,
+     "prob": 0.4646,
      "model": 0.4464,
-     "market": 0.4755
+     "market": 0.4745
     },
     "value": null,
     "flag": ""
@@ -1122,7 +1119,7 @@
     "pick": "Buffalo Sabres",
     "home": {
      "odds": "+140",
-     "prob": 0.4214,
+     "prob": 0.4217,
      "books": [
       {
        "book": "DraftKings",
@@ -1140,7 +1137,7 @@
       }
      ],
      "model": 0.464,
-     "market": 0.3985
+     "market": 0.399
     },
     "away": {
      "odds": "-167",
@@ -1161,9 +1158,9 @@
        "same_line": true
       }
      ],
-     "prob": 0.5786,
+     "prob": 0.5783,
      "model": 0.536,
-     "market": 0.6015
+     "market": 0.601
     },
     "value": null,
     "flag": ""
@@ -1232,7 +1229,7 @@
     "pick": "Pittsburgh Steelers",
     "home": {
      "odds": "+111",
-     "prob": 0.5013,
+     "prob": 0.5012,
      "books": [
       {
        "book": "DraftKings",
@@ -1251,7 +1248,7 @@
       }
      ],
      "model": 0.5871,
-     "market": 0.4551
+     "market": 0.455
     },
     "away": {
      "odds": "-123",
@@ -1272,16 +1269,16 @@
        "same_line": true
       }
      ],
-     "prob": 0.4987,
+     "prob": 0.4988,
      "model": 0.4129,
-     "market": 0.5449
+     "market": 0.545
     },
     "value": {
      "side": "Pittsburgh Steelers",
-     "prob": 0.5013,
+     "prob": 0.5012,
      "odds": "+111",
-     "ev": 0.0578,
-     "stake": 13.01,
+     "ev": 0.0576,
+     "stake": 12.97,
      "desc": "Pittsburgh Steelers to win"
     },
     "flag": ""
@@ -1295,7 +1292,7 @@
     "detail": "line 36.5, bot predicts 41.5 points: 5.0 over the line",
     "over": {
      "odds": "-105",
-     "prob": 0.5477,
+     "prob": 0.5485,
      "books": [
       {
        "book": "FanDuel",
@@ -1316,7 +1313,7 @@
     },
     "under": {
      "odds": "-108",
-     "prob": 0.4523,
+     "prob": 0.4515,
      "books": [
       {
        "book": "DraftKings",
@@ -1337,20 +1334,18 @@
     },
     "value": {
      "side": "Over",
-     "prob": 0.5477,
+     "prob": 0.5485,
      "odds": "-105",
-     "ev": 0.0679,
-     "stake": 17.88,
+     "ev": 0.0696,
+     "stake": 18.31,
      "desc": "Over 36.5 (Houston Texans @ Pittsburgh Steelers)"
     },
     "flag": ""
    },
    "news": {
-    "status": "concern",
-    "summary": "Texans receivers Tank Dell and Marvin Harrison Jr. are questionable with injuries but expected to play; Steelers are expected to start Mason Rudolph at quarterback.",
-    "sources": [
-     "https://sports.yahoo.com/nfl/articles/texans-final-tank-dell-marvin-174044195.html"
-    ]
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": []
    }
   },
   {
@@ -1364,7 +1359,7 @@
     "pick": "Denver Nuggets",
     "home": {
      "odds": "-909",
-     "prob": 0.8564,
+     "prob": 0.8558,
      "books": [
       {
        "book": "FanDuel",
@@ -1382,39 +1377,32 @@
       }
      ],
      "model": 0.8464,
-     "market": 0.8617
+     "market": 0.8608
     },
     "away": {
-     "odds": "+620",
+     "odds": "+610",
      "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+620",
-       "decimal": 7.2,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
       {
        "book": "FanDuel",
        "odds": "+610",
        "decimal": 7.1,
        "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+600",
+       "decimal": 7.0,
+       "line": null,
        "same_line": true
       }
      ],
-     "prob": 0.1436,
+     "prob": 0.1442,
      "model": 0.1536,
-     "market": 0.1383
+     "market": 0.1392
     },
-    "value": {
-     "side": "Sacramento Kings",
-     "prob": 0.1436,
-     "odds": "+620",
-     "ev": 0.0343,
-     "stake": 1.38,
-     "desc": "Sacramento Kings to win"
-    },
+    "value": null,
     "flag": ""
    },
    "total": {
@@ -1471,13 +1459,19 @@
   }
  ],
  "parlay": {
-  "odds": "+181",
-  "decimal": 2.8077,
-  "prob": 0.3717,
+  "odds": "+187",
+  "decimal": 2.8665,
+  "prob": 0.378,
   "book": "FanDuel",
-  "other_books": [],
-  "ev": 0.0436,
-  "pays_on_10": 28.08,
+  "other_books": [
+   {
+    "book": "DraftKings",
+    "odds": "+183",
+    "pays_on_10": 28.31
+   }
+  ],
+  "ev": 0.0836,
+  "pays_on_10": 28.66,
   "legs": [
    {
     "sport": "ncaab",
@@ -1496,18 +1490,18 @@
     "news_summary": "No major news found."
    },
    {
-    "sport": "nba",
-    "desc": "Over 216.5 (Los Angeles Lakers @ Minnesota Timberwolves)",
-    "detail": "line 216.5, bot predicts 222.2 points: 5.7 over the line",
-    "odds": "-110",
-    "prob": 0.5393,
-    "game": "Los Angeles Lakers at Minnesota Timberwolves",
+    "sport": "nfl",
+    "desc": "Over 36.5 (Houston Texans @ Pittsburgh Steelers)",
+    "detail": "line 36.5, bot predicts 41.5 points: 5.0 over the line",
+    "odds": "-105",
+    "prob": 0.5485,
+    "game": "Houston Texans at Pittsburgh Steelers",
     "market": "total",
     "side": "Over",
-    "line": 216.5,
-    "home": "Minnesota Timberwolves",
-    "away": "Los Angeles Lakers",
-    "start": "2026-12-07T00:10:00Z",
+    "line": 36.5,
+    "home": "Pittsburgh Steelers",
+    "away": "Houston Texans",
+    "start": "2026-12-07T01:20:00Z",
     "news": "clear",
     "news_summary": "No major news found."
    }

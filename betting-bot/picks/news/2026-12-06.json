@@ -1,14 +1,19 @@
 {
  "date": "2026-12-06",
- "checked": "2026-12-06T22:42:21+00:00",
+ "checked": "2026-12-06T22:51:59+00:00",
  "request_form": "/v1/responses {'preset': 'fast'} recency=week",
- "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Texans receivers Tank Dell and Marvin Harrison Jr. are questionable with injuries but expected to play; Steelers are expected to start Mason Rudolph at quarterback.\",\"source\":\"https://sports.yahoo.com/nfl/articles/texans-final-tank-dell-marvin-174044195.html\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":true,\"summary\":\"Thunder starters Chet Holmgren and Jalen Williams are listed out with injuries.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45AM.pdf\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":true,\"summary\":\"Knicks forward OG Anunoby is questionable with hamstring tightness, and Wizards center Deandre Ayton is questionable with an illness.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45AM.pdf\"}]}",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":true,\"summary\":\"Anthony Edwards is out after right knee surgery, and Bradley Beal is also ruled out.\",\"source\":\"https://ca.sports.yahoo.com/news/clippers-vs-timberwolves-injury-report-175057910.html\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":true,\"summary\":\"OG Anunoby and Deandre Ayton were ruled out, with Ayton sidelined by illness.\",\"source\":\"https://ca.sports.yahoo.com/news/washington-wizards-rule-deandre-ayton-202233989.html\"}]}",
  "games": {
   "nfl|Houston Texans|Pittsburgh Steelers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|LA Clippers|Minnesota Timberwolves": {
    "status": "concern",
-   "summary": "Texans receivers Tank Dell and Marvin Harrison Jr. are questionable with injuries but expected to play; Steelers are expected to start Mason Rudolph at quarterback.",
+   "summary": "Anthony Edwards is out after right knee surgery, and Bradley Beal is also ruled out.",
    "sources": [
-    "https://sports.yahoo.com/nfl/articles/texans-final-tank-dell-marvin-174044195.html"
+    "https://ca.sports.yahoo.com/news/clippers-vs-timberwolves-injury-report-175057910.html"
    ]
   },
   "ncaab|NC State Wolfpack|Tennessee Volunteers": {
@@ -16,23 +21,11 @@
    "summary": "No major news found.",
    "sources": []
   },
-  "nba|Los Angeles Lakers|Oklahoma City Thunder": {
-   "status": "concern",
-   "summary": "Thunder starters Chet Holmgren and Jalen Williams are listed out with injuries.",
-   "sources": [
-    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45AM.pdf"
-   ]
-  },
-  "nba|Los Angeles Lakers|Minnesota Timberwolves": {
-   "status": "clear",
-   "summary": "No major news found.",
-   "sources": []
-  },
   "nba|Washington Wizards|New York Knicks": {
    "status": "concern",
-   "summary": "Knicks forward OG Anunoby is questionable with hamstring tightness, and Wizards center Deandre Ayton is questionable with an illness.",
+   "summary": "OG Anunoby and Deandre Ayton were ruled out, with Ayton sidelined by illness.",
    "sources": [
-    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45AM.pdf"
+    "https://ca.sports.yahoo.com/news/washington-wizards-rule-deandre-ayton-202233989.html"
    ]
   }
  }

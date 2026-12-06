@@ -453,10 +453,8 @@
    "late_news": {
     "status": "clear",
     "summary": "No major news found.",
-    "sources": [
-     "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/06/1282489-nc-state-vs-tennessee-live-wolfpack-and-volunteers-score-updates-in-college-basketball.html"
-    ],
-    "checked": "2026-12-06T22:52:47+00:00"
+    "sources": [],
+    "checked": "2026-12-06T23:19:50+00:00"
    }
   },
   {
@@ -574,11 +572,11 @@
    },
    "late_news": {
     "status": "concern",
-    "summary": "Anthony Edwards is ruled out for Minnesota, while Bradley Beal is out for the Clippers.",
+    "summary": "Minnesota lists star Anthony Edwards out with a knee injury; Bradley Beal is also out for the Clippers.",
     "sources": [
-     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf"
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf"
     ],
-    "checked": "2026-12-06T22:52:47+00:00"
+    "checked": "2026-12-06T23:19:50+00:00"
    }
   },
   {
@@ -1013,12 +1011,12 @@
    },
    "news": null,
    "late_news": {
-    "status": "clear",
-    "summary": "No major news found.",
+    "status": "concern",
+    "summary": "California guard N. Indrusaitis is listed as questionable with an undisclosed injury.",
     "sources": [
-     "https://parlaygeeks.com/event/ncaab/vanderbilt-commodores-at-california-golden-bears/4b623e9b4f63cef0f5a8d05d8656e5ef"
+     "https://www.covers.com/sport/basketball/ncaab/matchup/392402"
     ],
-    "checked": "2026-12-06T22:52:47+00:00"
+    "checked": "2026-12-06T23:19:50+00:00"
    }
   },
   {
@@ -1372,12 +1370,12 @@
     "sources": []
    },
    "late_news": {
-    "status": "concern",
-    "summary": "Texans receiver Tank Dell and Steelers receiver Michael Pittman Jr. are questionable; tight end Pat Freiermuth is also questionable but reportedly expected to play.",
+    "status": "clear",
+    "summary": "No confirmed quarterback news or inactive-list update was found; available reports show only questionable players.",
     "sources": [
      "https://www.fsroundup.com/nfl/game/houston-texans-at-pittsburgh-steelers-2026-12-06"
     ],
-    "checked": "2026-12-06T22:52:47+00:00"
+    "checked": "2026-12-06T23:19:50+00:00"
    }
   },
   {
@@ -1523,10 +1521,8 @@
     "late_news": {
      "status": "clear",
      "summary": "No major news found.",
-     "sources": [
-      "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/06/1282489-nc-state-vs-tennessee-live-wolfpack-and-volunteers-score-updates-in-college-basketball.html"
-     ],
-     "checked": "2026-12-06T22:52:47+00:00"
+     "sources": [],
+     "checked": "2026-12-06T23:19:50+00:00"
     }
    },
    {
@@ -1545,12 +1541,12 @@
     "news": "clear",
     "news_summary": "No major news found.",
     "late_news": {
-     "status": "concern",
-     "summary": "Texans receiver Tank Dell and Steelers receiver Michael Pittman Jr. are questionable; tight end Pat Freiermuth is also questionable but reportedly expected to play.",
+     "status": "clear",
+     "summary": "No confirmed quarterback news or inactive-list update was found; available reports show only questionable players.",
      "sources": [
       "https://www.fsroundup.com/nfl/game/houston-texans-at-pittsburgh-steelers-2026-12-06"
      ],
-     "checked": "2026-12-06T22:52:47+00:00"
+     "checked": "2026-12-06T23:19:50+00:00"
     }
    }
   ]
@@ -1583,5 +1579,5 @@
    "profit": -10.0
   }
  },
- "late_checked": "2026-12-06T22:52:47+00:00"
+ "late_checked": "2026-12-06T23:19:50+00:00"
 }

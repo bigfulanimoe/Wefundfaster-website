@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-06",
+ "checked": "2026-12-06T23:19:53+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No confirmed quarterback news or inactive-list update was found; available reports show only questionable players.\",\"source\":\"https://www.fsroundup.com/nfl/game/houston-texans-at-pittsburgh-steelers-2026-12-06\"},{\"n\":3,\"concern\":true,\"summary\":\"Minnesota lists star Anthony Edwards out with a knee injury; Bradley Beal is also out for the Clippers.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf\"},{\"n\":4,\"concern\":true,\"summary\":\"California guard N. Indrusaitis is listed as questionable with an undisclosed injury.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/392402\"}]}",
+ "games": {
+  "ncaab|NC State Wolfpack|Tennessee Volunteers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nfl|Houston Texans|Pittsburgh Steelers": {
+   "status": "clear",
+   "summary": "No confirmed quarterback news or inactive-list update was found; available reports show only questionable players.",
+   "sources": [
+    "https://www.fsroundup.com/nfl/game/houston-texans-at-pittsburgh-steelers-2026-12-06"
+   ]
+  },
+  "nba|LA Clippers|Minnesota Timberwolves": {
+   "status": "concern",
+   "summary": "Minnesota lists star Anthony Edwards out with a knee injury; Bradley Beal is also out for the Clippers.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf"
+   ]
+  },
+  "ncaab|Vanderbilt Commodores|California Golden Bears": {
+   "status": "concern",
+   "summary": "California guard N. Indrusaitis is listed as questionable with an undisclosed injury.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/392402"
+   ]
+  }
+ }
+}

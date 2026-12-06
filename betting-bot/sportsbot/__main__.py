@@ -18,7 +18,7 @@ def cmd_picks(args):
     for sport in args.sports:
         print(f"[{sport}] updating ratings and building picks...")
         try:
-            by_sport[sport] = P.make_picks(sport, day)
+            by_sport[sport] = P.make_picks(sport, day, now=datetime.now(timezone.utc))
         except Exception as exc:
             print(f"[{sport}] failed: {exc}")
             continue

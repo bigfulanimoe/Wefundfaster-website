@@ -1,0 +1,54 @@
+name: Publish the picks app
+
+# Republishes the app with the picks already saved: no odds or news requests. Runs by hand
+# (Actions -> Publish the picks app -> Run workflow), e.g. when an earlier publish failed.
+# Needs Pages turned on once: Settings -> Pages -> Source: "GitHub Actions".
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: publish-app
+
+jobs:
+  # Publishes the picks app (betting-bot/app) with the latest data to GitHub Pages. Upload and publish are
+  # separate jobs, and publishing retries once: GitHub's publish step sometimes can't see a just-uploaded copy.
+  app:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # includes the commit just pushed
+      - name: Build the app folder
+        run: |
+          mkdir -p _site
+          cp betting-bot/app/* _site/
+          cp betting-bot/picks/latest.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publish:
+    needs: app
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.retry.outputs.page_url || steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4

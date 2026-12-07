@@ -120,6 +120,11 @@ The daily workflow publishes it to GitHub Pages after each run. Turn Pages on on
 page, usually `https://<owner>.github.io/<repo>/`. On an iPhone, open it in Safari, tap Share, then
 **Add to Home Screen** to get an app icon. The repository is public, so so is the page.
 
+**Social media image.** Each morning the bot also makes `picks/card.png` (1080×1350, the size Instagram, X and
+TikTok show well): today's parlay, up to three value plays, and the real graded record, losses included, with a
+21+ / responsible-betting line. The app's **Share today's picks image** button opens your phone's share sheet
+with it. To put your handle on it, add the repository variable `SPORTSBOT_HANDLE` (e.g. `@yourname`).
+
 To preview it on your computer: `cd betting-bot && cp picks/latest.json app/ && python -m http.server -d app`.
 
 ## Settings

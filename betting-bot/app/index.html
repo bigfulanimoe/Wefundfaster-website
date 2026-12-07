@@ -289,6 +289,11 @@ footer b { color: var(--muted); }
 .fade-in { animation: fade 0.35s ease both; }
 @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .skeleton, .fade-in { animation: none; } }
+.share-btn {
+  margin-top: 16px; width: 100%; padding: 14px; border-radius: 14px; cursor: pointer; font: inherit; font-weight: 600;
+  font-size: 15px; color: #090d1a; border: 0; background: linear-gradient(135deg, var(--amber), var(--pink));
+}
+.share-btn:active { transform: scale(.98); }
 .refresh {
   flex: none; width: 42px; height: 42px; border-radius: 14px; display: grid; place-items: center; cursor: pointer;
   color: #fff; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
@@ -399,6 +404,7 @@ footer b { color: var(--muted); }
         DATA = d;
         (d.games || []).filter((g) => g.sport.startsWith("ncaa")).forEach((g) => { COLLEGE.add(g.home); COLLEGE.add(g.away); });
         start();
+        loadCard();
         if (fromButton) toast((d.late_checked || d.generated) === before ? "Already up to date" : "Updated ✓");
       })
       .catch(() => {
@@ -407,6 +413,23 @@ footer b { color: var(--muted); }
         $("#app").replaceChildren(el("div", "card none", "The picks file isn't available yet. It's created each morning when the bot runs. Try again in a few minutes."));
       })
       .finally(() => { btn.classList.remove("spin"); btn.disabled = false; });
+  }
+
+  // The social media image (card.png), loaded ahead of time so sharing can start the moment it's tapped.
+  let CARD = null;
+  function loadCard() {
+    fetch("card.png?t=" + Date.now(), { cache: "no-store" })
+      .then((r) => (r.ok ? r.blob() : null))
+      .then((b) => { CARD = b && new File([b], `picks-${DATA.date}.png`, { type: "image/png" }); })
+      .catch(() => { CARD = null; });
+  }
+  function shareCard() {
+    if (!CARD) { toast("Today's image isn't ready yet. Try again in a minute."); loadCard(); return; }
+    if (navigator.canShare && navigator.canShare({ files: [CARD] })) {
+      navigator.share({ files: [CARD], title: "Today's picks" }).catch(() => {});
+    } else {
+      window.open(URL.createObjectURL(CARD), "_blank"); // computers: opens the image to save it
+    }
   }
 
   function toast(text) {
@@ -509,6 +532,10 @@ footer b { color: var(--muted); }
     const good = p.ev >= 0.03;
     inner.append(el("div", "verdict" + (good ? " good" : ""),
       good ? "✓ The bot thinks this parlay pays more than it should." : "The best two picks today, but the payout isn't better than fair."));
+    const share = el("button", "share-btn", "Share today's picks image");
+    share.type = "button";
+    share.addEventListener("click", shareCard);
+    inner.append(share);
     return sec;
   }
 

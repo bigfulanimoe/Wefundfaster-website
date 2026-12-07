@@ -18,7 +18,7 @@ from sportsbot import config  # noqa: E402
 from sportsbot import elo as E  # noqa: E402
 import json  # noqa: E402
 
-from sportsbot import app_data, espn, news, odds, picks, tracker, tune  # noqa: E402
+from sportsbot import app_data, card, espn, news, odds, picks, tracker, tune  # noqa: E402
 from sportsbot import scoring as SC  # noqa: E402
 
 DAY = date(2026, 12, 4)
@@ -751,6 +751,32 @@ class LiveGameTests(unittest.TestCase):
         now = datetime(2026, 12, 4, 20, 0, tzinfo=timezone.utc)
         rows = picks.make_picks("nba", DAY, elo, ev, now=now)
         self.assertEqual([r["home"] for r in rows], ["Mid"])
+
+
+class CardTests(unittest.TestCase):
+    def data(self, parlay=True):
+        legs = [{"sport": "ncaab", "desc": "Tennessee Volunteers to win", "game": "NC State at Tennessee", "odds": "-213",
+                 "prob": 0.69, "home": "Tennessee"},
+                {"sport": "nfl", "desc": "Over 36.5 (Texans @ Steelers)", "game": "Texans at Steelers", "odds": "-105",
+                 "prob": 0.55, "home": "Steelers"}]
+        return {"date": "2026-12-06",
+                "parlay": {"legs": legs, "odds": "+187", "pays_on_10": 28.66, "book": "FanDuel"} if parlay else None,
+                "games": [{"sport": "nba", "home": "Wolves", "away": "Clippers", "moneyline": {
+                    "value": {"desc": "Clippers to win", "odds": "+150", "prob": 0.45, "ev": 0.12}}, "total": None},
+                          {"sport": "nfl", "home": "Steelers", "away": "Texans", "moneyline": None, "total": {
+                              "value": {"desc": "Over 36.5 (Texans @ Steelers)", "odds": "-105", "prob": .55, "ev": .07}}}],
+                "record": {"winners": {"n": 18, "wins": 16}, "totals": {"n": 14, "wins": 10},
+                           "parlays": {"n": 1, "wins": 0}}}
+
+    def test_card_shows_parlay_value_plays_and_real_record(self):
+        page = card.build_html(self.data())
+        for text in ("Sunday, December 6", "Tennessee Volunteers to win", "+187", "$28.66", "at FanDuel",
+                     "Clippers to win", "16–2", "10–4", "0–1", "1-800-GAMBLER"):
+            self.assertIn(text, page)
+        self.assertEqual(page.count("Over 36.5"), 1)  # a value play already in the parlay isn't repeated
+
+    def test_card_without_a_parlay(self):
+        self.assertIn("No parlay today", card.build_html(self.data(parlay=False)))
 
 
 if __name__ == "__main__":

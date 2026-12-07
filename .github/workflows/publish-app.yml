@@ -24,11 +24,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }} # includes the commit just pushed
+      - name: Make the social media image from the saved picks
+        continue-on-error: true
+        working-directory: betting-bot
+        run: |
+          python3 -c "from sportsbot import card; card.write()"
+          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=1080,1350 \
+            --virtual-time-budget=8000 --screenshot="$PWD/picks/card.png" "file://$PWD/picks/card.html"
       - name: Build the app folder
         run: |
           mkdir -p _site
           cp betting-bot/app/* _site/
           cp betting-bot/picks/latest.json _site/
+          cp betting-bot/picks/card.png _site/ 2>/dev/null || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -68,6 +68,9 @@ Files:
 - `tests/test_bot.py`: tests. Run with `cd betting-bot && python -m unittest -v tests.test_bot`.
 - Daily output: `betting-bot/picks/YYYY-MM-DD.md`, and `betting-bot/picks/latest.json` for the app.
 - `sportsbot/app_data.py`: builds `latest.json` (one entry per game: moneyline and over/under side by side).
+- `sportsbot/card.py`: the daily social media image (`picks/card.html`, screenshotted to `picks/card.png` by headless
+  Chrome in the daily workflow and published with the app; shared from the app's "Share today's picks image").
+  Always show the real record, losses included, and the 21+ / 1-800-GAMBLER line.
 - `app/index.html`: the picks app, a single self-contained page (no build step) that reads `latest.json`. It has
   a game dropdown, the parlay, every game, and the record. The owner cares how it looks: keep it polished and
   mobile-first. The workflow's `app` job publishes it to GitHub Pages.

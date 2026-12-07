@@ -32,6 +32,7 @@ jobs:
       SPORTSBOT_BANKROLL: ${{ vars.SPORTSBOT_BANKROLL || '1000' }}
       SPORTSBOT_BOOK: ${{ vars.SPORTSBOT_BOOK || 'fanduel,draftkings' }}
       SPORTSBOT_MARKETS: ${{ vars.SPORTSBOT_MARKETS || 'h2h,totals' }}
+      SPORTSBOT_HANDLE: ${{ vars.SPORTSBOT_HANDLE }} # optional social media handle shown on the picks image
       SPORTS: ${{ inputs.sports || vars.SPORTSBOT_SPORTS || 'nba nhl nfl ncaab ncaaf' }}
     steps:
       - uses: actions/checkout@v4
@@ -58,6 +59,14 @@ jobs:
           python -m sportsbot picks $SPORTS
           cat "picks/$(TZ=America/New_York date +%F).md" >> "$GITHUB_STEP_SUMMARY"
           python -m sportsbot record >> "$GITHUB_STEP_SUMMARY"
+      - name: Make the social media image
+        if: steps.done.outputs.skip != 'true'
+        continue-on-error: true # a missing image must never stop the picks
+        run: |
+          python -m sportsbot card
+          google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --window-size=1080,1350 \
+            --virtual-time-budget=8000 --screenshot="$PWD/picks/card.png" "file://$PWD/picks/card.html"
+          ls -l picks/card.png
       - name: Save picks and ratings
         if: steps.done.outputs.skip != 'true'
         run: |
@@ -84,6 +93,7 @@ jobs:
           mkdir -p _site
           cp betting-bot/app/* _site/
           cp betting-bot/picks/latest.json _site/
+          cp betting-bot/picks/card.png _site/ 2>/dev/null || true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

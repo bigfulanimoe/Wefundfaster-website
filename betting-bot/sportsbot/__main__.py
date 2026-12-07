@@ -6,7 +6,7 @@ from datetime import date, datetime, timezone
 from zoneinfo import ZoneInfo
 
 from . import picks as P
-from . import app_data, news, tracker, tune
+from . import app_data, card, news, tracker, tune
 from .config import ODDS_API_KEY, PICKS_DIR, SPORTS
 
 
@@ -72,6 +72,11 @@ def cmd_latenews(_args):
     return 0
 
 
+def cmd_card(_args):
+    path = card.write()
+    print(f"Wrote {path}. The workflow turns it into card.png.")
+
+
 def cmd_grade(_args):
     n = tracker.grade()
     print(f"Graded {n} picks.\n")
@@ -124,6 +129,9 @@ def main(argv=None):
     t.add_argument("sport", choices=list(SPORTS))
     t.add_argument("--top", type=int, default=40)
     t.set_defaults(fn=cmd_ratings)
+
+    c = sub.add_parser("card", help="make today's social media picks image page (picks/card.html)")
+    c.set_defaults(fn=cmd_card)
 
     n = sub.add_parser("latenews", help="re-check news on today's parlay and value-bet games close to game time")
     n.set_defaults(fn=cmd_latenews)

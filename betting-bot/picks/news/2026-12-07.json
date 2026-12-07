@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-07",
+ "checked": "2026-12-07T23:31:54+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":true,\"summary\":\"Josh Giddey was listed as questionable with hamstring soreness, and Norman Powell was ruled out with a hamstring injury.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":true,\"summary\":\"Stephen Curry was questionable with an oblique injury; Jimmy Butler was also listed out.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf\"},{\"n\":5,\"concern\":true,\"summary\":\"Giannis Antetokounmpo was ruled out with toe soreness.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|Indiana Hoosiers|Iowa Hawkeyes": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Brooklyn Nets|Chicago Bulls": {
+   "status": "concern",
+   "summary": "Josh Giddey was listed as questionable with hamstring soreness, and Norman Powell was ruled out with a hamstring injury.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf"
+   ]
+  },
+  "nhl|Columbus Blue Jackets|Tampa Bay Lightning": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Golden State Warriors|New Orleans Pelicans": {
+   "status": "concern",
+   "summary": "Stephen Curry was questionable with an oblique injury; Jimmy Butler was also listed out.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf"
+   ]
+  },
+  "nba|Miami Heat|Indiana Pacers": {
+   "status": "concern",
+   "summary": "Giannis Antetokounmpo was ruled out with toe soreness.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf"
+   ]
+  },
+  "ncaab|William & Mary Tribe|Ole Miss Rebels": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

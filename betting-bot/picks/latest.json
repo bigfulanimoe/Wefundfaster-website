@@ -336,6 +336,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Iowa centers Andrew McKeever (back) and Trevin Jirak (ankle) were both listed as questionable for the game.",
+    "sources": [
+     "https://www.hawkcentral.com/story/sports/college/hawkeyes/mens-basketball/2026/12/07/iowa-basketball-indiana-andrew-mckeever-trevin-jirak-questionable/93132894007/"
+    ],
+    "checked": "2026-12-07T23:38:59+00:00"
    }
   },
   {
@@ -560,7 +568,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-07T23:38:59+00:00"
+   }
   },
   {
    "id": "ncaab-alabama-a&m-bulldogs-at-mississippi-state-bulldogs",
@@ -876,7 +890,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-07T23:38:59+00:00"
+   }
   },
   {
    "id": "ncaab-north-carolina-central-eagles-at-vcu-rams",
@@ -1081,6 +1101,14 @@
     "sources": [
      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf"
     ]
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Giannis Antetokounmpo was listed as questionable with left toe soreness; Pelle Larsson was probable, and Indiana listed Johnny Furphy, Quenton Jackson and Ben Sheppard out.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_00PM.pdf"
+    ],
+    "checked": "2026-12-07T23:38:59+00:00"
    }
   },
   {
@@ -1522,7 +1550,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-07T23:38:59+00:00"
+   }
   },
   {
    "id": "ncaab-incarnate-word-cardinals-at-mcneese-cowboys",
@@ -1866,6 +1900,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-07T23:38:59+00:00"
    }
   },
   {
@@ -2459,7 +2499,15 @@
     "away": "Indiana Hoosiers",
     "start": "2026-12-08T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "concern",
+     "summary": "Iowa centers Andrew McKeever (back) and Trevin Jirak (ankle) were both listed as questionable for the game.",
+     "sources": [
+      "https://www.hawkcentral.com/story/sports/college/hawkeyes/mens-basketball/2026/12/07/iowa-basketball-indiana-andrew-mckeever-trevin-jirak-questionable/93132894007/"
+     ],
+     "checked": "2026-12-07T23:38:59+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -2475,7 +2523,13 @@
     "away": "William & Mary Tribe",
     "start": "2026-12-08T01:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-07T23:38:59+00:00"
+    }
    }
   ]
  },
@@ -2506,5 +2560,6 @@
    "wins": 0,
    "profit": -20.0
   }
- }
+ },
+ "late_checked": "2026-12-07T23:38:59+00:00"
 }

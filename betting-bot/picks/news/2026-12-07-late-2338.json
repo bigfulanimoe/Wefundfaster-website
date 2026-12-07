@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-07",
+ "checked": "2026-12-07T23:39:02+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Iowa centers Andrew McKeever (back) and Trevin Jirak (ankle) were both listed as questionable for the game.\",\"source\":\"https://www.hawkcentral.com/story/sports/college/hawkeyes/mens-basketball/2026/12/07/iowa-basketball-indiana-andrew-mckeever-trevin-jirak-questionable/93132894007/\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":true,\"summary\":\"Giannis Antetokounmpo was listed as questionable with left toe soreness; Pelle Larsson was probable, and Indiana listed Johnny Furphy, Quenton Jackson and Ben Sheppard out.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_00PM.pdf\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|Indiana Hoosiers|Iowa Hawkeyes": {
+   "status": "concern",
+   "summary": "Iowa centers Andrew McKeever (back) and Trevin Jirak (ankle) were both listed as questionable for the game.",
+   "sources": [
+    "https://www.hawkcentral.com/story/sports/college/hawkeyes/mens-basketball/2026/12/07/iowa-basketball-indiana-andrew-mckeever-trevin-jirak-questionable/93132894007/"
+   ]
+  },
+  "ncaab|William & Mary Tribe|Ole Miss Rebels": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|East Texas A&M Lions|Lamar Cardinals": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|NJIT Highlanders|Seton Hall Pirates": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Miami Heat|Indiana Pacers": {
+   "status": "concern",
+   "summary": "Giannis Antetokounmpo was listed as questionable with left toe soreness; Pelle Larsson was probable, and Indiana listed Johnny Furphy, Quenton Jackson and Ben Sheppard out.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_03_00PM.pdf"
+   ]
+  },
+  "ncaab|Florida Gulf Coast Eagles|Loyola Marymount Lions": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

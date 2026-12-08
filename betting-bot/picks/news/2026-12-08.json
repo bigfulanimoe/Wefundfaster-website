@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-08",
+ "checked": "2026-12-08T05:26:23+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":true,\"summary\":\"South Dakota State guards Kalen Garry and Trey Buchanan were listed out indefinitely with injuries.\",\"source\":\"https://tipoffstatus.com/games/2026-12-08-milwaukee-at-south-dakota-state/\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|North Dakota State Bison|Idaho Vandals": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Evansville Purple Aces|Ball State Cardinals": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Milwaukee Panthers|South Dakota State Jackrabbits": {
+   "status": "concern",
+   "summary": "South Dakota State guards Kalen Garry and Trey Buchanan were listed out indefinitely with injuries.",
+   "sources": [
+    "https://tipoffstatus.com/games/2026-12-08-milwaukee-at-south-dakota-state/"
+   ]
+  },
+  "ncaab|South Dakota Coyotes|Montana Grizzlies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Presbyterian Blue Hose|East Tennessee State Buccaneers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nhl|Anaheim Ducks|Ottawa Senators": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

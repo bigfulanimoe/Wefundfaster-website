@@ -842,6 +842,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-08T08:09:43+00:00"
    }
   },
   {
@@ -1021,7 +1027,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-08T08:09:43+00:00"
+   }
   },
   {
    "id": "ncaab-illinois-fighting-illini-at-minnesota-golden-gophers",
@@ -1138,7 +1150,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-08T08:09:43+00:00"
+   }
   },
   {
    "id": "ncaab-la-salle-explorers-at-monmouth-hawks",
@@ -1559,7 +1577,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-08T08:09:43+00:00"
+   }
   },
   {
    "id": "ncaab-colgate-raiders-at-syracuse-orange",
@@ -4738,6 +4762,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-08T08:09:43+00:00"
    }
   },
   {
@@ -4955,6 +4985,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-08T08:09:43+00:00"
    }
   },
   {
@@ -5736,7 +5772,13 @@
     "away": "North Dakota State Bison",
     "start": "2026-12-09T02:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-08T08:09:43+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -5752,7 +5794,13 @@
     "away": "South Dakota Coyotes",
     "start": "2026-12-09T02:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-08T08:09:43+00:00"
+    }
    }
   ]
  },
@@ -5783,5 +5831,6 @@
    "wins": 0,
    "profit": -30.0
   }
- }
+ },
+ "late_checked": "2026-12-08T08:09:43+00:00"
 }

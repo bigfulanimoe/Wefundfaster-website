@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-09",
+ "checked": "2026-12-09T17:24:00+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/388396\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/393667\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://oddsbay.com/college-basketball-injuries-line-movement-dec-9\"},{\"n\":4,\"concern\":true,\"summary\":\"Michigan State\u2019s Jesse McCulloch is expected to miss two to three weeks with an MCL sprain; Maryland starter DJ Wagner\u2019s status is uncertain.\",\"source\":\"https://oddsbay.com/college-basketball-injuries-line-movement-dec-9\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://oddsbay.com/college-basketball-injuries-line-movement-dec-9\"}]}",
+ "games": {
+  "ncaab|Eastern Michigan Eagles|Toledo Rockets": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/388396"
+   ]
+  },
+  "ncaab|Kennesaw State Owls|Georgia State Panthers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/393667"
+   ]
+  },
+  "ncaab|Michigan Wolverines|Rutgers Scarlet Knights": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://oddsbay.com/college-basketball-injuries-line-movement-dec-9"
+   ]
+  },
+  "ncaab|Michigan State Spartans|Maryland Terrapins": {
+   "status": "concern",
+   "summary": "Michigan State\u2019s Jesse McCulloch is expected to miss two to three weeks with an MCL sprain; Maryland starter DJ Wagner\u2019s status is uncertain.",
+   "sources": [
+    "https://oddsbay.com/college-basketball-injuries-line-movement-dec-9"
+   ]
+  },
+  "ncaab|Arkansas-Pine Bluff Golden Lions|Murray State Racers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|New Hampshire Wildcats|Marquette Golden Eagles": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://oddsbay.com/college-basketball-injuries-line-movement-dec-9"
+   ]
+  }
+ }
+}

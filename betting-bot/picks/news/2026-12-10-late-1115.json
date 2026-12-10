@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-10",
+ "checked": "2026-12-10T11:15:30+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":true,\"summary\":\"Paolo Banchero is out with a right high ankle sprain; Josh Giddey is probable with right hamstring soreness.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30AM.pdf\"},{\"n\":6,\"concern\":true,\"summary\":\"Cade Cunningham and Jalen Duren are out for Detroit with knee and hamstring injuries, respectively.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30AM.pdf\"}]}",
+ "games": {
+  "ncaab|Vermont Catamounts|Merrimack Warriors": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|UNC Asheville Bulldogs|St. Thomas Tommies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Bryant Bulldogs|Fordham Rams": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Maryland Eastern Shore Hawks|Virginia Tech Hokies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Chicago Bulls|Orlando Magic": {
+   "status": "concern",
+   "summary": "Paolo Banchero is out with a right high ankle sprain; Josh Giddey is probable with right hamstring soreness.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30AM.pdf"
+   ]
+  },
+  "nba|Detroit Pistons|Philadelphia 76ers": {
+   "status": "concern",
+   "summary": "Cade Cunningham and Jalen Duren are out for Detroit with knee and hamstring injuries, respectively.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30AM.pdf"
+   ]
+  }
+ }
+}

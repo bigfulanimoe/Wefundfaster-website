@@ -423,7 +423,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-10T11:15:27+00:00"
+   }
   },
   {
    "id": "ncaab-long-beach-st-49ers-at-illinois-state-redbirds",
@@ -752,7 +758,13 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-10T11:15:27+00:00"
+   }
   },
   {
    "id": "ncaab-maryland-eastern-shore-hawks-at-virginia-tech-hokies",
@@ -843,6 +855,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-10T11:15:27+00:00"
    }
   },
   {
@@ -1070,7 +1088,15 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Paolo Banchero is out with a right high ankle sprain; Josh Giddey is probable with right hamstring soreness.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30AM.pdf"
+    ],
+    "checked": "2026-12-10T11:15:27+00:00"
+   }
   },
   {
    "id": "nba-detroit-pistons-at-philadelphia-76ers",
@@ -1189,7 +1215,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Cade Cunningham and Jalen Duren are out for Detroit with knee and hamstring injuries, respectively.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30AM.pdf"
+    ],
+    "checked": "2026-12-10T11:15:27+00:00"
+   }
   },
   {
    "id": "nba-indiana-pacers-at-washington-wizards",
@@ -2918,6 +2952,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-10T11:15:27+00:00"
    }
   },
   {
@@ -4404,7 +4444,13 @@
     "away": "Vermont Catamounts",
     "start": "2026-12-11T00:00:00Z",
     "news": null,
-    "news_summary": ""
+    "news_summary": "",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-10T11:15:27+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -4420,7 +4466,13 @@
     "away": "UNC Asheville Bulldogs",
     "start": "2026-12-11T01:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-10T11:15:27+00:00"
+    }
    }
   ]
  },
@@ -4451,5 +4503,6 @@
    "wins": 1,
    "profit": -12.95
   }
- }
+ },
+ "late_checked": "2026-12-10T11:15:27+00:00"
 }

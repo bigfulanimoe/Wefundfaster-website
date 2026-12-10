@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-10",
+ "checked": "2026-12-10T05:45:23+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Damian Lillard and Jrue Holiday are confirmed out for Portland; Shaedon Sharpe is also out.\",\"source\":\"https://www.blazersedge.com/trail-blazers-injury-report/119533/portland-trail-blazers-nba-injury-report-dallas-mavericks-damian-lillard-jrue-holiday-out-yang-hansen\"},{\"n\":2,\"concern\":true,\"summary\":\"Giannis Antetokounmpo is questionable with left toe soreness, and Klay Thompson is questionable with a left ankle sprain.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30PM.pdf\"},{\"n\":3,\"concern\":true,\"summary\":\"Luka Doncic is out with a right calf contusion; Utah\u2019s Lauri Markkanen is questionable with a right hand fracture.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30PM.pdf\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "nba|Portland Trail Blazers|Dallas Mavericks": {
+   "status": "concern",
+   "summary": "Damian Lillard and Jrue Holiday are confirmed out for Portland; Shaedon Sharpe is also out.",
+   "sources": [
+    "https://www.blazersedge.com/trail-blazers-injury-report/119533/portland-trail-blazers-nba-injury-report-dallas-mavericks-damian-lillard-jrue-holiday-out-yang-hansen"
+   ]
+  },
+  "nba|Cleveland Cavaliers|Miami Heat": {
+   "status": "concern",
+   "summary": "Giannis Antetokounmpo is questionable with left toe soreness, and Klay Thompson is questionable with a left ankle sprain.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30PM.pdf"
+   ]
+  },
+  "nba|Utah Jazz|Los Angeles Lakers": {
+   "status": "concern",
+   "summary": "Luka Doncic is out with a right calf contusion; Utah\u2019s Lauri Markkanen is questionable with a right hand fracture.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30PM.pdf"
+   ]
+  },
+  "ncaab|UNC Asheville Bulldogs|St. Thomas Tommies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Maryland Eastern Shore Hawks|Virginia Tech Hokies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

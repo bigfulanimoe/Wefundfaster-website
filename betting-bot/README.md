@@ -108,6 +108,16 @@ Results go in `data/tuned/<sport>.json` and the daily picks use them automatical
 with the new settings). The **Tune the picks bot** workflow runs this on GitHub on the 2nd of each month, or by
 hand from the Actions tab. It uses ESPN only, so no Odds API requests.
 
+### Point spread test (basketball and football)
+
+Tuning also tests point spreads against real sportsbook lines (the closing spreads in ESPN's feed). Before
+each past game the bot predicts the winning margin from its Elo rating gap and its predicted score; the weights
+and the confidence needed to pick a side are chosen on older games, and the verdict comes only from the most
+recent games. Spreads pay about -110, so picks must win 52.4% to break even; the test needs 53.4% over at least
+100 recent picks to pass. The result is saved as `spread` in `data/tuned/<sport>.json` (`enabled` is true only
+if it passed). Daily spread picks are not built yet: they'll only be added for a sport that passes, since
+fetching spread odds costs one more Odds API request per sport per run.
+
 ## The picks app
 
 `app/index.html` is a phone-friendly page: today's parlay at the top, a dropdown to pick any of today's games

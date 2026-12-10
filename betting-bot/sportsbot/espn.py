@@ -36,8 +36,39 @@ def parse_scoreboard(payload):
             "away_score": score(away),
             "final": bool(status.get("completed")),
             "neutral": bool(comp.get("neutralSite")),
+            "home_line": home_line(comp, home, away),
         })
     return games
+
+
+def home_line(comp, home, away):
+    """The home team's point spread from ESPN's odds (-6.5 = home favoured by 6.5), or None if there isn't one.
+
+    ESPN writes it as the favourite and its spread, e.g. "BOS -6.5", or "EVEN" for a pick'em.
+    """
+    for o in comp.get("odds") or []:
+        details = str(o.get("details") or "").strip()
+        if details.upper() in ("EVEN", "PK", "PICK", "PICK'EM", "PICKEM"):
+            return 0.0
+        parts = details.rsplit(" ", 1)
+        if len(parts) == 2:
+            try:
+                n = float(parts[1])
+            except ValueError:
+                n = None
+            abbr = parts[0].strip().upper()
+            if n is not None:
+                if abbr == str(home.get("team", {}).get("abbreviation") or "").upper():
+                    return n
+                if abbr == str(away.get("team", {}).get("abbreviation") or "").upper():
+                    return -n
+        spread = o.get("spread")
+        if isinstance(spread, (int, float)):
+            if (o.get("homeTeamOdds") or {}).get("favorite"):
+                return -abs(float(spread))
+            if (o.get("awayTeamOdds") or {}).get("favorite"):
+                return abs(float(spread))
+    return None
 
 
 def fetch_day(sport, day, session=None):

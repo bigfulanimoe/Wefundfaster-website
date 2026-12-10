@@ -33,14 +33,27 @@ class Scoring:
             return sum(self.offense.values()) / len(self.offense)
         return self.league
 
-    def expected_total(self, home, away, home_tired=False, away_tired=False):
-        """Predicted combined score, or None before any games have been seen."""
+    def expected_scores(self, home, away, home_tired=False, away_tired=False):
+        """Predicted (home points, away points), or None before any games have been seen."""
         if not self.league:
             return None
         lg = self.league_avg()
         home_pts = self._off(home) * self._def(away) / lg * (1 - self.b2b * home_tired)
         away_pts = self._off(away) * self._def(home) / lg * (1 - self.b2b * away_tired)
-        return home_pts + away_pts
+        return home_pts, away_pts
+
+    def expected_total(self, home, away, home_tired=False, away_tired=False):
+        """Predicted combined score, or None before any games have been seen."""
+        scores = self.expected_scores(home, away, home_tired, away_tired)
+        return None if scores is None else sum(scores)
+
+    def predict_scores(self, game):
+        """Predicted (home points, away points) for a game before it is applied."""
+        if not game.get("start"):
+            return self.expected_scores(game["home"], game["away"])
+        day = game_day(game["start"])
+        return self.expected_scores(game["home"], game["away"], self.fatigue.tired(game["home"], day),
+                                    self.fatigue.tired(game["away"], day))
 
     def expected_on(self, home, away, day):
         """Predicted combined score for a game on `day`, counting back-to-backs."""

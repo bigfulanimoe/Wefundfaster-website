@@ -781,3 +781,78 @@ class CardTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def spread_season(n_games=1200, seed=5, line="fair"):
+    """Fake basketball results where each team's true strength in points is known, with a sportsbook spread.
+
+    line="fair": the spread is the true expected margin (can't be beaten). line="zero": every game is a pick'em
+    (easy to beat by backing the stronger team)."""
+    rng = random.Random(seed)
+    strength = {f"Team {i}": s for i, s in enumerate((-12, -8, -4, -1, 1, 4, 8, 12))}
+    teams = list(strength)
+    games, start = [], datetime(2024, 11, 1, tzinfo=timezone.utc)
+    for n in range(n_games):
+        h, a = rng.sample(teams, 2)
+        expected = strength[h] - strength[a] + 3
+        margin = round(rng.gauss(expected, 10)) or 1
+        base = round(rng.gauss(105, 6))
+        games.append({"start": (start + timedelta(hours=8 * n)).isoformat(), "home": h, "away": a,
+                      "home_score": base + max(margin, 0), "away_score": base + max(-margin, 0),
+                      "final": True, "neutral": False,
+                      "home_line": -round(expected * 2) / 2 if line == "fair" else 0.0})
+    return games
+
+
+class SpreadTests(unittest.TestCase):
+    PARAMS = {"k": 20, "hfa": 70, "b2b": 0, "alpha": 0.08, "b2b_pts": 0}
+
+    def test_reads_espn_spread(self):
+        def comp(details=None, **odds):
+            o = dict(odds)
+            if details is not None:
+                o["details"] = details
+            return {"odds": [o]}
+        home = {"team": {"abbreviation": "BOS"}}
+        away = {"team": {"abbreviation": "NY"}}
+        self.assertEqual(espn.home_line(comp("BOS -6.5"), home, away), -6.5)
+        self.assertEqual(espn.home_line(comp("NY -3"), home, away), 3.0)
+        self.assertEqual(espn.home_line(comp("EVEN"), home, away), 0.0)
+        self.assertEqual(espn.home_line(comp(spread=4.5, awayTeamOdds={"favorite": True}), home, away), 4.5)
+        self.assertIsNone(espn.home_line({}, home, away))
+
+    def test_cover_chances(self):
+        from sportsbot import spreads
+        home, away = spreads.cover_probs(10.0, -6.5, 12.0)  # bot expects home by 10; line home -6.5
+        self.assertGreater(home, 0.5)
+        self.assertAlmostEqual(home + away, 1.0, places=6)  # half-point line: no push
+        home, away = spreads.cover_probs(3.0, -3.0, 12.0)  # whole-number line: a push takes a slice
+        self.assertLess(home + away, 1.0)
+
+    def _run(self, line):
+        from sportsbot import spreads
+        games = spread_season(line=line)
+        return spreads.backtest(games, self.PARAMS, tune._split(len(games)))
+
+    def test_beats_a_lazy_line(self):
+        result = self._run("zero")
+        self.assertTrue(result["enabled"])
+        self.assertGreater(result["report"]["recent"]["win_share"], 0.6)
+
+    def test_cannot_beat_a_fair_line(self):
+        result = self._run("fair")
+        self.assertFalse(result["enabled"])
+        miss = result["report"]["avg_miss_recent"]
+        self.assertGreaterEqual(miss["bot"], miss["sportsbook"] - 0.5)
+
+    def test_tuning_saves_the_spread_test(self):
+        from sportsbot import spreads
+        games = spread_season(line="zero")
+        result = tune.tune_sport("nba", games)
+        self.assertIn("spread", result["params"])
+        self.assertTrue(result["params"]["spread"]["enabled"])
+        text = tune.describe(result)
+        self.assertIn("PASSED", text)
+        self.assertIn("Spreads (NBA)", text)
+        self.assertNotIn("spread", tune.tune_sport("nhl", games)["params"])
+        self.assertIn("nba", spreads.SPREAD_SPORTS)

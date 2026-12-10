@@ -17,7 +17,7 @@ import json
 import math
 from datetime import date, timedelta
 
-from . import espn
+from . import espn, spreads
 from .config import SPORTS, TUNABLE_DEFAULTS, tuned_path
 from .elo import Elo
 from .scoring import Scoring
@@ -133,6 +133,13 @@ def tune_sport(sport, games):
     total_sd = round(math.sqrt(_mean((misses[i] - mean_miss) ** 2 for i in scored)), 2)
 
     params = {**elo_params, "alpha": chosen_s[0], "b2b_pts": chosen_s[1], "total_sd": total_sd}
+
+    # Point spreads: tested against real sportsbook lines; only turned on if the test passes.
+    spread_report = None
+    if sport in spreads.SPREAD_SPORTS:
+        sp = spreads.backtest(games, params, (tune_idx, check_idx))
+        params["spread"] = {k: sp[k] for k in ("weights", "sd", "min_chance", "enabled")}
+        spread_report = sp["report"]
     return {
         "sport": sport,
         "tuned_on": date.today().isoformat(),
@@ -148,6 +155,7 @@ def tune_sport(sport, games):
                        "chosen": dict(zip(("alpha", "b2b_pts"), chosen_s)),
                        "check_before": sc_now, "check_best": sc_best, "adopted": sc_keep},
             "total_sd": {"before": base["total_sd"], "now": total_sd},
+            **({"spreads": spread_report} if spread_report else {}),
         },
     }
 
@@ -191,4 +199,7 @@ def describe(result):
     lines.append(f"  Settings: recent-game weight {p['alpha']:g}, back-to-back scoring drop {p['b2b_pts']:.0%}. "
                  f"Typical spread of real totals around the prediction: {p['total_sd']:g} "
                  f"(was {r['total_sd']['before']:g}).")
-    return "\n".join(lines) + "\n"
+    text = "\n".join(lines) + "\n"
+    if "spreads" in r:
+        text += spreads.describe(result["sport"], {**p["spread"], "report": r["spreads"]})
+    return text

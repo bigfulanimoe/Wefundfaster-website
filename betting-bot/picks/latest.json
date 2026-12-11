@@ -217,6 +217,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-11T11:59:42+00:00"
    }
   },
   {
@@ -334,7 +340,13 @@
     "value": null,
     "flag": "disagree"
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-11T11:59:42+00:00"
+   }
   },
   {
    "id": "ncaab-south-carolina-state-bulldogs-at-northern-kentucky-norse",
@@ -543,6 +555,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-11T11:59:42+00:00"
    }
   },
   {
@@ -1483,6 +1501,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-11T11:59:42+00:00"
    }
   },
   {
@@ -1576,7 +1600,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-11T11:59:42+00:00"
+   }
   },
   {
    "id": "ncaab-prairie-view-a&m-panthers-at-san-diego-toreros",
@@ -1747,7 +1777,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-11T11:59:42+00:00"
+   }
   },
   {
    "id": "ncaab-northern-iowa-panthers-at-uc-irvine-anteaters",
@@ -1994,7 +2030,13 @@
     "away": "Wichita State Shockers",
     "start": "2026-12-12T01:30:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-11T11:59:42+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -2010,7 +2052,13 @@
     "away": "Tennessee State Tigers",
     "start": "2026-12-12T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-11T11:59:42+00:00"
+    }
    }
   ]
  },
@@ -2041,5 +2089,6 @@
    "wins": 1,
    "profit": -22.95
   }
- }
+ },
+ "late_checked": "2026-12-11T11:59:42+00:00"
 }

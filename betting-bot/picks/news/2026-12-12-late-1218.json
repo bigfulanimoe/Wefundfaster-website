@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-12",
+ "checked": "2026-12-12T12:18:09+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"DePaul\u2019s official game notes list Amsal Delali\u0107 (knee) and Mason Lockett IV (foot) as out; no newer late-scratch update is available in the results.\",\"source\":\"https://depaulbluedemons.com/documents/download/2026/12/11/11_SLU_12.12.pdf\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|DePaul Blue Demons|Saint Louis Billikens": {
+   "status": "concern",
+   "summary": "DePaul\u2019s official game notes list Amsal Delali\u0107 (knee) and Mason Lockett IV (foot) as out; no newer late-scratch update is available in the results.",
+   "sources": [
+    "https://depaulbluedemons.com/documents/download/2026/12/11/11_SLU_12.12.pdf"
+   ]
+  },
+  "ncaab|Tennessee Tech Golden Eagles|Arizona Wildcats": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|UCF Knights|Indiana Hoosiers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Wisconsin Badgers|Villanova Wildcats": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|North Carolina Tar Heels|Georgetown Hoyas": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Georgia Tech Yellow Jackets|Florida Gators": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

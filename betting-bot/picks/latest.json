@@ -236,7 +236,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-12T12:18:07+00:00"
+   }
   },
   {
    "id": "ncaab-wisconsin-badgers-at-villanova-wildcats",
@@ -357,6 +363,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-12T12:18:07+00:00"
    }
   },
   {
@@ -475,7 +487,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-12T12:18:07+00:00"
+   }
   },
   {
    "id": "ncaab-georgia-tech-yellow-jackets-at-florida-gators",
@@ -592,7 +610,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-12T12:18:07+00:00"
+   }
   },
   {
    "id": "ncaab-old-dominion-monarchs-at-george-mason-patriots",
@@ -3285,6 +3309,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-12T12:18:07+00:00"
    }
   },
   {
@@ -7693,6 +7723,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "DePaul\u2019s official game notes list Amsal Delali\u0107 (knee) and Mason Lockett IV (foot) as out; no newer late-scratch update is available in the results.",
+    "sources": [
+     "https://depaulbluedemons.com/documents/download/2026/12/11/11_SLU_12.12.pdf"
+    ],
+    "checked": "2026-12-12T12:18:07+00:00"
    }
   },
   {
@@ -11510,7 +11548,15 @@
     "away": "DePaul Blue Demons",
     "start": "2026-12-12T23:30:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "concern",
+     "summary": "DePaul\u2019s official game notes list Amsal Delali\u0107 (knee) and Mason Lockett IV (foot) as out; no newer late-scratch update is available in the results.",
+     "sources": [
+      "https://depaulbluedemons.com/documents/download/2026/12/11/11_SLU_12.12.pdf"
+     ],
+     "checked": "2026-12-12T12:18:07+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -11526,7 +11572,13 @@
     "away": "Tennessee Tech Golden Eagles",
     "start": "2026-12-12T19:30:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-12T12:18:07+00:00"
+    }
    }
   ]
  },
@@ -11557,5 +11609,6 @@
    "wins": 1,
    "profit": -32.95
   }
- }
+ },
+ "late_checked": "2026-12-12T12:18:07+00:00"
 }

@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-12",
+ "checked": "2026-12-12T07:46:08+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Louisiana\u2019s Mekhi Cooper and Josiah Harris have uncertain availability after recent injuries.\",\"source\":\"https://wisevoter.com/world/us/ok/tulsa/2026/12/11/louisiana-basketball-oral-roberts-tulsa\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":true,\"summary\":\"Illinois forward Zvonimir Ivisic is questionable with an undisclosed issue.\",\"source\":\"https://fattonyspicks.com/college-basketball\"},{\"n\":6,\"concern\":true,\"summary\":\"Alabama forward Keitenn Bristow is questionable with a hip issue.\",\"source\":\"https://fattonyspicks.com/college-basketball\"}]}",
+ "games": {
+  "ncaab|Louisiana Ragin' Cajuns|Oral Roberts Golden Eagles": {
+   "status": "concern",
+   "summary": "Louisiana\u2019s Mekhi Cooper and Josiah Harris have uncertain availability after recent injuries.",
+   "sources": [
+    "https://wisevoter.com/world/us/ok/tulsa/2026/12/11/louisiana-basketball-oral-roberts-tulsa"
+   ]
+  },
+  "ncaab|DePaul Blue Demons|Saint Louis Billikens": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Wisconsin Badgers|Villanova Wildcats": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Tennessee Tech Golden Eagles|Arizona Wildcats": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Penn State Nittany Lions|Illinois Fighting Illini": {
+   "status": "concern",
+   "summary": "Illinois forward Zvonimir Ivisic is questionable with an undisclosed issue.",
+   "sources": [
+    "https://fattonyspicks.com/college-basketball"
+   ]
+  },
+  "ncaab|St. John's Red Storm|Alabama Crimson Tide": {
+   "status": "concern",
+   "summary": "Alabama forward Keitenn Bristow is questionable with a hip issue.",
+   "sources": [
+    "https://fattonyspicks.com/college-basketball"
+   ]
+  }
+ }
+}

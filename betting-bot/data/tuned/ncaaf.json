@@ -1,25 +1,25 @@
 {
  "sport": "ncaaf",
- "tuned_on": "2026-12-11",
- "games": 1909,
- "tuning_games": 891,
- "check_games": 446,
+ "tuned_on": "2026-12-13",
+ "games": 1008,
+ "tuning_games": 470,
+ "check_games": 236,
  "from": "2024-12-14",
- "to": "2026-12-06",
+ "to": "2026-01-20",
  "params": {
-  "k": 25,
-  "hfa": 55,
+  "k": 50.0,
+  "hfa": 68.8,
   "b2b": 0.0,
   "alpha": 0.1125,
   "b2b_pts": 0.0,
-  "total_sd": 15.94,
+  "total_sd": 16.01,
   "spread": {
    "weights": {
-    "elo": -0.01874,
-    "score": 1.59389,
-    "const": 8.89715
+    "elo": 0.00166,
+    "score": 1.19823,
+    "const": 5.05814
    },
-   "sd": 18.95,
+   "sd": 17.02,
    "min_chance": null,
    "enabled": false
   }
@@ -33,23 +33,23 @@
    },
    "best": {
     "k": 50.0,
-    "hfa": 82.5,
+    "hfa": 68.8,
     "b2b": 0.0
    },
    "chosen": {
-    "k": 25,
-    "hfa": 55,
+    "k": 50.0,
+    "hfa": 68.8,
     "b2b": 0.0
    },
    "check_before": {
-    "log_loss": 0.58258,
-    "winners_right": 0.6951
+    "log_loss": 0.55035,
+    "winners_right": 0.7119
    },
    "check_best": {
-    "log_loss": 0.58258,
-    "winners_right": 0.6951
+    "log_loss": 0.52631,
+    "winners_right": 0.6992
    },
-   "adopted": false
+   "adopted": true
   },
   "totals": {
    "before": {
@@ -65,20 +65,20 @@
     "b2b_pts": 0.0
    },
    "check_before": {
-    "avg_sq_miss": 258.218,
-    "avg_miss": 12.81,
-    "bias": 0.03
+    "avg_sq_miss": 282.296,
+    "avg_miss": 13.83,
+    "bias": 0.09
    },
    "check_best": {
-    "avg_sq_miss": 253.312,
-    "avg_miss": 12.72,
-    "bias": 0.34
+    "avg_sq_miss": 271.407,
+    "avg_miss": 13.53,
+    "bias": 0.81
    },
    "adopted": true
   },
   "total_sd": {
    "before": 16.5,
-   "now": 15.94
+   "now": 16.01
   },
   "spreads": {
    "games_with_line": {

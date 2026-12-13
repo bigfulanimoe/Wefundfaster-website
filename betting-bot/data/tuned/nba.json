@@ -1,25 +1,25 @@
 {
  "sport": "nba",
- "tuned_on": "2026-12-11",
- "games": 2782,
- "tuning_games": 1298,
- "check_games": 650,
- "from": "2024-12-12",
- "to": "2026-12-11",
+ "tuned_on": "2026-12-13",
+ "games": 2786,
+ "tuning_games": 1300,
+ "check_games": 651,
+ "from": "2024-12-14",
+ "to": "2026-12-13",
  "params": {
   "k": 10.0,
   "hfa": 35.0,
   "b2b": 15.0,
   "alpha": 0.08,
   "b2b_pts": 0.0,
-  "total_sd": 20.03,
+  "total_sd": 20.07,
   "spread": {
    "weights": {
-    "elo": 0.02937,
-    "score": 0.32395,
-    "const": 0.93042
+    "elo": 0.02999,
+    "score": 0.3106,
+    "const": 0.92035
    },
-   "sd": 14.72,
+   "sd": 14.71,
    "min_chance": null,
    "enabled": false
   }
@@ -42,12 +42,12 @@
     "b2b": 15.0
    },
    "check_before": {
-    "log_loss": 0.63293,
-    "winners_right": 0.6738
+    "log_loss": 0.63758,
+    "winners_right": 0.6667
    },
    "check_best": {
-    "log_loss": 0.61969,
-    "winners_right": 0.6615
+    "log_loss": 0.6237,
+    "winners_right": 0.6559
    },
    "adopted": true
   },
@@ -65,20 +65,20 @@
     "b2b_pts": 0.0
    },
    "check_before": {
-    "avg_sq_miss": 353.542,
-    "avg_miss": 14.87,
-    "bias": -1.38
+    "avg_sq_miss": 358.191,
+    "avg_miss": 15.01,
+    "bias": -1.45
    },
    "check_best": {
-    "avg_sq_miss": 353.542,
-    "avg_miss": 14.87,
-    "bias": -1.38
+    "avg_sq_miss": 358.191,
+    "avg_miss": 15.01,
+    "bias": -1.45
    },
    "adopted": false
   },
   "total_sd": {
    "before": 18.0,
-   "now": 20.03
+   "now": 20.07
   },
   "spreads": {
    "games_with_line": {

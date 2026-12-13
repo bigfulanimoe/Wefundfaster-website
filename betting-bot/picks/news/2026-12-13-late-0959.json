@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-13",
+ "checked": "2026-12-13T09:59:04+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/395053\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://tipoffstatus.com/games/2026-12-13-central-connecticut-at-loyola-maryland/\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":true,\"summary\":\"Saints quarterback Tyler Shough is officially out with a shoulder injury; official inactives were not yet posted.\",\"source\":\"https://gocheckmysports.com/games/401873115\"}]}",
+ "games": {
+  "ncaab|Monmouth Hawks|Robert Morris Colonials": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/395053"
+   ]
+  },
+  "ncaab|Central Connecticut Blue Devils|Loyola Maryland Greyhounds": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://tipoffstatus.com/games/2026-12-13-central-connecticut-at-loyola-maryland/"
+   ]
+  },
+  "ncaab|Alcorn State Braves|Florida Gulf Coast Eagles": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Western Carolina Catamounts|Virginia Cavaliers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Navy Midshipmen|West Florida Argonauts": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nfl|New Orleans Saints|Carolina Panthers": {
+   "status": "concern",
+   "summary": "Saints quarterback Tyler Shough is officially out with a shoulder injury; official inactives were not yet posted.",
+   "sources": [
+    "https://gocheckmysports.com/games/401873115"
+   ]
+  }
+ }
+}

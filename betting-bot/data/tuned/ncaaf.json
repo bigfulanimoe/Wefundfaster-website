@@ -83,11 +83,11 @@
   "spreads": {
    "games_with_line": {
     "older": 0,
-    "recent": 0
+    "recent": 101
    },
    "avg_miss_recent": {
-    "bot": null,
-    "sportsbook": null
+    "bot": 12.41,
+    "sportsbook": 11.38
    },
    "older": [
     {
@@ -150,57 +150,57 @@
    "recent_all": [
     {
      "min_chance": 0.5,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 95,
+     "wins": 47,
+     "losses": 48,
+     "pushes": 3,
+     "win_share": 0.4947,
+     "roi": -0.0555
     },
     {
      "min_chance": 0.52,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 83,
+     "wins": 40,
+     "losses": 43,
+     "pushes": 3,
+     "win_share": 0.4819,
+     "roi": -0.08
     },
     {
      "min_chance": 0.54,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 70,
+     "wins": 34,
+     "losses": 36,
+     "pushes": 1,
+     "win_share": 0.4857,
+     "roi": -0.0727
     },
     {
      "min_chance": 0.56,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 54,
+     "wins": 29,
+     "losses": 25,
+     "pushes": 1,
+     "win_share": 0.537,
+     "roi": 0.0253
     },
     {
      "min_chance": 0.58,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 49,
+     "wins": 27,
+     "losses": 22,
+     "pushes": 1,
+     "win_share": 0.551,
+     "roi": 0.0519
     },
     {
      "min_chance": 0.6,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 43,
+     "wins": 24,
+     "losses": 19,
+     "pushes": 1,
+     "win_share": 0.5581,
+     "roi": 0.0655
     }
    ]
   }

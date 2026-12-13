@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-13",
+ "checked": "2026-12-13T06:51:28+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://tipoffstatus.com/games/2026-12-13-monmouth-at-robert-morris/\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://tipoffstatus.com/games/2026-12-13-central-connecticut-at-loyola-maryland/\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://tipoffstatus.com/games/2026-12-13-alcorn-state-at-florida-gulf-coast/\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":true,\"summary\":\"Saints QB Tyler Shough is officially out with a shoulder injury, with Spencer Rattler expected to start.\",\"source\":\"https://www.wdam.com/2026/12/13/saints-take-panthers-rematch-north-carolina/\"}]}",
+ "games": {
+  "ncaab|Monmouth Hawks|Robert Morris Colonials": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://tipoffstatus.com/games/2026-12-13-monmouth-at-robert-morris/"
+   ]
+  },
+  "ncaab|Central Connecticut Blue Devils|Loyola Maryland Greyhounds": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://tipoffstatus.com/games/2026-12-13-central-connecticut-at-loyola-maryland/"
+   ]
+  },
+  "ncaab|Alcorn State Braves|Florida Gulf Coast Eagles": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://tipoffstatus.com/games/2026-12-13-alcorn-state-at-florida-gulf-coast/"
+   ]
+  },
+  "ncaab|Western Carolina Catamounts|Virginia Cavaliers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Navy Midshipmen|West Florida Argonauts": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nfl|New Orleans Saints|Carolina Panthers": {
+   "status": "concern",
+   "summary": "Saints QB Tyler Shough is officially out with a shoulder injury, with Spencer Rattler expected to start.",
+   "sources": [
+    "https://www.wdam.com/2026/12/13/saints-take-panthers-rematch-north-carolina/"
+   ]
+  }
+ }
+}

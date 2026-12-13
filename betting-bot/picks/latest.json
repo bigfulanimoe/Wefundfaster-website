@@ -111,7 +111,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://tipoffstatus.com/games/2026-12-13-alcorn-state-at-florida-gulf-coast/"
+    ],
+    "checked": "2026-12-13T06:51:26+00:00"
+   }
   },
   {
    "id": "ncaab-western-carolina-catamounts-at-virginia-cavaliers",
@@ -214,7 +222,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-13T06:51:26+00:00"
+   }
   },
   {
    "id": "ncaab-east-carolina-pirates-at-appalachian-st-mountaineers",
@@ -552,7 +566,13 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-13T06:51:26+00:00"
+   }
   },
   {
    "id": "nfl-tampa-bay-buccaneers-at-baltimore-ravens",
@@ -787,6 +807,14 @@
     "sources": [
      "https://www.wdam.com/2026/12/13/saints-take-panthers-rematch-north-carolina/"
     ]
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Saints QB Tyler Shough is officially out with a shoulder injury, with Spencer Rattler expected to start.",
+    "sources": [
+     "https://www.wdam.com/2026/12/13/saints-take-panthers-rematch-north-carolina/"
+    ],
+    "checked": "2026-12-13T06:51:26+00:00"
    }
   },
   {
@@ -1996,6 +2024,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://tipoffstatus.com/games/2026-12-13-monmouth-at-robert-morris/"
+    ],
+    "checked": "2026-12-13T06:51:26+00:00"
    }
   },
   {
@@ -4105,6 +4141,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://tipoffstatus.com/games/2026-12-13-central-connecticut-at-loyola-maryland/"
+    ],
+    "checked": "2026-12-13T06:51:26+00:00"
    }
   },
   {
@@ -5489,7 +5533,15 @@
     "away": "Monmouth Hawks",
     "start": "2026-12-13T19:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [
+      "https://tipoffstatus.com/games/2026-12-13-monmouth-at-robert-morris/"
+     ],
+     "checked": "2026-12-13T06:51:26+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -5505,7 +5557,15 @@
     "away": "Central Connecticut Blue Devils",
     "start": "2026-12-13T22:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [
+      "https://tipoffstatus.com/games/2026-12-13-central-connecticut-at-loyola-maryland/"
+     ],
+     "checked": "2026-12-13T06:51:26+00:00"
+    }
    }
   ]
  },
@@ -5536,5 +5596,6 @@
    "wins": 1,
    "profit": -42.95
   }
- }
+ },
+ "late_checked": "2026-12-13T06:51:26+00:00"
 }

@@ -22,7 +22,7 @@ concurrency: daily-picks # never at the same time as the daily picks, so their c
 jobs:
   tune:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180 # the spread test looks up thousands of ESPN game pages
     permissions:
       contents: write
     defaults:

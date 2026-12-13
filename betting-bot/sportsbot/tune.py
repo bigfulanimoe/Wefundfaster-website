@@ -162,9 +162,13 @@ def tune_sport(sport, games):
 
 def run(sport, days=730, today=None, fetch=None):
     """Download history, tune, save data/tuned/<sport>.json and return the result."""
+    real = fetch is None
     fetch = fetch or espn.fetch_range
     today = today or date.today()
     games = fetch(sport, today - timedelta(days=days), today - timedelta(days=1))
+    if real and sport in spreads.SPREAD_SPORTS:  # sportsbook spreads for the scored games (not the warm-up)
+        done = _finished(games)
+        espn.fill_lines(sport, done[int(len(done) * WARMUP):])
     result = tune_sport(sport, games)
     path = tuned_path(sport)
     path.parent.mkdir(parents=True, exist_ok=True)

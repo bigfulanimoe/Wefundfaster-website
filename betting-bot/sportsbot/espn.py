@@ -8,6 +8,7 @@ import requests
 from .config import DATA_DIR, SPORTS
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard"
+SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/{path}/summary"
 
 
 def parse_scoreboard(payload):
@@ -106,3 +107,57 @@ def fetch_range(sport, start, end, session=None):
         out.extend(fetch_day(sport, day, session))
         day += timedelta(days=1)
     return out
+
+
+def summary_line(data):
+    """The home spread from an ESPN game page (its "pickcenter" odds), or None."""
+    comp = ((data.get("header") or {}).get("competitions") or [{}])[0]
+    teams = {c.get("homeAway"): c for c in comp.get("competitors", [])}
+    if "home" not in teams or "away" not in teams:
+        return None
+    return home_line({"odds": data.get("pickcenter") or data.get("odds") or []}, teams["home"], teams["away"])
+
+
+def fetch_line(sport, game_id, session=None):
+    """Home spread for one finished game from its ESPN game page, cached on disk. None if there's none.
+
+    The scoreboard drops the sportsbook lines once games finish; each game's own page keeps them.
+    """
+    cache = DATA_DIR / "espn" / sport / "lines" / f"{game_id}.json"
+    if cache.exists():
+        return json.loads(cache.read_text())["home_line"]
+    try:
+        resp = (session or requests).get(SUMMARY.format(path=SPORTS[sport]["espn"]), params={"event": game_id},
+                                         timeout=20)
+        resp.raise_for_status()
+        line = summary_line(resp.json())
+    except (requests.RequestException, ValueError):
+        return None  # not cached: a later run can try again
+    cache.parent.mkdir(parents=True, exist_ok=True)
+    cache.write_text(json.dumps({"home_line": line}))
+    return line
+
+
+def fill_lines(sport, games, session=None, probe=60, log=print, workers=8):
+    """Add the home spread from game pages to games that don't have one. Returns how many were found.
+
+    Looks up the first `probe` games and stops if none has a line (the feed has none for this sport); the rest
+    are looked up a few at a time to keep it quick.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+
+    session = session or requests.Session()
+    missing = [g for g in games if g.get("home_line") is None and g.get("id")]
+    for g in missing[:probe]:
+        g["home_line"] = fetch_line(sport, g["id"], session)
+    found = sum(g["home_line"] is not None for g in missing[:probe])
+    if missing[:probe] and not found:
+        log(f"[{sport}] no spreads on the first {len(missing[:probe])} game pages; skipping the rest.")
+        return 0
+    rest = missing[probe:]
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for g, line in zip(rest, pool.map(lambda g: fetch_line(sport, g["id"], session), rest)):
+            g["home_line"] = line
+            found += line is not None
+    log(f"[{sport}] spreads from game pages: {found} of {len(missing)} games looked up.")
+    return found

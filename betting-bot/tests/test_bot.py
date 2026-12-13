@@ -549,6 +549,10 @@ class FakeResponse:
     def json(self):
         return self._data
 
+    def raise_for_status(self):
+        if not self.ok:
+            raise __import__("requests").HTTPError(self.status_code)
+
 
 def responses_reply(games):
     """A Responses-style answer: JSON text in output[].content[], with a cited link."""
@@ -856,3 +860,29 @@ class SpreadTests(unittest.TestCase):
         self.assertIn("Spreads (NBA)", text)
         self.assertNotIn("spread", tune.tune_sport("nhl", games)["params"])
         self.assertIn("nba", spreads.SPREAD_SPORTS)
+
+
+class SpreadLineLookupTests(unittest.TestCase):
+    def test_reads_spread_from_game_page(self):
+        page = {"header": {"competitions": [{"competitors": [
+                    {"homeAway": "home", "team": {"abbreviation": "DAL"}},
+                    {"homeAway": "away", "team": {"abbreviation": "SEA"}}]}]},
+                "pickcenter": [{"details": "SEA -3.5", "spread": 3.5}]}
+        self.assertEqual(espn.summary_line(page), 3.5)
+        self.assertIsNone(espn.summary_line({}))
+
+    def test_fill_lines_caches_and_gives_up_when_there_are_none(self):
+        calls = []
+
+        class Session:
+            def get(self, url, params=None, timeout=None):
+                calls.append(params["event"])
+                return FakeResponse(200, {"header": {"competitions": [{"competitors": [
+                    {"homeAway": "home", "team": {"abbreviation": "H"}},
+                    {"homeAway": "away", "team": {"abbreviation": "A"}}]}]}, "pickcenter": []})
+
+        games = [{"id": f"x{i}"} for i in range(100)]
+        self.assertEqual(espn.fill_lines("nba", games, Session(), probe=10, log=lambda m: None), 0)
+        self.assertEqual(len(calls), 10)
+        espn.fill_lines("nba", games[:5], Session(), probe=10, log=lambda m: None)
+        self.assertEqual(len(calls), 10)  # already looked up: read from the cache, no new requests

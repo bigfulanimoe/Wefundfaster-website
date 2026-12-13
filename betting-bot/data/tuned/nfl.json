@@ -20,7 +20,7 @@
     "const": 0.03282
    },
    "sd": 13.42,
-   "min_chance": null,
+   "min_chance": 0.56,
    "enabled": false
   }
  },
@@ -82,125 +82,141 @@
   },
   "spreads": {
    "games_with_line": {
-    "older": 0,
-    "recent": 0
+    "older": 195,
+    "recent": 153
    },
    "avg_miss_recent": {
-    "bot": null,
-    "sportsbook": null
+    "bot": 9.06,
+    "sportsbook": 8.97
    },
    "older": [
     {
      "min_chance": 0.5,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 186,
+     "wins": 109,
+     "losses": 77,
+     "pushes": 3,
+     "win_share": 0.586,
+     "roi": 0.1188
     },
     {
      "min_chance": 0.52,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 162,
+     "wins": 94,
+     "losses": 68,
+     "pushes": 2,
+     "win_share": 0.5802,
+     "roi": 0.1077
     },
     {
      "min_chance": 0.54,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 132,
+     "wins": 77,
+     "losses": 55,
+     "pushes": 1,
+     "win_share": 0.5833,
+     "roi": 0.1136
     },
     {
      "min_chance": 0.56,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 107,
+     "wins": 64,
+     "losses": 43,
+     "pushes": 1,
+     "win_share": 0.5981,
+     "roi": 0.1419
     },
     {
      "min_chance": 0.58,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 85,
+     "wins": 51,
+     "losses": 34,
+     "pushes": 1,
+     "win_share": 0.6,
+     "roi": 0.1455
     },
     {
      "min_chance": 0.6,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 72,
+     "wins": 45,
+     "losses": 27,
+     "pushes": 1,
+     "win_share": 0.625,
+     "roi": 0.1932
     }
    ],
-   "chosen": null,
-   "recent": null,
+   "chosen": {
+    "min_chance": 0.56,
+    "picks": 107,
+    "wins": 64,
+    "losses": 43,
+    "pushes": 1,
+    "win_share": 0.5981,
+    "roi": 0.1419
+   },
+   "recent": {
+    "min_chance": 0.56,
+    "picks": 74,
+    "wins": 38,
+    "losses": 36,
+    "pushes": 0,
+    "win_share": 0.5135,
+    "roi": -0.0197
+   },
    "recent_all": [
     {
      "min_chance": 0.5,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 144,
+     "wins": 75,
+     "losses": 69,
+     "pushes": 2,
+     "win_share": 0.5208,
+     "roi": -0.0057
     },
     {
      "min_chance": 0.52,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 122,
+     "wins": 65,
+     "losses": 57,
+     "pushes": 1,
+     "win_share": 0.5328,
+     "roi": 0.0171
     },
     {
      "min_chance": 0.54,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
-     "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "picks": 97,
+     "wins": 52,
+     "losses": 45,
+     "pushes": 1,
+     "win_share": 0.5361,
+     "roi": 0.0234
     },
     {
      "min_chance": 0.56,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 74,
+     "wins": 38,
+     "losses": 36,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.5135,
+     "roi": -0.0197
     },
     {
      "min_chance": 0.58,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 55,
+     "wins": 28,
+     "losses": 27,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.5091,
+     "roi": -0.0281
     },
     {
      "min_chance": 0.6,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 43,
+     "wins": 23,
+     "losses": 20,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.5349,
+     "roi": 0.0211
     }
    ]
   }

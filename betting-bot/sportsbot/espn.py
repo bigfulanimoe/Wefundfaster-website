@@ -138,21 +138,37 @@ def fetch_line(sport, game_id, session=None):
     return line
 
 
+def describe_page(sport, game_id, session=None):
+    """One line about what an ESPN game page holds, for the log when no spreads are found."""
+    try:
+        resp = (session or requests).get(SUMMARY.format(path=SPORTS[sport]["espn"]), params={"event": game_id},
+                                         timeout=20)
+        data = resp.json() if resp.ok else {}
+        pick = (data.get("pickcenter") or [None])[0]
+        odds = (data.get("odds") or [None])[0] if isinstance(data.get("odds"), list) else data.get("odds")
+        return (f"game {game_id}: HTTP {resp.status_code}; keys {sorted(data)[:25]}; "
+                f"pickcenter[0] {json.dumps(pick)[:400] if pick else None}; odds[0] {json.dumps(odds)[:300] if odds else None}")
+    except Exception as exc:  # only for the log
+        return f"game {game_id}: lookup failed: {exc!r}"
+
+
 def fill_lines(sport, games, session=None, probe=60, log=print, workers=8):
     """Add the home spread from game pages to games that don't have one. Returns how many were found.
 
-    Looks up the first `probe` games and stops if none has a line (the feed has none for this sport); the rest
-    are looked up a few at a time to keep it quick.
+    Looks up the newest `probe` games first and stops if none has a line (the feed has none for this sport),
+    logging what a game page holds; the rest are looked up a few at a time to keep it quick.
     """
     from concurrent.futures import ThreadPoolExecutor
 
     session = session or requests.Session()
-    missing = [g for g in games if g.get("home_line") is None and g.get("id")]
-    for g in missing[:probe]:
+    missing = [g for g in games if g.get("home_line") is None and g.get("id")][::-1]  # newest first
+    first = missing[:probe]
+    for g in first:
         g["home_line"] = fetch_line(sport, g["id"], session)
-    found = sum(g["home_line"] is not None for g in missing[:probe])
-    if missing[:probe] and not found:
-        log(f"[{sport}] no spreads on the first {len(missing[:probe])} game pages; skipping the rest.")
+    found = sum(g["home_line"] is not None for g in first)
+    if first and not found:
+        log(f"[{sport}] no spreads on the newest {len(first)} game pages; skipping the rest.")
+        log(f"[{sport}] " + describe_page(sport, first[0]["id"], session))
         return 0
     rest = missing[probe:]
     with ThreadPoolExecutor(max_workers=workers) as pool:

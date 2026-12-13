@@ -883,6 +883,6 @@ class SpreadLineLookupTests(unittest.TestCase):
 
         games = [{"id": f"x{i}"} for i in range(100)]
         self.assertEqual(espn.fill_lines("nba", games, Session(), probe=10, log=lambda m: None), 0)
-        self.assertEqual(len(calls), 10)
-        espn.fill_lines("nba", games[:5], Session(), probe=10, log=lambda m: None)
-        self.assertEqual(len(calls), 10)  # already looked up: read from the cache, no new requests
+        self.assertEqual(len(calls), 11)  # 10 probes, plus one more to describe the page in the log
+        espn.fill_lines("nba", games[-5:], Session(), probe=10, log=lambda m: None)
+        self.assertEqual(len(calls), 12)  # the 5 lines come from the cache; only the log description is new

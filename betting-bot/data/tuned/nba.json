@@ -20,7 +20,7 @@
     "const": 0.92035
    },
    "sd": 14.71,
-   "min_chance": null,
+   "min_chance": 0.54,
    "enabled": false
   }
  },
@@ -82,125 +82,141 @@
   },
   "spreads": {
    "games_with_line": {
-    "older": 0,
-    "recent": 0
+    "older": 850,
+    "recent": 648
    },
    "avg_miss_recent": {
-    "bot": null,
-    "sportsbook": null
+    "bot": 12.02,
+    "sportsbook": 11.4
    },
    "older": [
     {
      "min_chance": 0.5,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 850,
+     "wins": 412,
+     "losses": 438,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4847,
+     "roi": -0.0747
     },
     {
      "min_chance": 0.52,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 707,
+     "wins": 345,
+     "losses": 362,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.488,
+     "roi": -0.0684
     },
     {
      "min_chance": 0.54,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 554,
+     "wins": 275,
+     "losses": 279,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4964,
+     "roi": -0.0523
     },
     {
      "min_chance": 0.56,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 423,
+     "wins": 205,
+     "losses": 218,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4846,
+     "roi": -0.0748
     },
     {
      "min_chance": 0.58,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 327,
+     "wins": 159,
+     "losses": 168,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4862,
+     "roi": -0.0717
     },
     {
      "min_chance": 0.6,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 229,
+     "wins": 108,
+     "losses": 121,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4716,
+     "roi": -0.0996
     }
    ],
-   "chosen": null,
-   "recent": null,
+   "chosen": {
+    "min_chance": 0.54,
+    "picks": 554,
+    "wins": 275,
+    "losses": 279,
+    "pushes": 0,
+    "win_share": 0.4964,
+    "roi": -0.0523
+   },
+   "recent": {
+    "min_chance": 0.54,
+    "picks": 446,
+    "wins": 213,
+    "losses": 233,
+    "pushes": 0,
+    "win_share": 0.4776,
+    "roi": -0.0883
+   },
    "recent_all": [
     {
      "min_chance": 0.5,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 648,
+     "wins": 325,
+     "losses": 323,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.5015,
+     "roi": -0.0425
     },
     {
      "min_chance": 0.52,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 545,
+     "wins": 269,
+     "losses": 276,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4936,
+     "roi": -0.0577
     },
     {
      "min_chance": 0.54,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 446,
+     "wins": 213,
+     "losses": 233,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4776,
+     "roi": -0.0883
     },
     {
      "min_chance": 0.56,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 360,
+     "wins": 178,
+     "losses": 182,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4944,
+     "roi": -0.0561
     },
     {
      "min_chance": 0.58,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 265,
+     "wins": 126,
+     "losses": 139,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4755,
+     "roi": -0.0923
     },
     {
      "min_chance": 0.6,
-     "picks": 0,
-     "wins": 0,
-     "losses": 0,
+     "picks": 201,
+     "wins": 95,
+     "losses": 106,
      "pushes": 0,
-     "win_share": null,
-     "roi": null
+     "win_share": 0.4726,
+     "roi": -0.0977
     }
    ]
   }

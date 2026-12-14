@@ -425,7 +425,7 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": [],
-    "checked": "2026-12-14T07:02:38+00:00"
+    "checked": "2026-12-14T10:40:56+00:00"
    }
   },
   {
@@ -520,7 +520,7 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": [],
-    "checked": "2026-12-14T07:02:38+00:00"
+    "checked": "2026-12-14T10:40:56+00:00"
    }
   },
   {
@@ -643,11 +643,11 @@
    "news": null,
    "late_news": {
     "status": "concern",
-    "summary": "Charlotte lists Kon Knueppel out with a left hamstring strain; Toronto\u2019s latest official report was not yet submitted.",
+    "summary": "Raptors Collin Murray-Boyles and Trayce Jackson-Davis are out, and Hornets starter Kon Knueppel is out with a hamstring strain.",
     "sources": [
-     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00AM.pdf"
     ],
-    "checked": "2026-12-14T07:02:38+00:00"
+    "checked": "2026-12-14T10:40:56+00:00"
    }
   },
   {
@@ -877,11 +877,11 @@
    "news": null,
    "late_news": {
     "status": "concern",
-    "summary": "Orlando\u2019s official report lists Paolo Banchero and Franz Wagner out; Philadelphia\u2019s report lists no key starter ruled out.",
+    "summary": "Magic starters Paolo Banchero and Franz Wagner are out; 76ers list Jaylen Brown out and Dominick Barlow probable.",
     "sources": [
-     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00AM.pdf"
     ],
-    "checked": "2026-12-14T07:02:38+00:00"
+    "checked": "2026-12-14T10:40:56+00:00"
    }
   },
   {
@@ -1429,8 +1429,10 @@
    "late_news": {
     "status": "clear",
     "summary": "No major news found.",
-    "sources": [],
-    "checked": "2026-12-14T07:02:38+00:00"
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00AM.pdf"
+    ],
+    "checked": "2026-12-14T10:40:56+00:00"
    }
   },
   {
@@ -2347,7 +2349,7 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": [],
-    "checked": "2026-12-14T07:02:38+00:00"
+    "checked": "2026-12-14T10:40:56+00:00"
    }
   },
   {
@@ -4472,7 +4474,7 @@
      "status": "clear",
      "summary": "No major news found.",
      "sources": [],
-     "checked": "2026-12-14T07:02:38+00:00"
+     "checked": "2026-12-14T10:40:56+00:00"
     }
    },
    {
@@ -4494,7 +4496,7 @@
      "status": "clear",
      "summary": "No major news found.",
      "sources": [],
-     "checked": "2026-12-14T07:02:38+00:00"
+     "checked": "2026-12-14T10:40:56+00:00"
     }
    }
   ]
@@ -4527,5 +4529,5 @@
    "profit": -52.95
   }
  },
- "late_checked": "2026-12-14T07:02:38+00:00"
+ "late_checked": "2026-12-14T10:40:56+00:00"
 }

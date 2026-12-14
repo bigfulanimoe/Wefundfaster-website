@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-14",
+ "checked": "2026-12-14T07:02:41+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":true,\"summary\":\"Charlotte lists Kon Knueppel out with a left hamstring strain; Toronto\u2019s latest official report was not yet submitted.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf\"},{\"n\":5,\"concern\":true,\"summary\":\"Orlando\u2019s official report lists Paolo Banchero and Franz Wagner out; Philadelphia\u2019s report lists no key starter ruled out.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|Towson Tigers|Howard Bison": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Denver Pioneers|Utah Tech Trailblazers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Northwestern State Demons|UT Martin Skyhawks": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Toronto Raptors|Charlotte Hornets": {
+   "status": "concern",
+   "summary": "Charlotte lists Kon Knueppel out with a left hamstring strain; Toronto\u2019s latest official report was not yet submitted.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+   ]
+  },
+  "nba|Philadelphia 76ers|Orlando Magic": {
+   "status": "concern",
+   "summary": "Orlando\u2019s official report lists Paolo Banchero and Franz Wagner out; Philadelphia\u2019s report lists no key starter ruled out.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+   ]
+  },
+  "nba|Miami Heat|Chicago Bulls": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

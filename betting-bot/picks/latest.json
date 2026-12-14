@@ -420,7 +420,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-14T07:02:38+00:00"
+   }
   },
   {
    "id": "ncaab-northwestern-state-demons-at-ut-martin-skyhawks",
@@ -509,6 +515,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-14T07:02:38+00:00"
    }
   },
   {
@@ -628,7 +640,15 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Charlotte lists Kon Knueppel out with a left hamstring strain; Toronto\u2019s latest official report was not yet submitted.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+    ],
+    "checked": "2026-12-14T07:02:38+00:00"
+   }
   },
   {
    "id": "nba-brooklyn-nets-at-detroit-pistons",
@@ -854,7 +874,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Orlando\u2019s official report lists Paolo Banchero and Franz Wagner out; Philadelphia\u2019s report lists no key starter ruled out.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+    ],
+    "checked": "2026-12-14T07:02:38+00:00"
+   }
   },
   {
    "id": "nhl-florida-panthers-at-philadelphia-flyers",
@@ -1397,7 +1425,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-14T07:02:38+00:00"
+   }
   },
   {
    "id": "nba-milwaukee-bucks-at-dallas-mavericks",
@@ -2308,6 +2342,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-14T07:02:38+00:00"
    }
   },
   {
@@ -4427,7 +4467,13 @@
     "away": "Towson Tigers",
     "start": "2026-12-15T00:00:00Z",
     "news": null,
-    "news_summary": ""
+    "news_summary": "",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-14T07:02:38+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -4443,7 +4489,13 @@
     "away": "Denver Pioneers",
     "start": "2026-12-15T02:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-14T07:02:38+00:00"
+    }
    }
   ]
  },
@@ -4474,5 +4526,6 @@
    "wins": 1,
    "profit": -52.95
   }
- }
+ },
+ "late_checked": "2026-12-14T07:02:38+00:00"
 }

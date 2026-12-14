@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-14",
+ "checked": "2026-12-14T05:43:35+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Anthony Edwards is out, while LaMelo Ball and Jaren Jackson Jr. are questionable.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf\"},{\"n\":2,\"concern\":true,\"summary\":\"Luka Doncic is out for the Lakers; New Orleans had not yet submitted its injury report.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf\"},{\"n\":3,\"concern\":true,\"summary\":\"Jimmy Butler and Draymond Green are out, and Kristaps Porzingis and Moses Moody are also unavailable for Golden State.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":true,\"summary\":\"Atlanta lists Jalen Johnson and CJ McCollum out, with Luguentz Dort questionable.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "nba|Minnesota Timberwolves|Utah Jazz": {
+   "status": "concern",
+   "summary": "Anthony Edwards is out, while LaMelo Ball and Jaren Jackson Jr. are questionable.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+   ]
+  },
+  "nba|New Orleans Pelicans|Los Angeles Lakers": {
+   "status": "concern",
+   "summary": "Luka Doncic is out for the Lakers; New Orleans had not yet submitted its injury report.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+   ]
+  },
+  "nba|Golden State Warriors|Memphis Grizzlies": {
+   "status": "concern",
+   "summary": "Jimmy Butler and Draymond Green are out, and Kristaps Porzingis and Moses Moody are also unavailable for Golden State.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+   ]
+  },
+  "ncaab|Denver Pioneers|Utah Tech Trailblazers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Atlanta Hawks|Phoenix Suns": {
+   "status": "concern",
+   "summary": "Atlanta lists Jalen Johnson and CJ McCollum out, with Luguentz Dort questionable.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00AM.pdf"
+   ]
+  },
+  "ncaab|Northwestern State Demons|UT Martin Skyhawks": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

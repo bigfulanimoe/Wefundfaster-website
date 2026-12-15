@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-15",
+ "checked": "2026-12-15T12:02:35+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":true,\"summary\":\"Damian Lillard is doubtful, Jrue Holiday is out, and Toumani Camara is questionable with an illness.\",\"source\":\"https://www.yahoo.com/nba/articles/trail-blazers-change-damian-lillards-010949127.html\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|North Carolina Tar Heels|NC State Wolfpack": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Denver Nuggets|Portland Trail Blazers": {
+   "status": "concern",
+   "summary": "Damian Lillard is doubtful, Jrue Holiday is out, and Toumani Camara is questionable with an illness.",
+   "sources": [
+    "https://www.yahoo.com/nba/articles/trail-blazers-change-damian-lillards-010949127.html"
+   ]
+  },
+  "ncaab|UC San Diego Tritons|St. Thomas Tommies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Iona Gaels|Charlotte 49ers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Mount St. Mary's Mountaineers|Creighton Bluejays": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Weber State Wildcats|BYU Cougars": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

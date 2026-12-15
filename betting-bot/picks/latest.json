@@ -564,6 +564,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-15T16:43:34+00:00"
    }
   },
   {
@@ -873,7 +879,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-15T16:43:34+00:00"
+   }
   },
   {
    "id": "ncaab-northern-kentucky-norse-at-east-tennessee-state-buccaneers",
@@ -983,7 +995,13 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-15T16:43:34+00:00"
+   }
   },
   {
    "id": "ncaab-north-carolina-central-eagles-at-high-point-panthers",
@@ -1184,6 +1202,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "NC State forward Kyle Evans was reported doubtful with an undisclosed injury; UNC guards Neo Avdalas and Malloy Smith were listed out.",
+    "sources": [
+     "https://www.sportsbookreview.com/picks/ncaa-basketball/north-carolina-vs-nc-state-prediction-odds-dec-15-2026/"
+    ],
+    "checked": "2026-12-15T16:43:34+00:00"
    }
   },
   {
@@ -1277,7 +1303,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-15T16:43:34+00:00"
+   }
   },
   {
    "id": "ncaab-drexel-dragons-at-pittsburgh-panthers",
@@ -1396,7 +1428,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-15T16:43:34+00:00"
+   }
   },
   {
    "id": "ncaab-unc-greensboro-spartans-at-seton-hall-pirates",
@@ -5247,7 +5285,15 @@
     "away": "North Carolina Tar Heels",
     "start": "2026-12-16T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "concern",
+     "summary": "NC State forward Kyle Evans was reported doubtful with an undisclosed injury; UNC guards Neo Avdalas and Malloy Smith were listed out.",
+     "sources": [
+      "https://www.sportsbookreview.com/picks/ncaa-basketball/north-carolina-vs-nc-state-prediction-odds-dec-15-2026/"
+     ],
+     "checked": "2026-12-15T16:43:34+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -5263,7 +5309,13 @@
     "away": "Iona Gaels",
     "start": "2026-12-16T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-15T16:43:34+00:00"
+    }
    }
   ]
  },
@@ -5294,5 +5346,6 @@
    "wins": 1,
    "profit": -62.95
   }
- }
+ },
+ "late_checked": "2026-12-15T16:43:34+00:00"
 }

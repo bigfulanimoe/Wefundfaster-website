@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-15",
+ "checked": "2026-12-15T16:43:37+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"NC State forward Kyle Evans was reported doubtful with an undisclosed injury; UNC guards Neo Avdalas and Malloy Smith were listed out.\",\"source\":\"https://www.sportsbookreview.com/picks/ncaa-basketball/north-carolina-vs-nc-state-prediction-odds-dec-15-2026/\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|North Carolina Tar Heels|NC State Wolfpack": {
+   "status": "concern",
+   "summary": "NC State forward Kyle Evans was reported doubtful with an undisclosed injury; UNC guards Neo Avdalas and Malloy Smith were listed out.",
+   "sources": [
+    "https://www.sportsbookreview.com/picks/ncaa-basketball/north-carolina-vs-nc-state-prediction-odds-dec-15-2026/"
+   ]
+  },
+  "ncaab|Iona Gaels|Charlotte 49ers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Delaware Blue Hens|Duquesne Dukes": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Northern Kentucky Norse|East Tennessee State Buccaneers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Youngstown State Penguins|Ole Miss Rebels": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Drexel Dragons|Pittsburgh Panthers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

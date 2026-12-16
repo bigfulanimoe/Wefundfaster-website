@@ -291,7 +291,13 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-16T10:11:13+00:00"
+   }
   },
   {
    "id": "ncaab-sacred-heart-pioneers-at-georgetown-hoyas",
@@ -408,7 +414,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-16T10:11:13+00:00"
+   }
   },
   {
    "id": "ncaab-ut-martin-skyhawks-at-penn-state-nittany-lions",
@@ -620,7 +632,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-16T10:11:13+00:00"
+   }
   },
   {
    "id": "ncaab-dartmouth-big-green-at-temple-owls",
@@ -854,7 +872,13 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-16T10:11:13+00:00"
+   }
   },
   {
    "id": "ncaab-miami-(oh)-redhawks-at-bowling-green-falcons",
@@ -2241,6 +2265,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-16T10:11:13+00:00"
    }
   },
   {
@@ -2652,6 +2682,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://www.covers.com/sport/basketball/ncaab/matchup/384642"
+    ],
+    "checked": "2026-12-16T10:11:13+00:00"
    }
   },
   {
@@ -6640,7 +6678,15 @@
     "away": "Alabama State Hornets",
     "start": "2026-12-17T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [
+      "https://www.covers.com/sport/basketball/ncaab/matchup/384642"
+     ],
+     "checked": "2026-12-16T10:11:13+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -6656,7 +6702,13 @@
     "away": "UAlbany Great Danes",
     "start": "2026-12-17T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-16T10:11:13+00:00"
+    }
    }
   ]
  },
@@ -6687,5 +6739,6 @@
    "wins": 1,
    "profit": -72.95
   }
- }
+ },
+ "late_checked": "2026-12-16T10:11:13+00:00"
 }

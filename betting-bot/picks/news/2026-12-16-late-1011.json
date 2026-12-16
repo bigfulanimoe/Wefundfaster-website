@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-16",
+ "checked": "2026-12-16T10:11:16+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/384642\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|Alabama State Hornets|West Florida Argonauts": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/384642"
+   ]
+  },
+  "ncaab|UAlbany Great Danes|St. Bonaventure Bonnies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Akron Zips|Buffalo Bulls": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Sacred Heart Pioneers|Georgetown Hoyas": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Saint Peter's Peacocks|Rutgers Scarlet Knights": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Ohio Bobcats|Ball State Cardinals": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

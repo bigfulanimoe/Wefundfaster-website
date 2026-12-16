@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-16",
+ "checked": "2026-12-16T07:23:46+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Orlando is without star forwards Franz Wagner and Paolo Banchero; both are listed out.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45AM.pdf\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "nba|Cleveland Cavaliers|Orlando Magic": {
+   "status": "concern",
+   "summary": "Orlando is without star forwards Franz Wagner and Paolo Banchero; both are listed out.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45AM.pdf"
+   ]
+  },
+  "ncaab|Alabama State Hornets|West Florida Argonauts": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Georgia State Panthers|James Madison Dukes": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|UAlbany Great Danes|St. Bonaventure Bonnies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|South Alabama Jaguars|Arkansas State Red Wolves": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Coastal Carolina Chanticleers|Georgia Southern Eagles": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

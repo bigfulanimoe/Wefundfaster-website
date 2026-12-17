@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-17",
+ "checked": "2026-12-17T19:46:06+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Green Bay will be without Orlando Lovejoy and Aidan Hadaway after a court ruling again made them ineligible.\",\"source\":\"https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETWI93252885007?channel=tby663\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":true,\"summary\":\"Nikita Kucherov is expected to return, while starting goalie Andrei Vasilevskiy is out with an injury.\",\"source\":\"https://www.nhl.com/news/nhl-status-report-news-and-notes-december-17-2026\"}]}",
+ "games": {
+  "ncaab|Green Bay Phoenix|North Dakota Fighting Hawks": {
+   "status": "concern",
+   "summary": "Green Bay will be without Orlando Lovejoy and Aidan Hadaway after a court ruling again made them ineligible.",
+   "sources": [
+    "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETWI93252885007?channel=tby663"
+   ]
+  },
+  "ncaab|Idaho State Bengals|UC Davis Aggies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Nicholls Colonels|Houston Christian Huskies": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Grambling Tigers|Duke Blue Devils": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nhl|Toronto Maple Leafs|New Jersey Devils": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nhl|Calgary Flames|Tampa Bay Lightning": {
+   "status": "concern",
+   "summary": "Nikita Kucherov is expected to return, while starting goalie Andrei Vasilevskiy is out with an injury.",
+   "sources": [
+    "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-17-2026"
+   ]
+  }
+ }
+}

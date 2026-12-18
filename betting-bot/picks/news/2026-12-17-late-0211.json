@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-17",
+ "checked": "2026-12-18T02:11:58+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/391474\"}]}",
+ "games": {
+  "ncaab|Cleveland State Vikings|Oregon State Beavers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/391474"
+   ]
+  }
+ }
+}

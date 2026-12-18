@@ -2775,7 +2775,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://www.covers.com/sport/basketball/ncaab/matchup/391474"
+    ],
+    "checked": "2026-12-18T02:11:56+00:00"
+   }
   }
  ],
  "parlay": {
@@ -2854,5 +2862,6 @@
    "wins": 1,
    "profit": -82.95
   }
- }
+ },
+ "late_checked": "2026-12-18T02:11:56+00:00"
 }

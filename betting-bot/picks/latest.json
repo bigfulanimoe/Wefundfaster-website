@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "generated": "2026-12-17T19:46:06+00:00",
+ "date": "2026-12-18",
+ "generated": "2026-12-18T19:47:26+00:00",
  "book": "FanDuel + DraftKings",
  "sports": [
   "nba",
@@ -11,83 +11,91 @@
  ],
  "games": [
   {
-   "id": "ncaab-illinois-state-redbirds-at-murray-state-racers",
+   "id": "ncaab-colorado-state-rams-at-nevada-wolf-pack",
    "sport": "ncaab",
-   "start": "2026-12-17T23:00:00Z",
-   "home": "Murray State Racers",
-   "away": "Illinois State Redbirds",
+   "start": "2026-12-18T21:30:00Z",
+   "home": "Nevada Wolf Pack",
+   "away": "Colorado State Rams",
    "rated": true,
    "moneyline": {
-    "pick": "Murray State Racers",
+    "pick": "Nevada Wolf Pack",
     "home": {
-     "odds": "-435",
-     "prob": 0.7646,
-     "books": [],
-     "model": 0.7361,
-     "market": 0.7799
-    },
-    "away": {
-     "odds": "+340",
-     "books": [],
-     "prob": 0.2354,
-     "model": 0.2639,
-     "market": 0.2201
-    },
-    "value": {
-     "side": "Illinois State Redbirds",
-     "prob": 0.2354,
-     "odds": "+340",
-     "ev": 0.036,
-     "stake": 2.64,
-     "desc": "Illinois State Redbirds to win"
-    },
-    "flag": ""
-   },
-   "total": {
-    "line": 153.5,
-    "predicted": 153.5,
-    "unit": "points",
-    "gap": 0.0,
-    "lean": "Under",
-    "detail": "line 153.5, bot predicts 153.5 points: right on the line",
-    "over": {
-     "odds": "-110",
-     "prob": 0.4999,
+     "odds": "-204",
+     "prob": 0.7085,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 153.5,
+       "odds": "-204",
+       "decimal": 1.49,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-204",
+       "decimal": 1.49,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.8301,
+     "market": 0.643
+    },
+    "away": {
+     "odds": "+168",
+     "books": [],
+     "prob": 0.2915,
+     "model": 0.1699,
+     "market": 0.357
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "total": {
+    "line": 148.5,
+    "predicted": 150.2,
+    "unit": "points",
+    "gap": 1.7,
+    "lean": "Over",
+    "detail": "line 148.5, bot predicts 150.2 points: 1.7 over the line",
+    "over": {
+     "odds": "-109",
+     "prob": 0.5149,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-109",
+       "decimal": 1.92,
+       "line": 148.5,
        "same_line": true,
        "best": true
       },
       {
-       "book": "DraftKings",
-       "odds": "-112",
-       "decimal": 1.89,
-       "line": 153.5,
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 148.5,
        "same_line": true
       }
      ]
     },
     "under": {
-     "odds": "-108",
-     "prob": 0.5001,
+     "odds": "-110",
+     "prob": 0.4851,
      "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 153.5,
-       "same_line": true,
-       "best": true
-      },
       {
        "book": "FanDuel",
        "odds": "-110",
        "decimal": 1.91,
-       "line": 153.5,
+       "line": 148.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-111",
+       "decimal": 1.9,
+       "line": 148.5,
        "same_line": true
       }
      ]
@@ -98,176 +106,185 @@
    "news": null
   },
   {
-   "id": "ncaab-coppin-state-eagles-at-liberty-flames",
+   "id": "ncaab-southern-indiana-screaming-eagles-at-vanderbilt-commodores",
    "sport": "ncaab",
-   "start": "2026-12-18T00:00:00Z",
-   "home": "Liberty Flames",
-   "away": "Coppin State Eagles",
+   "start": "2026-12-18T22:00:00Z",
+   "home": "Vanderbilt Commodores",
+   "away": "Southern Indiana Screaming Eagles",
    "rated": true,
    "moneyline": {
-    "pick": "Liberty Flames",
+    "pick": "Vanderbilt Commodores",
     "home": {
-     "odds": "-5000",
-     "prob": 0.9331,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-5000",
-       "decimal": 1.02,
-       "line": null,
-       "same_line": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-5000",
-       "decimal": 1.02,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.9084,
-     "market": 0.9464
+     "odds": null,
+     "prob": 0.9776,
+     "books": [],
+     "model": 0.9776,
+     "market": null
     },
     "away": {
-     "odds": "+2200",
+     "odds": null,
      "books": [],
-     "prob": 0.0669,
-     "model": 0.0916,
-     "market": 0.0536
+     "prob": 0.0224,
+     "model": 0.0224,
+     "market": null
     },
-    "value": {
-     "side": "Coppin State Eagles",
-     "prob": 0.0669,
-     "odds": "+2200",
-     "ev": 0.5389,
-     "stake": 6.12,
-     "desc": "Coppin State Eagles to win"
-    },
+    "value": null,
     "flag": ""
    },
    "total": {
-    "line": 135.5,
-    "predicted": 144.6,
+    "line": 149.5,
+    "predicted": 148.8,
     "unit": "points",
-    "gap": 9.1,
+    "gap": -0.7,
     "lean": "Over",
-    "detail": "line 135.5, bot predicts 144.6 points: 9.1 over the line",
+    "detail": "line 149.5, bot predicts 148.8 points: 0.7 under the line",
     "over": {
-     "odds": "-105",
-     "prob": 0.5619,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 135.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": 134.5,
-       "same_line": false
-      }
-     ]
-    },
-    "under": {
      "odds": "-115",
-     "prob": 0.4381,
+     "prob": 0.5014,
      "books": [
       {
        "book": "FanDuel",
        "odds": "-115",
        "decimal": 1.87,
-       "line": 135.5,
+       "line": 149.5,
        "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 150.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.4986,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 149.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-116",
+       "decimal": 1.86,
+       "line": 150.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-missouri-tigers-at-indiana-hoosiers",
+   "sport": "ncaab",
+   "start": "2026-12-18T22:30:00Z",
+   "home": "Indiana Hoosiers",
+   "away": "Missouri Tigers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Indiana Hoosiers",
+    "home": {
+     "odds": "-417",
+     "prob": 0.822,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-417",
+       "decimal": 1.24,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-435",
+       "decimal": 1.23,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.8922,
+     "market": 0.7842
+    },
+    "away": {
+     "odds": "+343",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+343",
+       "decimal": 4.43,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+320",
+       "decimal": 4.2,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.178,
+     "model": 0.1078,
+     "market": 0.2158
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 149.5,
+    "predicted": 151.8,
+    "unit": "points",
+    "gap": 2.3,
+    "lean": "Over",
+    "detail": "line 149.5, bot predicts 151.8 points: 2.3 over the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.5217,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 149.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 149.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.4783,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 149.5,
+       "same_line": true,
+       "best": true
       },
       {
        "book": "DraftKings",
        "odds": "-106",
        "decimal": 1.94,
-       "line": 134.5,
-       "same_line": false
-      }
-     ]
-    },
-    "value": null,
-    "flag": "disagree"
-   },
-   "news": null
-  },
-  {
-   "id": "ncaab-mount-st-mary's-mountaineers-at-nebraska-cornhuskers",
-   "sport": "ncaab",
-   "start": "2026-12-18T00:00:00Z",
-   "home": "Nebraska Cornhuskers",
-   "away": "Mount St. Mary's Mountaineers",
-   "rated": true,
-   "moneyline": {
-    "pick": "Nebraska Cornhuskers",
-    "home": {
-     "odds": null,
-     "prob": 0.9664,
-     "books": [],
-     "model": 0.9664,
-     "market": null
-    },
-    "away": {
-     "odds": null,
-     "books": [],
-     "prob": 0.0336,
-     "model": 0.0336,
-     "market": null
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 143.5,
-    "predicted": 140.4,
-    "unit": "points",
-    "gap": -3.1,
-    "lean": "Under",
-    "detail": "line 143.5, bot predicts 140.4 points: 3.1 under the line",
-    "over": {
-     "odds": "-112",
-     "prob": 0.4813,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-112",
-       "decimal": 1.89,
-       "line": 143.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 143.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-105",
-     "prob": 0.5187,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 143.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 143.5,
+       "line": 149.5,
        "same_line": true
       }
      ]
@@ -278,47 +295,79 @@
    "news": null
   },
   {
-   "id": "ncaab-holy-cross-crusaders-at-texas-a&m-aggies",
+   "id": "ncaab-grand-canyon-antelopes-at-florida-gators",
    "sport": "ncaab",
-   "start": "2026-12-18T00:00:00Z",
-   "home": "Texas A&M Aggies",
-   "away": "Holy Cross Crusaders",
-   "rated": true,
+   "start": "2026-12-18T23:00:00Z",
+   "home": "Florida Gators",
+   "away": "Grand Canyon Antelopes",
+   "rated": false,
    "moneyline": {
-    "pick": "Texas A&M Aggies",
+    "pick": "Florida Gators",
     "home": {
-     "odds": null,
-     "prob": 0.9547,
-     "books": [],
-     "model": 0.9547,
-     "market": null
+     "odds": "-714",
+     "prob": 0.8765,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-714",
+       "decimal": 1.14,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-833",
+       "decimal": 1.12,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.9334,
+     "market": 0.8459
     },
     "away": {
-     "odds": null,
-     "books": [],
-     "prob": 0.0453,
-     "model": 0.0453,
-     "market": null
+     "odds": "+570",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+570",
+       "decimal": 6.7,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+524",
+       "decimal": 6.24,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.1235,
+     "model": 0.0666,
+     "market": 0.1541
     },
     "value": null,
     "flag": ""
    },
    "total": {
-    "line": 164.5,
-    "predicted": 154.6,
+    "line": 148.5,
+    "predicted": 150.6,
     "unit": "points",
-    "gap": -9.9,
-    "lean": "Under",
-    "detail": "line 164.5, bot predicts 154.6 points: 9.9 under the line",
+    "gap": 2.1,
+    "lean": "Over",
+    "detail": "line 148.5, bot predicts 150.6 points: 2.1 over the line",
     "over": {
-     "odds": "-108",
-     "prob": 0.4241,
+     "odds": "-109",
+     "prob": 0.5166,
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 164.5,
+       "odds": "-109",
+       "decimal": 1.92,
+       "line": 148.5,
        "same_line": true,
        "best": true
       },
@@ -326,75 +375,76 @@
        "book": "FanDuel",
        "odds": "-110",
        "decimal": 1.91,
-       "line": 164.5,
+       "line": 148.5,
        "same_line": true
       }
      ]
     },
     "under": {
      "odds": "-110",
-     "prob": 0.5759,
+     "prob": 0.4834,
      "books": [
       {
        "book": "FanDuel",
        "odds": "-110",
        "decimal": 1.91,
-       "line": 164.5,
+       "line": 148.5,
        "same_line": true,
        "best": true
       },
       {
        "book": "DraftKings",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": 164.5,
+       "odds": "-111",
+       "decimal": 1.9,
+       "line": 148.5,
        "same_line": true
       }
      ]
     },
     "value": null,
-    "flag": "disagree"
+    "flag": ""
    },
    "news": null
   },
   {
-   "id": "ncaab-manhattan-jaspers-at-wagner-seahawks",
+   "id": "ncaab-binghamton-bearcats-at-niagara-purple-eagles",
    "sport": "ncaab",
-   "start": "2026-12-18T00:00:00Z",
-   "home": "Wagner Seahawks",
-   "away": "Manhattan Jaspers",
+   "start": "2026-12-18T23:30:00Z",
+   "home": "Niagara Purple Eagles",
+   "away": "Binghamton Bearcats",
    "rated": true,
    "moneyline": {
-    "pick": "Wagner Seahawks",
+    "pick": "Niagara Purple Eagles",
     "home": {
      "odds": "-147",
-     "prob": 0.6257,
+     "prob": 0.5919,
      "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-147",
-       "decimal": 1.68,
-       "line": null,
-       "same_line": true
-      },
       {
        "book": "FanDuel",
        "odds": "-147",
        "decimal": 1.68,
        "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-159",
+       "decimal": 1.63,
+       "line": null,
        "same_line": true
       }
      ],
-     "model": 0.7332,
-     "market": 0.5678
+     "model": 0.6144,
+     "market": 0.5798
     },
     "away": {
-     "odds": "+123",
+     "odds": "+130",
      "books": [
       {
        "book": "DraftKings",
-       "odds": "+123",
-       "decimal": 2.23,
+       "odds": "+130",
+       "decimal": 2.3,
        "line": null,
        "same_line": true,
        "best": true
@@ -407,1071 +457,67 @@
        "same_line": true
       }
      ],
-     "prob": 0.3743,
-     "model": 0.2668,
-     "market": 0.4322
+     "prob": 0.4081,
+     "model": 0.3856,
+     "market": 0.4202
     },
     "value": null,
-    "flag": "disagree"
+    "flag": ""
    },
    "total": {
-    "line": 136.5,
-    "predicted": 139.4,
+    "line": 139.5,
+    "predicted": 146.3,
     "unit": "points",
-    "gap": 2.9,
+    "gap": 6.8,
     "lean": "Over",
-    "detail": "line 136.5, bot predicts 139.4 points: 2.9 over the line",
+    "detail": "line 139.5, bot predicts 146.3 points: 6.8 over the line",
     "over": {
-     "odds": "-109",
-     "prob": 0.5249,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-109",
-       "decimal": 1.92,
-       "line": 136.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 136.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-105",
-     "prob": 0.4751,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 136.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 136.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "nhl-calgary-flames-at-tampa-bay-lightning",
-   "sport": "nhl",
-   "start": "2026-12-18T00:00:00Z",
-   "home": "Tampa Bay Lightning",
-   "away": "Calgary Flames",
-   "rated": true,
-   "moneyline": {
-    "pick": "Tampa Bay Lightning",
-    "home": {
-     "odds": "-238",
-     "prob": 0.675,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-238",
-       "decimal": 1.42,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-244",
-       "decimal": 1.41,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.6719,
-     "market": 0.6767
-    },
-    "away": {
-     "odds": "+198",
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "+198",
-       "decimal": 2.98,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "+195",
-       "decimal": 2.95,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.325,
-     "model": 0.3281,
-     "market": 0.3233
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 6.5,
-    "predicted": 5.9,
-    "unit": "goals",
-    "gap": -0.6,
-    "lean": "Under",
-    "detail": "line 6.5, bot predicts 5.9 goals: 0.6 under the line",
-    "over": {
-     "odds": "-110",
-     "prob": 0.4611,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 6.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-110",
-     "prob": 0.5389,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 6.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": {
-    "status": "concern",
-    "summary": "Nikita Kucherov is expected to return, while starting goalie Andrei Vasilevskiy is out with an injury.",
-    "sources": [
-     "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-17-2026"
-    ]
-   }
-  },
-  {
-   "id": "nba-portland-trail-blazers-at-indiana-pacers",
-   "sport": "nba",
-   "start": "2026-12-18T00:10:00Z",
-   "home": "Indiana Pacers",
-   "away": "Portland Trail Blazers",
-   "rated": true,
-   "moneyline": {
-    "pick": "Portland Trail Blazers",
-    "home": {
-     "odds": "+116",
-     "prob": 0.4373,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "+116",
-       "decimal": 2.16,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "+113",
-       "decimal": 2.13,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.4191,
-     "market": 0.4472
-    },
-    "away": {
-     "odds": "-133",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-133",
-       "decimal": 1.75,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-135",
-       "decimal": 1.74,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.5627,
-     "model": 0.5809,
-     "market": 0.5528
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 227.5,
-    "predicted": 225.7,
-    "unit": "points",
-    "gap": -1.8,
-    "lean": "Under",
-    "detail": "line 227.5, bot predicts 225.7 points: 1.8 under the line",
-    "over": {
-     "odds": "-105",
-     "prob": 0.4855,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 227.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-112",
-       "decimal": 1.89,
-       "line": 227.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-108",
-     "prob": 0.5145,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 227.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 227.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "nba-dallas-mavericks-at-philadelphia-76ers",
-   "sport": "nba",
-   "start": "2026-12-18T00:10:00Z",
-   "home": "Philadelphia 76ers",
-   "away": "Dallas Mavericks",
-   "rated": true,
-   "moneyline": {
-    "pick": "Philadelphia 76ers",
-    "home": {
-     "odds": "-345",
-     "prob": 0.7003,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-345",
-       "decimal": 1.29,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-357",
-       "decimal": 1.28,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.6143,
-     "market": 0.7466
-    },
-    "away": {
-     "odds": "+282",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+282",
-       "decimal": 3.82,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "+280",
-       "decimal": 3.8,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.2997,
-     "model": 0.3857,
-     "market": 0.2534
-    },
-    "value": {
-     "side": "Dallas Mavericks",
-     "prob": 0.2997,
-     "odds": "+282",
-     "ev": 0.145,
-     "stake": 12.86,
-     "desc": "Dallas Mavericks to win"
-    },
-    "flag": ""
-   },
-   "total": {
-    "line": 224.5,
-    "predicted": 226.3,
-    "unit": "points",
-    "gap": 1.8,
-    "lean": "Over",
-    "detail": "line 224.5, bot predicts 226.3 points: 1.8 over the line",
-    "over": {
-     "odds": "-110",
-     "prob": 0.5134,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 224.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-112",
-       "decimal": 1.89,
-       "line": 224.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-108",
-     "prob": 0.4866,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 224.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 224.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "nhl-st-louis-blues-at-boston-bruins",
-   "sport": "nhl",
-   "start": "2026-12-18T00:10:00Z",
-   "home": "Boston Bruins",
-   "away": "St. Louis Blues",
-   "rated": true,
-   "moneyline": {
-    "pick": "Boston Bruins",
-    "home": {
-     "odds": "-154",
-     "prob": 0.5821,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-154",
-       "decimal": 1.65,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-156",
-       "decimal": 1.64,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.5854,
-     "market": 0.5802
-    },
-    "away": {
-     "odds": "+130",
-     "books": [],
-     "prob": 0.4179,
-     "model": 0.4146,
-     "market": 0.4198
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 6.5,
-    "predicted": 6.5,
-    "unit": "goals",
-    "gap": 0.0,
-    "lean": "Under",
-    "detail": "line 6.5, bot predicts 6.5 goals: right on the line",
-    "over": {
-     "odds": "-108",
-     "prob": 0.4957,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-110",
-     "prob": 0.5043,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-112",
-       "decimal": 1.89,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "nhl-seattle-kraken-at-columbus-blue-jackets",
-   "sport": "nhl",
-   "start": "2026-12-18T00:10:00Z",
-   "home": "Columbus Blue Jackets",
-   "away": "Seattle Kraken",
-   "rated": true,
-   "moneyline": {
-    "pick": "Columbus Blue Jackets",
-    "home": {
-     "odds": "-192",
-     "prob": 0.6116,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-192",
-       "decimal": 1.52,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-200",
-       "decimal": 1.5,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.5751,
-     "market": 0.6312
-    },
-    "away": {
-     "odds": "+164",
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "+164",
-       "decimal": 2.64,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "+160",
-       "decimal": 2.6,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.3884,
-     "model": 0.4249,
-     "market": 0.3688
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 6.5,
-    "predicted": 6.2,
-    "unit": "goals",
-    "gap": -0.3,
-    "lean": "Under",
-    "detail": "line 6.5, bot predicts 6.2 goals: 0.3 under the line",
-    "over": {
-     "odds": "-102",
-     "prob": 0.4739,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-102",
-       "decimal": 1.98,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
      "odds": "-115",
-     "prob": 0.5261,
+     "prob": 0.5592,
      "books": [
       {
        "book": "FanDuel",
        "odds": "-115",
        "decimal": 1.87,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
+       "line": 139.5,
+       "same_line": true
       },
       {
        "book": "DraftKings",
-       "odds": "-118",
-       "decimal": 1.85,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "nhl-los-angeles-kings-at-pittsburgh-penguins",
-   "sport": "nhl",
-   "start": "2026-12-18T00:10:00Z",
-   "home": "Pittsburgh Penguins",
-   "away": "Los Angeles Kings",
-   "rated": true,
-   "moneyline": {
-    "pick": "Pittsburgh Penguins",
-    "home": {
-     "odds": "-118",
-     "prob": 0.5419,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-118",
-       "decimal": 1.85,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-122",
-       "decimal": 1.82,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.581,
-     "market": 0.5208
-    },
-    "away": {
-     "odds": "+102",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+102",
-       "decimal": 2.02,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-102",
-       "decimal": 1.98,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.4581,
-     "model": 0.419,
-     "market": 0.4792
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 6.5,
-    "predicted": 6.3,
-    "unit": "goals",
-    "gap": -0.2,
-    "lean": "Under",
-    "detail": "line 6.5, bot predicts 6.3 goals: 0.2 under the line",
-    "over": {
-     "odds": "+102",
-     "prob": 0.4674,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+102",
-       "decimal": 2.02,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "+100",
-       "decimal": 2.0,
-       "line": 6.5,
-       "same_line": true
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 140.5,
+       "same_line": false
       }
      ]
     },
     "under": {
-     "odds": "-122",
-     "prob": 0.5326,
+     "odds": "-105",
+     "prob": 0.4408,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-122",
-       "decimal": 1.82,
-       "line": 6.5,
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 139.5,
        "same_line": true
       },
-      {
-       "book": "DraftKings",
-       "odds": "-122",
-       "decimal": 1.82,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "nhl-detroit-red-wings-at-washington-capitals",
-   "sport": "nhl",
-   "start": "2026-12-18T00:10:00Z",
-   "home": "Washington Capitals",
-   "away": "Detroit Red Wings",
-   "rated": true,
-   "moneyline": {
-    "pick": "Washington Capitals",
-    "home": {
-     "odds": "-185",
-     "prob": 0.6393,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-185",
-       "decimal": 1.54,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-189",
-       "decimal": 1.53,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.6665,
-     "market": 0.6247
-    },
-    "away": {
-     "odds": "+155",
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "+155",
-       "decimal": 2.55,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "+154",
-       "decimal": 2.54,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.3607,
-     "model": 0.3335,
-     "market": 0.3753
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 6.5,
-    "predicted": 6.4,
-    "unit": "goals",
-    "gap": -0.1,
-    "lean": "Under",
-    "detail": "line 6.5, bot predicts 6.4 goals: 0.1 under the line",
-    "over": {
-     "odds": "+106",
-     "prob": 0.4682,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "+106",
-       "decimal": 2.06,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "+105",
-       "decimal": 2.05,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-125",
-     "prob": 0.5318,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-125",
-       "decimal": 1.8,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-130",
-       "decimal": 1.77,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "ncaab-middle-tennessee-blue-raiders-at-uab-blazers",
-   "sport": "ncaab",
-   "start": "2026-12-18T00:30:00Z",
-   "home": "UAB Blazers",
-   "away": "Middle Tennessee Blue Raiders",
-   "rated": true,
-   "moneyline": {
-    "pick": "UAB Blazers",
-    "home": {
-     "odds": "-213",
-     "prob": 0.6703,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-213",
-       "decimal": 1.47,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-222",
-       "decimal": 1.45,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.6978,
-     "market": 0.6556
-    },
-    "away": {
-     "odds": "+181",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+181",
-       "decimal": 2.81,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "+176",
-       "decimal": 2.76,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.3297,
-     "model": 0.3022,
-     "market": 0.3444
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 149.5,
-    "predicted": 153.1,
-    "unit": "points",
-    "gap": 3.6,
-    "lean": "Over",
-    "detail": "line 149.5, bot predicts 153.1 points: 3.6 over the line",
-    "over": {
-     "odds": "-108",
-     "prob": 0.5243,
-     "books": [
       {
        "book": "DraftKings",
        "odds": "-108",
        "decimal": 1.93,
-       "line": 149.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 149.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-110",
-     "prob": 0.4757,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 149.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": 149.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "nhl-toronto-maple-leafs-at-new-jersey-devils",
-   "sport": "nhl",
-   "start": "2026-12-18T00:40:00Z",
-   "home": "New Jersey Devils",
-   "away": "Toronto Maple Leafs",
-   "rated": true,
-   "moneyline": {
-    "pick": "New Jersey Devils",
-    "home": {
-     "odds": "-227",
-     "prob": 0.6778,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-227",
-       "decimal": 1.44,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-233",
-       "decimal": 1.43,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.7042,
-     "market": 0.6636
-    },
-    "away": {
-     "odds": "+190",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+190",
-       "decimal": 2.9,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "+184",
-       "decimal": 2.84,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.3222,
-     "model": 0.2958,
-     "market": 0.3364
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 6.5,
-    "predicted": 6.9,
-    "unit": "goals",
-    "gap": 0.4,
-    "lean": "Over",
-    "detail": "line 6.5, bot predicts 6.9 goals: 0.4 over the line",
-    "over": {
-     "odds": "+106",
-     "prob": 0.5078,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "+106",
-       "decimal": 2.06,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "+102",
-       "decimal": 2.02,
-       "line": 6.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-122",
-     "prob": 0.4922,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-122",
-       "decimal": 1.82,
-       "line": 6.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-130",
-       "decimal": 1.77,
-       "line": 6.5,
-       "same_line": true
+       "line": 140.5,
+       "same_line": false
       }
      ]
     },
     "value": {
      "side": "Over",
-     "prob": 0.5078,
-     "odds": "+106",
-     "ev": 0.0461,
-     "stake": 10.86,
-     "desc": "Over 6.5 (Toronto Maple Leafs @ New Jersey Devils)"
+     "prob": 0.5592,
+     "odds": "-115",
+     "ev": 0.0456,
+     "stake": 13.11,
+     "desc": "Over 139.5 (Binghamton Bearcats @ Niagara Purple Eagles)"
     },
     "flag": ""
    },
@@ -1482,68 +528,107 @@
    }
   },
   {
-   "id": "ncaab-grambling-tigers-at-duke-blue-devils",
+   "id": "ncaab-new-haven-chargers-at-stony-brook-seawolves",
    "sport": "ncaab",
-   "start": "2026-12-18T01:00:00Z",
-   "home": "Duke Blue Devils",
-   "away": "Grambling Tigers",
+   "start": "2026-12-18T23:30:00Z",
+   "home": "Stony Brook Seawolves",
+   "away": "New Haven Chargers",
    "rated": true,
    "moneyline": {
-    "pick": "Duke Blue Devils",
+    "pick": "Stony Brook Seawolves",
     "home": {
-     "odds": null,
-     "prob": 0.9658,
-     "books": [],
-     "model": 0.9658,
-     "market": null
-    },
-    "away": {
-     "odds": null,
-     "books": [],
-     "prob": 0.0342,
-     "model": 0.0342,
-     "market": null
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 147.5,
-    "predicted": 142.2,
-    "unit": "points",
-    "gap": -5.3,
-    "lean": "Under",
-    "detail": "line 147.5, bot predicts 142.2 points: 5.3 under the line",
-    "over": {
-     "odds": "-109",
-     "prob": 0.4608,
+     "odds": "-1429",
+     "prob": 0.8916,
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-109",
-       "decimal": 1.92,
-       "line": 147.5,
+       "odds": "-1429",
+       "decimal": 1.07,
+       "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 147.5,
+       "odds": "-2000",
+       "decimal": 1.05,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.862,
+     "market": 0.9075
+    },
+    "away": {
+     "odds": "+1060",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+1060",
+       "decimal": 11.6,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+980",
+       "decimal": 10.8,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.1084,
+     "model": 0.138,
+     "market": 0.0925
+    },
+    "value": {
+     "side": "New Haven Chargers",
+     "prob": 0.1084,
+     "odds": "+1060",
+     "ev": 0.2577,
+     "stake": 6.08,
+     "desc": "New Haven Chargers to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 127.5,
+    "predicted": 127.9,
+    "unit": "points",
+    "gap": 0.4,
+    "lean": "Over",
+    "detail": "line 127.5, bot predicts 127.9 points: 0.4 over the line",
+    "over": {
+     "odds": "-108",
+     "prob": 0.5009,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 127.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 127.5,
        "same_line": true
       }
      ]
     },
     "under": {
-     "odds": "-105",
-     "prob": 0.5392,
+     "odds": "-110",
+     "prob": 0.4991,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 147.5,
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 127.5,
        "same_line": true,
        "best": true
       },
@@ -1551,178 +636,81 @@
        "book": "DraftKings",
        "odds": "-111",
        "decimal": 1.9,
-       "line": 147.5,
+       "line": 127.5,
        "same_line": true
       }
      ]
     },
-    "value": {
-     "side": "Under",
-     "prob": 0.5392,
-     "odds": "-105",
-     "ev": 0.0515,
-     "stake": 13.56,
-     "desc": "Under 147.5 (Grambling Tigers @ Duke Blue Devils)"
-    },
+    "value": null,
     "flag": ""
    },
-   "news": {
-    "status": "clear",
-    "summary": "No major news found.",
-    "sources": []
-   }
+   "news": null
   },
   {
-   "id": "ncaab-north-carolina-a&t-aggies-at-howard-bison",
+   "id": "ncaab-northern-colorado-bears-at-charleston-cougars",
    "sport": "ncaab",
-   "start": "2026-12-18T01:00:00Z",
-   "home": "Howard Bison",
-   "away": "North Carolina A&T Aggies",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "Charleston Cougars",
+   "away": "Northern Colorado Bears",
    "rated": true,
    "moneyline": {
-    "pick": "Howard Bison",
+    "pick": "Charleston Cougars",
     "home": {
-     "odds": "-294",
-     "prob": 0.7081,
+     "odds": "-833",
+     "prob": 0.8215,
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-294",
-       "decimal": 1.34,
-       "line": null,
-       "same_line": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-294",
-       "decimal": 1.34,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.6849,
-     "market": 0.7206
-    },
-    "away": {
-     "odds": "+240",
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "+240",
-       "decimal": 3.4,
+       "odds": "-833",
+       "decimal": 1.12,
        "line": null,
        "same_line": true,
        "best": true
       },
       {
-       "book": "DraftKings",
-       "odds": "+238",
-       "decimal": 3.38,
+       "book": "FanDuel",
+       "odds": "-909",
+       "decimal": 1.11,
        "line": null,
        "same_line": true
       }
      ],
-     "prob": 0.2919,
-     "model": 0.3151,
-     "market": 0.2794
+     "model": 0.7494,
+     "market": 0.8603
     },
-    "value": null,
+    "away": {
+     "odds": "+610",
+     "books": [],
+     "prob": 0.1785,
+     "model": 0.2506,
+     "market": 0.1397
+    },
+    "value": {
+     "side": "Northern Colorado Bears",
+     "prob": 0.1785,
+     "odds": "+610",
+     "ev": 0.2676,
+     "stake": 10.97,
+     "desc": "Northern Colorado Bears to win"
+    },
     "flag": ""
    },
    "total": {
-    "line": 143.5,
-    "predicted": 146.4,
+    "line": 164.5,
+    "predicted": 165.3,
     "unit": "points",
-    "gap": 2.9,
+    "gap": 0.8,
     "lean": "Over",
-    "detail": "line 143.5, bot predicts 146.4 points: 2.9 over the line",
+    "detail": "line 164.5, bot predicts 165.3 points: 0.8 over the line",
     "over": {
      "odds": "-110",
-     "prob": 0.5239,
+     "prob": 0.5094,
      "books": [
       {
-       "book": "DraftKings",
+       "book": "FanDuel",
        "odds": "-110",
        "decimal": 1.91,
-       "line": 143.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 143.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-105",
-     "prob": 0.4761,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 143.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 143.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "ncaab-green-bay-phoenix-at-north-dakota-fighting-hawks",
-   "sport": "ncaab",
-   "start": "2026-12-18T01:00:00Z",
-   "home": "North Dakota Fighting Hawks",
-   "away": "Green Bay Phoenix",
-   "rated": true,
-   "moneyline": {
-    "pick": "North Dakota Fighting Hawks",
-    "home": {
-     "odds": "-105",
-     "prob": 0.5426,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.6326,
-     "market": 0.4942
-    },
-    "away": {
-     "odds": "-108",
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": null,
+       "line": 164.5,
        "same_line": true,
        "best": true
       },
@@ -1730,484 +718,20 @@
        "book": "DraftKings",
        "odds": "-115",
        "decimal": 1.87,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.4574,
-     "model": 0.3674,
-     "market": 0.5058
-    },
-    "value": {
-     "side": "North Dakota Fighting Hawks",
-     "prob": 0.5426,
-     "odds": "-105",
-     "ev": 0.0582,
-     "stake": 15.31,
-     "desc": "North Dakota Fighting Hawks to win"
-    },
-    "flag": ""
-   },
-   "total": {
-    "line": 148.5,
-    "predicted": 150.2,
-    "unit": "points",
-    "gap": 1.7,
-    "lean": "Over",
-    "detail": "line 148.5, bot predicts 150.2 points: 1.7 over the line",
-    "over": {
-     "odds": "-115",
-     "prob": 0.5201,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 148.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 149.5,
-       "same_line": false
-      }
-     ]
-    },
-    "under": {
-     "odds": "-105",
-     "prob": 0.4799,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 148.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": 149.5,
-       "same_line": false
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": {
-    "status": "concern",
-    "summary": "Green Bay will be without Orlando Lovejoy and Aidan Hadaway after a court ruling again made them ineligible.",
-    "sources": [
-     "https://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETWI93252885007?channel=tby663"
-    ]
-   }
-  },
-  {
-   "id": "nhl-dallas-stars-at-edmonton-oilers",
-   "sport": "nhl",
-   "start": "2026-12-18T01:10:00Z",
-   "home": "Edmonton Oilers",
-   "away": "Dallas Stars",
-   "rated": true,
-   "moneyline": {
-    "pick": "Edmonton Oilers",
-    "home": {
-     "odds": "-115",
-     "prob": 0.5292,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-118",
-       "decimal": 1.85,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.5568,
-     "market": 0.5143
-    },
-    "away": {
-     "odds": "-102",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-102",
-       "decimal": 1.98,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-104",
-       "decimal": 1.96,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.4708,
-     "model": 0.4432,
-     "market": 0.4857
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 5.5,
-    "predicted": 5.7,
-    "unit": "goals",
-    "gap": 0.2,
-    "lean": "Over",
-    "detail": "line 5.5, bot predicts 5.7 goals: 0.2 over the line",
-    "over": {
-     "odds": "-118",
-     "prob": 0.5239,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-118",
-       "decimal": 1.85,
-       "line": 5.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-122",
-       "decimal": 1.82,
-       "line": 5.5,
+       "line": 164.5,
        "same_line": true
       }
      ]
     },
     "under": {
-     "odds": "+102",
-     "prob": 0.4761,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+102",
-       "decimal": 2.02,
-       "line": 5.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-104",
-       "decimal": 1.96,
-       "line": 5.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "nfl-san-francisco-49ers-at-los-angeles-chargers",
-   "sport": "nfl",
-   "start": "2026-12-18T01:15:00Z",
-   "home": "Los Angeles Chargers",
-   "away": "San Francisco 49ers",
-   "rated": true,
-   "moneyline": {
-    "pick": "San Francisco 49ers",
-    "home": {
-     "odds": "+430",
-     "prob": 0.1683,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "+430",
-       "decimal": 5.3,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "+420",
-       "decimal": 5.2,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.132,
-     "market": 0.1878
-    },
-    "away": {
-     "odds": "-556",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-556",
-       "decimal": 1.18,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-588",
-       "decimal": 1.17,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.8317,
-     "model": 0.868,
-     "market": 0.8122
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 50.5,
-    "predicted": 51.1,
-    "unit": "points",
-    "gap": 0.6,
-    "lean": "Over",
-    "detail": "line 50.5, bot predicts 51.1 points: 0.6 over the line",
-    "over": {
-     "odds": "-114",
-     "prob": 0.512,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": 50.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-116",
-       "decimal": 1.86,
-       "line": 50.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-104",
-     "prob": 0.488,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-104",
-       "decimal": 1.96,
-       "line": 50.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-106",
-       "decimal": 1.94,
-       "line": 50.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "ncaab-nicholls-colonels-at-houston-christian-huskies",
-   "sport": "ncaab",
-   "start": "2026-12-18T01:30:00Z",
-   "home": "Houston Christian Huskies",
-   "away": "Nicholls Colonels",
-   "rated": true,
-   "moneyline": {
-    "pick": "Houston Christian Huskies",
-    "home": {
-     "odds": "-417",
-     "prob": 0.8109,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-417",
-       "decimal": 1.24,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-455",
-       "decimal": 1.22,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.8518,
-     "market": 0.7889
-    },
-    "away": {
-     "odds": "+357",
-     "books": [],
-     "prob": 0.1891,
-     "model": 0.1482,
-     "market": 0.2111
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 144.5,
-    "predicted": 145.6,
-    "unit": "points",
-    "gap": 1.1,
-    "lean": "Over",
-    "detail": "line 144.5, bot predicts 145.6 points: 1.1 over the line",
-    "over": {
      "odds": "-106",
-     "prob": 0.5067,
+     "prob": 0.4906,
      "books": [
       {
-       "book": "FanDuel",
+       "book": "DraftKings",
        "odds": "-106",
        "decimal": 1.94,
-       "line": 144.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-116",
-       "decimal": 1.86,
-       "line": 143.5,
-       "same_line": false
-      }
-     ]
-    },
-    "under": {
-     "odds": "-114",
-     "prob": 0.4933,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": 144.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 143.5,
-       "same_line": false
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": {
-    "status": "clear",
-    "summary": "No major news found.",
-    "sources": []
-   }
-  },
-  {
-   "id": "ncaab-bethune-cookman-wildcats-at-iowa-hawkeyes",
-   "sport": "ncaab",
-   "start": "2026-12-18T02:00:00Z",
-   "home": "Iowa Hawkeyes",
-   "away": "Bethune-Cookman Wildcats",
-   "rated": true,
-   "moneyline": {
-    "pick": "Iowa Hawkeyes",
-    "home": {
-     "odds": "-10000",
-     "prob": 0.9304,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-10000",
-       "decimal": 1.01,
-       "line": null,
-       "same_line": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-10000",
-       "decimal": 1.01,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.8659,
-     "market": 0.9651
-    },
-    "away": {
-     "odds": "+2800",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+2800",
-       "decimal": 29.0,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "+2200",
-       "decimal": 23.0,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.0696,
-     "model": 0.1341,
-     "market": 0.0349
-    },
-    "value": {
-     "side": "Bethune-Cookman Wildcats",
-     "prob": 0.0696,
-     "odds": "+2800",
-     "ev": 1.0177,
-     "stake": 9.09,
-     "desc": "Bethune-Cookman Wildcats to win"
-    },
-    "flag": ""
-   },
-   "total": {
-    "line": 140.5,
-    "predicted": 143.6,
-    "unit": "points",
-    "gap": 3.1,
-    "lean": "Over",
-    "detail": "line 140.5, bot predicts 143.6 points: 3.1 over the line",
-    "over": {
-     "odds": "-108",
-     "prob": 0.5236,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 140.5,
+       "line": 164.5,
        "same_line": true,
        "best": true
       },
@@ -2215,28 +739,7 @@
        "book": "FanDuel",
        "odds": "-110",
        "decimal": 1.91,
-       "line": 140.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-110",
-     "prob": 0.4764,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 140.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-112",
-       "decimal": 1.89,
-       "line": 140.5,
+       "line": 164.5,
        "same_line": true
       }
      ]
@@ -2247,233 +750,17 @@
    "news": null
   },
   {
-   "id": "ncaab-jackson-state-tigers-at-oklahoma-sooners",
+   "id": "ncaab-drake-bulldogs-at-davidson-wildcats",
    "sport": "ncaab",
-   "start": "2026-12-18T02:00:00Z",
-   "home": "Oklahoma Sooners",
-   "away": "Jackson State Tigers",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "Davidson Wildcats",
+   "away": "Drake Bulldogs",
    "rated": true,
    "moneyline": {
-    "pick": "Oklahoma Sooners",
-    "home": {
-     "odds": "-10000",
-     "prob": 0.9415,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-10000",
-       "decimal": 1.01,
-       "line": null,
-       "same_line": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-10000",
-       "decimal": 1.01,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.897,
-     "market": 0.9655
-    },
-    "away": {
-     "odds": "+2900",
-     "books": [],
-     "prob": 0.0585,
-     "model": 0.103,
-     "market": 0.0345
-    },
-    "value": {
-     "side": "Jackson State Tigers",
-     "prob": 0.0585,
-     "odds": "+2900",
-     "ev": 0.7543,
-     "stake": 6.5,
-     "desc": "Jackson State Tigers to win"
-    },
-    "flag": ""
-   },
-   "total": {
-    "line": 143.5,
-    "predicted": 142.9,
-    "unit": "points",
-    "gap": -0.6,
-    "lean": "Under",
-    "detail": "line 143.5, bot predicts 142.9 points: 0.6 under the line",
-    "over": {
-     "odds": "-108",
-     "prob": 0.4908,
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 143.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 143.5,
-       "same_line": true
-      }
-     ]
-    },
-    "under": {
-     "odds": "-110",
-     "prob": 0.5092,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-110",
-       "decimal": 1.91,
-       "line": 143.5,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": 143.5,
-       "same_line": true
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "ncaab-idaho-state-bengals-at-uc-davis-aggies",
-   "sport": "ncaab",
-   "start": "2026-12-18T02:00:00Z",
-   "home": "UC Davis Aggies",
-   "away": "Idaho State Bengals",
-   "rated": true,
-   "moneyline": {
-    "pick": "UC Davis Aggies",
-    "home": {
-     "odds": "-222",
-     "prob": 0.6993,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-222",
-       "decimal": 1.45,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-227",
-       "decimal": 1.44,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "model": 0.7576,
-     "market": 0.6679
-    },
-    "away": {
-     "odds": "+185",
-     "books": [
-      {
-       "book": "DraftKings",
-       "odds": "+185",
-       "decimal": 2.85,
-       "line": null,
-       "same_line": true,
-       "best": true
-      },
-      {
-       "book": "FanDuel",
-       "odds": "+184",
-       "decimal": 2.84,
-       "line": null,
-       "same_line": true
-      }
-     ],
-     "prob": 0.3007,
-     "model": 0.2424,
-     "market": 0.3321
-    },
-    "value": null,
-    "flag": ""
-   },
-   "total": {
-    "line": 145.5,
-    "predicted": 149.8,
-    "unit": "points",
-    "gap": 4.3,
-    "lean": "Over",
-    "detail": "line 145.5, bot predicts 149.8 points: 4.3 over the line",
-    "over": {
-     "odds": "-115",
-     "prob": 0.5405,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 145.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-111",
-       "decimal": 1.9,
-       "line": 146.5,
-       "same_line": false
-      }
-     ]
-    },
-    "under": {
-     "odds": "-105",
-     "prob": 0.4595,
-     "books": [
-      {
-       "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 145.5,
-       "same_line": true
-      },
-      {
-       "book": "DraftKings",
-       "odds": "-109",
-       "decimal": 1.92,
-       "line": 146.5,
-       "same_line": false
-      }
-     ]
-    },
-    "value": null,
-    "flag": ""
-   },
-   "news": {
-    "status": "clear",
-    "summary": "No major news found.",
-    "sources": []
-   }
-  },
-  {
-   "id": "nba-atlanta-hawks-at-denver-nuggets",
-   "sport": "nba",
-   "start": "2026-12-18T02:10:00Z",
-   "home": "Denver Nuggets",
-   "away": "Atlanta Hawks",
-   "rated": true,
-   "moneyline": {
-    "pick": "Denver Nuggets",
+    "pick": "Davidson Wildcats",
     "home": {
      "odds": "-175",
-     "prob": 0.5843,
+     "prob": 0.7083,
      "books": [
       {
        "book": "FanDuel",
@@ -2485,22 +772,22 @@
       },
       {
        "book": "DraftKings",
-       "odds": "-179",
-       "decimal": 1.56,
+       "odds": "-200",
+       "decimal": 1.5,
        "line": null,
        "same_line": true
       }
      ],
-     "model": 0.5303,
-     "market": 0.6134
+     "model": 0.8633,
+     "market": 0.6249
     },
     "away": {
-     "odds": "+149",
+     "odds": "+164",
      "books": [
       {
        "book": "DraftKings",
-       "odds": "+149",
-       "decimal": 2.49,
+       "odds": "+164",
+       "decimal": 2.64,
        "line": null,
        "same_line": true,
        "best": true
@@ -2513,65 +800,460 @@
        "same_line": true
       }
      ],
-     "prob": 0.4157,
-     "model": 0.4697,
-     "market": 0.3866
+     "prob": 0.2917,
+     "model": 0.1367,
+     "market": 0.3751
     },
-    "value": {
-     "side": "Atlanta Hawks",
-     "prob": 0.4157,
-     "odds": "+149",
-     "ev": 0.0351,
-     "stake": 5.89,
-     "desc": "Atlanta Hawks to win"
-    },
-    "flag": ""
+    "value": null,
+    "flag": "disagree"
    },
    "total": {
-    "line": 234.5,
-    "predicted": 234.2,
+    "line": 136.5,
+    "predicted": 137.7,
     "unit": "points",
-    "gap": -0.3,
-    "lean": "Under",
-    "detail": "line 234.5, bot predicts 234.2 points: 0.3 under the line",
+    "gap": 1.2,
+    "lean": "Over",
+    "detail": "line 136.5, bot predicts 137.7 points: 1.2 over the line",
     "over": {
-     "odds": "-106",
-     "prob": 0.4972,
+     "odds": "-110",
+     "prob": 0.5093,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-106",
-       "decimal": 1.94,
-       "line": 234.5,
-       "same_line": true,
-       "best": true
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 136.5,
+       "same_line": true
       },
       {
        "book": "DraftKings",
        "odds": "-110",
        "decimal": 1.91,
-       "line": 234.5,
-       "same_line": true
+       "line": 137.5,
+       "same_line": false
       }
      ]
     },
     "under": {
      "odds": "-110",
-     "prob": 0.5028,
+     "prob": 0.4907,
      "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 136.5,
+       "same_line": true
+      },
       {
        "book": "DraftKings",
        "odds": "-110",
        "decimal": 1.91,
-       "line": 234.5,
+       "line": 137.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-campbell-fighting-camels-at-east-carolina-pirates",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "East Carolina Pirates",
+   "away": "Campbell Fighting Camels",
+   "rated": true,
+   "moneyline": {
+    "pick": "Campbell Fighting Camels",
+    "home": {
+     "odds": "+106",
+     "prob": 0.4539,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+106",
+       "decimal": 2.06,
+       "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "FanDuel",
-       "odds": "-114",
-       "decimal": 1.88,
-       "line": 234.5,
+       "odds": "+102",
+       "decimal": 2.02,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.4292,
+     "market": 0.4672
+    },
+    "away": {
+     "odds": "-122",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-122",
+       "decimal": 1.82,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-128",
+       "decimal": 1.78,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.5461,
+     "model": 0.5708,
+     "market": 0.5328
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 148.5,
+    "predicted": 152.4,
+    "unit": "points",
+    "gap": 3.9,
+    "lean": "Over",
+    "detail": "line 148.5, bot predicts 152.4 points: 3.9 over the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.5374,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 148.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-109",
+       "decimal": 1.92,
+       "line": 149.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.4626,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 148.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-111",
+       "decimal": 1.9,
+       "line": 149.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-south-dakota-state-jackrabbits-at-eastern-kentucky-colonels",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "Eastern Kentucky Colonels",
+   "away": "South Dakota State Jackrabbits",
+   "rated": true,
+   "moneyline": {
+    "pick": "South Dakota State Jackrabbits",
+    "home": {
+     "odds": "+136",
+     "prob": 0.4293,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+136",
+       "decimal": 2.36,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+133",
+       "decimal": 2.33,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.4575,
+     "market": 0.4141
+    },
+    "away": {
+     "odds": "-161",
+     "books": [],
+     "prob": 0.5707,
+     "model": 0.5425,
+     "market": 0.5859
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 150.5,
+    "predicted": 160.1,
+    "unit": "points",
+    "gap": 9.6,
+    "lean": "Over",
+    "detail": "line 150.5, bot predicts 160.1 points: 9.6 over the line",
+    "over": {
+     "odds": "-110",
+     "prob": 0.5737,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 150.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 151.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-110",
+     "prob": 0.4263,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 150.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-116",
+       "decimal": 1.86,
+       "line": 151.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-fairleigh-dickinson-knights-at-loyola-maryland-greyhounds",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "Loyola Maryland Greyhounds",
+   "away": "Fairleigh Dickinson Knights",
+   "rated": true,
+   "moneyline": {
+    "pick": "Loyola Maryland Greyhounds",
+    "home": {
+     "odds": "+102",
+     "prob": 0.5047,
+     "books": [],
+     "model": 0.5426,
+     "market": 0.4843
+    },
+    "away": {
+     "odds": "-118",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-118",
+       "decimal": 1.85,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-122",
+       "decimal": 1.82,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.4953,
+     "model": 0.4574,
+     "market": 0.5157
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 141.5,
+    "predicted": 142.1,
+    "unit": "points",
+    "gap": 0.6,
+    "lean": "Over",
+    "detail": "line 141.5, bot predicts 142.1 points: 0.6 over the line",
+    "over": {
+     "odds": "-110",
+     "prob": 0.5101,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 141.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 142.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-110",
+     "prob": 0.4899,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 141.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 142.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": []
+   }
+  },
+  {
+   "id": "ncaab-georgia-state-panthers-at-pittsburgh-panthers",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "Pittsburgh Panthers",
+   "away": "Georgia State Panthers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Pittsburgh Panthers",
+    "home": {
+     "odds": "-2500",
+     "prob": 0.9315,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-2500",
+       "decimal": 1.04,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-5000",
+       "decimal": 1.02,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.9202,
+     "market": 0.9376
+    },
+    "away": {
+     "odds": "+1600",
+     "books": [],
+     "prob": 0.0685,
+     "model": 0.0798,
+     "market": 0.0624
+    },
+    "value": {
+     "side": "Georgia State Panthers",
+     "prob": 0.0685,
+     "odds": "+1600",
+     "ev": 0.1642,
+     "stake": 2.57,
+     "desc": "Georgia State Panthers to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 148.5,
+    "predicted": 148.5,
+    "unit": "points",
+    "gap": 0.0,
+    "lean": "Over",
+    "detail": "line 148.5, bot predicts 148.5 points: right on the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.5063,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 148.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 148.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.4937,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 148.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-106",
+       "decimal": 1.94,
+       "line": 148.5,
        "same_line": true
       }
      ]
@@ -2582,101 +1264,1582 @@
    "news": null
   },
   {
-   "id": "nhl-carolina-hurricanes-at-utah-mammoth",
-   "sport": "nhl",
-   "start": "2026-12-18T02:10:00Z",
-   "home": "Utah Mammoth",
-   "away": "Carolina Hurricanes",
+   "id": "ncaab-william-&-mary-tribe-at-richmond-spiders",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "Richmond Spiders",
+   "away": "William & Mary Tribe",
    "rated": true,
    "moneyline": {
-    "pick": "Carolina Hurricanes",
+    "pick": "Richmond Spiders",
     "home": {
-     "odds": "+164",
-     "prob": 0.3629,
+     "odds": "-250",
+     "prob": 0.6816,
      "books": [
       {
-       "book": "DraftKings",
-       "odds": "+164",
-       "decimal": 2.64,
+       "book": "FanDuel",
+       "odds": "-250",
+       "decimal": 1.4,
        "line": null,
-       "same_line": true
+       "same_line": true,
+       "best": true
       },
       {
-       "book": "FanDuel",
-       "odds": "+164",
-       "decimal": 2.64,
+       "book": "DraftKings",
+       "odds": "-278",
+       "decimal": 1.36,
        "line": null,
        "same_line": true
       }
      ],
-     "model": 0.3654,
-     "market": 0.3615
+     "model": 0.6473,
+     "market": 0.7
     },
     "away": {
-     "odds": "-196",
+     "odds": "+223",
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-196",
-       "decimal": 1.51,
+       "odds": "+223",
+       "decimal": 3.23,
        "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "FanDuel",
-       "odds": "-200",
-       "decimal": 1.5,
+       "odds": "+205",
+       "decimal": 3.05,
        "line": null,
        "same_line": true
       }
      ],
-     "prob": 0.6371,
-     "model": 0.6346,
-     "market": 0.6385
+     "prob": 0.3184,
+     "model": 0.3527,
+     "market": 0.3
     },
     "value": null,
     "flag": ""
    },
    "total": {
-    "line": 6.5,
-    "predicted": 6.8,
-    "unit": "goals",
-    "gap": 0.3,
+    "line": 163.5,
+    "predicted": 164.3,
+    "unit": "points",
+    "gap": 0.8,
     "lean": "Over",
-    "detail": "line 6.5, bot predicts 6.8 goals: 0.3 over the line",
+    "detail": "line 163.5, bot predicts 164.3 points: 0.8 over the line",
     "over": {
-     "odds": "-108",
-     "prob": 0.5178,
+     "odds": "-110",
+     "prob": 0.5052,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 163.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 164.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-110",
+     "prob": 0.4948,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 163.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 164.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-le-moyne-dolphins-at-saint-peter's-peacocks",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "Saint Peter's Peacocks",
+   "away": "Le Moyne Dolphins",
+   "rated": true,
+   "moneyline": {
+    "pick": "Saint Peter's Peacocks",
+    "home": {
+     "odds": "-213",
+     "prob": 0.7016,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-213",
+       "decimal": 1.47,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-227",
+       "decimal": 1.44,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.7665,
+     "market": 0.6667
+    },
+    "away": {
+     "odds": "+186",
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 6.5,
+       "odds": "+186",
+       "decimal": 2.86,
+       "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "FanDuel",
+       "odds": "+176",
+       "decimal": 2.76,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.2984,
+     "model": 0.2335,
+     "market": 0.3333
+    },
+    "value": {
+     "side": "Saint Peter's Peacocks",
+     "prob": 0.7016,
+     "odds": "-213",
+     "ev": 0.0314,
+     "stake": 16.71,
+     "desc": "Saint Peter's Peacocks to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 132.5,
+    "predicted": 130.5,
+    "unit": "points",
+    "gap": -2.0,
+    "lean": "Under",
+    "detail": "line 132.5, bot predicts 130.5 points: 2.0 under the line",
+    "over": {
+     "odds": "-112",
+     "prob": 0.4866,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 132.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 132.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.5134,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 132.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 132.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": []
+   }
+  },
+  {
+   "id": "ncaab-siu-edwardsville-cougars-at-valparaiso-beacons",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:00:00Z",
+   "home": "Valparaiso Beacons",
+   "away": "SIU Edwardsville Cougars",
+   "rated": true,
+   "moneyline": {
+    "pick": "Valparaiso Beacons",
+    "home": {
+     "odds": "-909",
+     "prob": 0.8216,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-909",
+       "decimal": 1.11,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-909",
+       "decimal": 1.11,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.7327,
+     "market": 0.8694
+    },
+    "away": {
+     "odds": "+650",
+     "books": [],
+     "prob": 0.1784,
+     "model": 0.2673,
+     "market": 0.1306
+    },
+    "value": {
+     "side": "SIU Edwardsville Cougars",
+     "prob": 0.1784,
+     "odds": "+650",
+     "ev": 0.3384,
+     "stake": 13.01,
+     "desc": "SIU Edwardsville Cougars to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 138.5,
+    "predicted": 137.6,
+    "unit": "points",
+    "gap": -0.9,
+    "lean": "Under",
+    "detail": "line 138.5, bot predicts 137.6 points: 0.9 under the line",
+    "over": {
+     "odds": "-108",
+     "prob": 0.4942,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 138.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 138.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.5058,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 138.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 138.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nba-oklahoma-city-thunder-at-charlotte-hornets",
+   "sport": "nba",
+   "start": "2026-12-19T00:10:00Z",
+   "home": "Charlotte Hornets",
+   "away": "Oklahoma City Thunder",
+   "rated": true,
+   "moneyline": {
+    "pick": "Oklahoma City Thunder",
+    "home": {
+     "odds": "+140",
+     "prob": 0.3987,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+140",
+       "decimal": 2.4,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+139",
+       "decimal": 2.39,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.3982,
+     "market": 0.399
+    },
+    "away": {
+     "odds": "-167",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-167",
+       "decimal": 1.6,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-167",
+       "decimal": 1.6,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.6013,
+     "model": 0.6018,
+     "market": 0.601
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 212.5,
+    "predicted": 210.2,
+    "unit": "points",
+    "gap": -2.3,
+    "lean": "Under",
+    "detail": "line 212.5, bot predicts 210.2 points: 2.3 under the line",
+    "over": {
+     "odds": "-105",
+     "prob": 0.4789,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 212.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 212.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-114",
+     "prob": 0.5211,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 212.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 212.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nba-golden-state-warriors-at-toronto-raptors",
+   "sport": "nba",
+   "start": "2026-12-19T00:10:00Z",
+   "home": "Toronto Raptors",
+   "away": "Golden State Warriors",
+   "rated": true,
+   "moneyline": {
+    "pick": "Golden State Warriors",
+    "home": {
+     "odds": "+120",
+     "prob": 0.4724,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+120",
+       "decimal": 2.2,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+118",
+       "decimal": 2.18,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.5335,
+     "market": 0.4394
+    },
+    "away": {
+     "odds": "-141",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-141",
+       "decimal": 1.71,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-143",
+       "decimal": 1.7,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.5276,
+     "model": 0.4665,
+     "market": 0.5606
+    },
+    "value": {
+     "side": "Toronto Raptors",
+     "prob": 0.4724,
+     "odds": "+120",
+     "ev": 0.0392,
+     "stake": 8.16,
+     "desc": "Toronto Raptors to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 224.5,
+    "predicted": 227.1,
+    "unit": "points",
+    "gap": 2.6,
+    "lean": "Over",
+    "detail": "line 224.5, bot predicts 227.1 points: 2.6 over the line",
+    "over": {
+     "odds": "-110",
+     "prob": 0.521,
+     "books": [
+      {
+       "book": "DraftKings",
        "odds": "-110",
        "decimal": 1.91,
-       "line": 6.5,
+       "line": 224.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 224.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.479,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 224.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 224.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nba-new-york-knicks-at-washington-wizards",
+   "sport": "nba",
+   "start": "2026-12-19T00:10:00Z",
+   "home": "Washington Wizards",
+   "away": "New York Knicks",
+   "rated": true,
+   "moneyline": {
+    "pick": "New York Knicks",
+    "home": {
+     "odds": "+220",
+     "prob": 0.2846,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+220",
+       "decimal": 3.2,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+211",
+       "decimal": 3.11,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.2501,
+     "market": 0.3032
+    },
+    "away": {
+     "odds": "-256",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-256",
+       "decimal": 1.39,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-270",
+       "decimal": 1.37,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.7154,
+     "model": 0.7499,
+     "market": 0.6968
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 219.5,
+    "predicted": 219.8,
+    "unit": "points",
+    "gap": 0.3,
+    "lean": "Over",
+    "detail": "line 219.5, bot predicts 219.8 points: 0.3 over the line",
+    "over": {
+     "odds": "-108",
+     "prob": 0.5022,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 219.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 219.5,
        "same_line": true
       }
      ]
     },
     "under": {
      "odds": "-110",
-     "prob": 0.4822,
+     "prob": 0.4978,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 219.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 219.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nhl-nashville-predators-at-new-york-rangers",
+   "sport": "nhl",
+   "start": "2026-12-19T00:10:00Z",
+   "home": "New York Rangers",
+   "away": "Nashville Predators",
+   "rated": true,
+   "moneyline": {
+    "pick": "New York Rangers",
+    "home": {
+     "odds": "-105",
+     "prob": 0.5056,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.534,
+     "market": 0.4903
+    },
+    "away": {
+     "odds": "-114",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.4944,
+     "model": 0.466,
+     "market": 0.5097
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.2,
+    "unit": "goals",
+    "gap": -0.3,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.2 goals: 0.3 under the line",
+    "over": {
+     "odds": "+102",
+     "prob": 0.4661,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+102",
+       "decimal": 2.02,
+       "line": 6.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-102",
+       "decimal": 1.98,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-120",
+     "prob": 0.5339,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-120",
+       "decimal": 1.83,
+       "line": 6.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-122",
+       "decimal": 1.82,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nhl-detroit-red-wings-at-philadelphia-flyers",
+   "sport": "nhl",
+   "start": "2026-12-19T00:10:00Z",
+   "home": "Philadelphia Flyers",
+   "away": "Detroit Red Wings",
+   "rated": true,
+   "moneyline": {
+    "pick": "Philadelphia Flyers",
+    "home": {
+     "odds": "-167",
+     "prob": 0.5877,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-167",
+       "decimal": 1.6,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-169",
+       "decimal": 1.59,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.5639,
+     "market": 0.6006
+    },
+    "away": {
+     "odds": "+140",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+140",
+       "decimal": 2.4,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+140",
+       "decimal": 2.4,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.4123,
+     "model": 0.4361,
+     "market": 0.3994
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 5.5,
+    "predicted": 5.4,
+    "unit": "goals",
+    "gap": -0.1,
+    "lean": "Over",
+    "detail": "line 5.5, bot predicts 5.4 goals: 0.1 under the line",
+    "over": {
+     "odds": "-128",
+     "prob": 0.5179,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-128",
+       "decimal": 1.78,
+       "line": 5.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-130",
+       "decimal": 1.77,
+       "line": 5.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "+110",
+     "prob": 0.4821,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+110",
+       "decimal": 2.1,
+       "line": 5.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+104",
+       "decimal": 2.04,
+       "line": 5.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nhl-seattle-kraken-at-pittsburgh-penguins",
+   "sport": "nhl",
+   "start": "2026-12-19T00:10:00Z",
+   "home": "Pittsburgh Penguins",
+   "away": "Seattle Kraken",
+   "rated": true,
+   "moneyline": {
+    "pick": "Pittsburgh Penguins",
+    "home": {
+     "odds": "-189",
+     "prob": 0.6087,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-189",
+       "decimal": 1.53,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-192",
+       "decimal": 1.52,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.5692,
+     "market": 0.6299
+    },
+    "away": {
+     "odds": "+160",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+160",
+       "decimal": 2.6,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+155",
+       "decimal": 2.55,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.3913,
+     "model": 0.4308,
+     "market": 0.3701
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.6,
+    "unit": "goals",
+    "gap": 0.1,
+    "lean": "Over",
+    "detail": "line 6.5, bot predicts 6.6 goals: 0.1 over the line",
+    "over": {
+     "odds": "-125",
+     "prob": 0.5266,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-125",
+       "decimal": 1.8,
+       "line": 6.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-128",
+       "decimal": 1.78,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "+105",
+     "prob": 0.4734,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+105",
+       "decimal": 2.05,
+       "line": 6.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+104",
+       "decimal": 2.04,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-mississippi-valley-state-delta-devils-at-tulane-green-wave",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:30:00Z",
+   "home": "Tulane Green Wave",
+   "away": "Mississippi Valley State Delta Devils",
+   "rated": true,
+   "moneyline": {
+    "pick": "Tulane Green Wave",
+    "home": {
+     "odds": "-1111",
+     "prob": 0.9068,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-1111",
+       "decimal": 1.09,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-1111",
+       "decimal": 1.09,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.9533,
+     "market": 0.8818
+    },
+    "away": {
+     "odds": "+730",
+     "books": [],
+     "prob": 0.0932,
+     "model": 0.0467,
+     "market": 0.1182
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 145.5,
+    "predicted": 144.0,
+    "unit": "points",
+    "gap": -1.5,
+    "lean": "Under",
+    "detail": "line 145.5, bot predicts 144.0 points: 1.5 under the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.4929,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 145.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 146.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.5071,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 145.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 146.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-south-carolina-state-bulldogs-at-wichita-state-shockers",
+   "sport": "ncaab",
+   "start": "2026-12-19T00:30:00Z",
+   "home": "Wichita State Shockers",
+   "away": "South Carolina State Bulldogs",
+   "rated": true,
+   "moneyline": {
+    "pick": "Wichita State Shockers",
+    "home": {
+     "odds": "-10000",
+     "prob": 0.9505,
+     "books": [],
+     "model": 0.9293,
+     "market": 0.9619
+    },
+    "away": {
+     "odds": "+2500",
+     "books": [],
+     "prob": 0.0495,
+     "model": 0.0707,
+     "market": 0.0381
+    },
+    "value": {
+     "side": "South Carolina State Bulldogs",
+     "prob": 0.0495,
+     "odds": "+2500",
+     "ev": 0.2874,
+     "stake": 2.87,
+     "desc": "South Carolina State Bulldogs to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 147.5,
+    "predicted": 146.3,
+    "unit": "points",
+    "gap": -1.2,
+    "lean": "Under",
+    "detail": "line 147.5, bot predicts 146.3 points: 1.2 under the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.4976,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 147.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 146.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.5024,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 147.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 146.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nba-utah-jazz-at-boston-celtics",
+   "sport": "nba",
+   "start": "2026-12-19T00:40:00Z",
+   "home": "Boston Celtics",
+   "away": "Utah Jazz",
+   "rated": true,
+   "moneyline": {
+    "pick": "Boston Celtics",
+    "home": {
+     "odds": "-588",
+     "prob": 0.8489,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-588",
+       "decimal": 1.17,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-625",
+       "decimal": 1.16,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.8915,
+     "market": 0.826
+    },
+    "away": {
+     "odds": "+449",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+449",
+       "decimal": 5.49,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+440",
+       "decimal": 5.4,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.1511,
+     "model": 0.1085,
+     "market": 0.174
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 223.5,
+    "predicted": 219.3,
+    "unit": "points",
+    "gap": -4.2,
+    "lean": "Under",
+    "detail": "line 223.5, bot predicts 219.3 points: 4.2 under the line",
+    "over": {
+     "odds": "-105",
+     "prob": 0.4709,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 223.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 223.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-106",
+     "prob": 0.5291,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-106",
+       "decimal": 1.94,
+       "line": 223.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 223.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nba-orlando-magic-at-brooklyn-nets",
+   "sport": "nba",
+   "start": "2026-12-19T00:40:00Z",
+   "home": "Brooklyn Nets",
+   "away": "Orlando Magic",
+   "rated": true,
+   "moneyline": {
+    "pick": "Orlando Magic",
+    "home": {
+     "odds": "+152",
+     "prob": 0.3741,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+152",
+       "decimal": 2.52,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+148",
+       "decimal": 2.48,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.3478,
+     "market": 0.3883
+    },
+    "away": {
+     "odds": "-179",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-179",
+       "decimal": 1.56,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-179",
+       "decimal": 1.56,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.6259,
+     "model": 0.6522,
+     "market": 0.6117
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 211.5,
+    "predicted": 222.2,
+    "unit": "points",
+    "gap": 10.7,
+    "lean": "Over",
+    "detail": "line 211.5, bot predicts 222.2 points: 10.7 over the line",
+    "over": {
+     "odds": "-114",
+     "prob": 0.5764,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 211.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 213.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-106",
+     "prob": 0.4236,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-106",
+       "decimal": 1.94,
+       "line": 211.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 213.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "news": null
+  },
+  {
+   "id": "nba-cleveland-cavaliers-at-detroit-pistons",
+   "sport": "nba",
+   "start": "2026-12-19T00:40:00Z",
+   "home": "Detroit Pistons",
+   "away": "Cleveland Cavaliers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Detroit Pistons",
+    "home": {
+     "odds": "-108",
+     "prob": 0.567,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.6837,
+     "market": 0.5043
+    },
+    "away": {
+     "odds": "-108",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.433,
+     "model": 0.3163,
+     "market": 0.4957
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "total": {
+    "line": 222.5,
+    "predicted": 223.5,
+    "unit": "points",
+    "gap": 1.0,
+    "lean": "Over",
+    "detail": "line 222.5, bot predicts 223.5 points: 1.0 over the line",
+    "over": {
+     "odds": "-110",
+     "prob": 0.5089,
      "books": [
       {
        "book": "FanDuel",
        "odds": "-110",
        "decimal": 1.91,
+       "line": 222.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 222.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-110",
+     "prob": 0.4911,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 222.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 222.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nhl-montreal-canadiens-at-buffalo-sabres",
+   "sport": "nhl",
+   "start": "2026-12-19T00:40:00Z",
+   "home": "Buffalo Sabres",
+   "away": "Montreal Canadiens",
+   "rated": true,
+   "moneyline": {
+    "pick": "Montreal Canadiens",
+    "home": {
+     "odds": "+102",
+     "prob": 0.4976,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+102",
+       "decimal": 2.02,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+102",
+       "decimal": 2.02,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.5393,
+     "market": 0.4752
+    },
+    "away": {
+     "odds": "-122",
+     "books": [],
+     "prob": 0.5024,
+     "model": 0.4607,
+     "market": 0.5248
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.0,
+    "unit": "goals",
+    "gap": -0.5,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.0 goals: 0.5 under the line",
+    "over": {
+     "odds": "-112",
+     "prob": 0.4743,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-112",
+       "decimal": 1.89,
        "line": 6.5,
-       "same_line": true,
-       "best": true
+       "same_line": true
       },
       {
        "book": "DraftKings",
@@ -2687,87 +2850,798 @@
       }
      ]
     },
-    "value": null,
-    "flag": ""
-   },
-   "news": null
-  },
-  {
-   "id": "ncaab-cleveland-state-vikings-at-oregon-state-beavers",
-   "sport": "ncaab",
-   "start": "2026-12-18T02:30:00Z",
-   "home": "Oregon State Beavers",
-   "away": "Cleveland State Vikings",
-   "rated": true,
-   "moneyline": {
-    "pick": "Oregon State Beavers",
-    "home": {
-     "odds": "-5000",
-     "prob": 0.9354,
-     "books": [],
-     "model": 0.9081,
-     "market": 0.9501
-    },
-    "away": {
-     "odds": "+2000",
-     "books": [],
-     "prob": 0.0646,
-     "model": 0.0919,
-     "market": 0.0499
-    },
-    "value": {
-     "side": "Cleveland State Vikings",
-     "prob": 0.0646,
-     "odds": "+2000",
-     "ev": 0.3568,
-     "stake": 4.46,
-     "desc": "Cleveland State Vikings to win"
-    },
-    "flag": ""
-   },
-   "total": {
-    "line": 157.5,
-    "predicted": 160.5,
-    "unit": "points",
-    "gap": 3.0,
-    "lean": "Over",
-    "detail": "line 157.5, bot predicts 160.5 points: 3.0 over the line",
-    "over": {
-     "odds": "-115",
-     "prob": 0.5302,
+    "under": {
+     "odds": "-108",
+     "prob": 0.5257,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 157.5,
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 6.5,
        "same_line": true
       },
       {
        "book": "DraftKings",
        "odds": "-108",
        "decimal": 1.93,
-       "line": 158.5,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-belmont-bruins-at-bradley-braves",
+   "sport": "ncaab",
+   "start": "2026-12-19T01:00:00Z",
+   "home": "Bradley Braves",
+   "away": "Belmont Bruins",
+   "rated": true,
+   "moneyline": {
+    "pick": "Belmont Bruins",
+    "home": {
+     "odds": "+114",
+     "prob": 0.3944,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+114",
+       "decimal": 2.14,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+114",
+       "decimal": 2.14,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.3018,
+     "market": 0.4442
+    },
+    "away": {
+     "odds": "-133",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-133",
+       "decimal": 1.75,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-137",
+       "decimal": 1.73,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.6056,
+     "model": 0.6982,
+     "market": 0.5558
+    },
+    "value": {
+     "side": "Belmont Bruins",
+     "prob": 0.6056,
+     "odds": "-133",
+     "ev": 0.0598,
+     "stake": 19.95,
+     "desc": "Belmont Bruins to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 130.5,
+    "predicted": 133.6,
+    "unit": "points",
+    "gap": 3.1,
+    "lean": "Over",
+    "detail": "line 130.5, bot predicts 133.6 points: 3.1 over the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.5279,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 130.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-116",
+       "decimal": 1.86,
+       "line": 130.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-104",
+     "prob": 0.4721,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-104",
+       "decimal": 1.96,
+       "line": 130.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 130.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": []
+   }
+  },
+  {
+   "id": "ncaab-little-rock-trojans-at-kansas-state-wildcats",
+   "sport": "ncaab",
+   "start": "2026-12-19T01:00:00Z",
+   "home": "Kansas State Wildcats",
+   "away": "Little Rock Trojans",
+   "rated": true,
+   "moneyline": {
+    "pick": "Kansas State Wildcats",
+    "home": {
+     "odds": "-1111",
+     "prob": 0.8399,
+     "books": [],
+     "model": 0.7618,
+     "market": 0.8819
+    },
+    "away": {
+     "odds": "+760",
+     "books": [],
+     "prob": 0.1601,
+     "model": 0.2382,
+     "market": 0.1181
+    },
+    "value": {
+     "side": "Little Rock Trojans",
+     "prob": 0.1601,
+     "odds": "+760",
+     "ev": 0.377,
+     "stake": 12.4,
+     "desc": "Little Rock Trojans to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 156.5,
+    "predicted": 156.8,
+    "unit": "points",
+    "gap": 0.3,
+    "lean": "Over",
+    "detail": "line 156.5, bot predicts 156.8 points: 0.3 over the line",
+    "over": {
+     "odds": "-114",
+     "prob": 0.504,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 156.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 156.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.496,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 156.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 156.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-high-point-panthers-at-lsu-tigers",
+   "sport": "ncaab",
+   "start": "2026-12-19T01:00:00Z",
+   "home": "LSU Tigers",
+   "away": "High Point Panthers",
+   "rated": true,
+   "moneyline": {
+    "pick": "LSU Tigers",
+    "home": {
+     "odds": "-323",
+     "prob": 0.6492,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-323",
+       "decimal": 1.31,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-333",
+       "decimal": 1.3,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.485,
+     "market": 0.7376
+    },
+    "away": {
+     "odds": "+268",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+268",
+       "decimal": 3.68,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+260",
+       "decimal": 3.6,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.3508,
+     "model": 0.515,
+     "market": 0.2624
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "total": {
+    "line": 154.5,
+    "predicted": 157.9,
+    "unit": "points",
+    "gap": 3.4,
+    "lean": "Over",
+    "detail": "line 154.5, bot predicts 157.9 points: 3.4 over the line",
+    "over": {
+     "odds": "-110",
+     "prob": 0.5285,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 154.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 154.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-108",
+     "prob": 0.4715,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 154.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 154.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-northern-iowa-panthers-at-southern-illinois-salukis",
+   "sport": "ncaab",
+   "start": "2026-12-19T01:00:00Z",
+   "home": "Southern Illinois Salukis",
+   "away": "Northern Iowa Panthers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Southern Illinois Salukis",
+    "home": {
+     "odds": "-333",
+     "prob": 0.7305,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-333",
+       "decimal": 1.3,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-345",
+       "decimal": 1.29,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.7078,
+     "market": 0.7428
+    },
+    "away": {
+     "odds": "+275",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+275",
+       "decimal": 3.75,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+269",
+       "decimal": 3.69,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.2695,
+     "model": 0.2922,
+     "market": 0.2572
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 154.5,
+    "predicted": 150.0,
+    "unit": "points",
+    "gap": -4.5,
+    "lean": "Under",
+    "detail": "line 154.5, bot predicts 150.0 points: 4.5 under the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.4715,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 154.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 155.5,
        "same_line": false
       }
      ]
     },
     "under": {
      "odds": "-105",
-     "prob": 0.4698,
+     "prob": 0.5285,
      "books": [
       {
        "book": "FanDuel",
        "odds": "-105",
        "decimal": 1.95,
-       "line": 157.5,
+       "line": 154.5,
        "same_line": true
       },
       {
        "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 155.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": {
+     "side": "Under",
+     "prob": 0.5285,
+     "odds": "-105",
+     "ev": 0.0305,
+     "stake": 8.03,
+     "desc": "Under 154.5 (Northern Iowa Panthers @ Southern Illinois Salukis)"
+    },
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-utah-tech-trailblazers-at-uc-riverside-highlanders",
+   "sport": "ncaab",
+   "start": "2026-12-19T01:00:00Z",
+   "home": "UC Riverside Highlanders",
+   "away": "Utah Tech Trailblazers",
+   "rated": true,
+   "moneyline": {
+    "pick": "UC Riverside Highlanders",
+    "home": {
+     "odds": "-192",
+     "prob": 0.5486,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-192",
+       "decimal": 1.52,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-196",
+       "decimal": 1.51,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.3966,
+     "market": 0.6304
+    },
+    "away": {
+     "odds": "+162",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+162",
+       "decimal": 2.62,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+161",
+       "decimal": 2.61,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.4514,
+     "model": 0.6034,
+     "market": 0.3696
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "total": {
+    "line": 154.5,
+    "predicted": 155.1,
+    "unit": "points",
+    "gap": 0.6,
+    "lean": "Over",
+    "detail": "line 154.5, bot predicts 155.1 points: 0.6 over the line",
+    "over": {
+     "odds": "-108",
+     "prob": 0.5057,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 154.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 154.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.4943,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 154.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 154.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaaf-indiana-hoosiers-at-byu-cougars",
+   "sport": "ncaaf",
+   "start": "2026-12-19T01:00:00Z",
+   "home": "BYU Cougars",
+   "away": "Indiana Hoosiers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Indiana Hoosiers",
+    "home": {
+     "odds": "+100",
+     "prob": 0.4113,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+100",
+       "decimal": 2.0,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-102",
+       "decimal": 1.98,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.2691,
+     "market": 0.4878
+    },
+    "away": {
+     "odds": "-118",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-118",
+       "decimal": 1.85,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-120",
+       "decimal": 1.83,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.5887,
+     "model": 0.7309,
+     "market": 0.5122
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "total": {
+    "line": 43.5,
+    "predicted": 52.9,
+    "unit": "points",
+    "gap": 9.4,
+    "lean": "Over",
+    "detail": "line 43.5, bot predicts 52.9 points: 9.4 over the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.583,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 43.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 43.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.417,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 43.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 43.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "news": null
+  },
+  {
+   "id": "nba-houston-rockets-at-memphis-grizzlies",
+   "sport": "nba",
+   "start": "2026-12-19T01:10:00Z",
+   "home": "Memphis Grizzlies",
+   "away": "Houston Rockets",
+   "rated": true,
+   "moneyline": {
+    "pick": "Houston Rockets",
+    "home": {
+     "odds": "+180",
+     "prob": 0.3779,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+180",
+       "decimal": 2.8,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+177",
+       "decimal": 2.77,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.4349,
+     "market": 0.3472
+    },
+    "away": {
+     "odds": "-213",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-213",
+       "decimal": 1.47,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-213",
+       "decimal": 1.47,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.6221,
+     "model": 0.5651,
+     "market": 0.6528
+    },
+    "value": {
+     "side": "Memphis Grizzlies",
+     "prob": 0.3779,
+     "odds": "+180",
+     "ev": 0.0581,
+     "stake": 8.07,
+     "desc": "Memphis Grizzlies to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 222.5,
+    "predicted": 223.4,
+    "unit": "points",
+    "gap": 0.9,
+    "lean": "Over",
+    "detail": "line 222.5, bot predicts 223.4 points: 0.9 over the line",
+    "over": {
+     "odds": "-106",
+     "prob": 0.5039,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-106",
+       "decimal": 1.94,
+       "line": 222.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 221.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-114",
+     "prob": 0.4961,
+     "books": [
+      {
+       "book": "FanDuel",
        "odds": "-114",
        "decimal": 1.88,
-       "line": 158.5,
+       "line": 222.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 221.5,
        "same_line": false
       }
      ]
@@ -2775,61 +3649,1797 @@
     "value": null,
     "flag": ""
    },
-   "news": null,
-   "late_news": {
+   "news": null
+  },
+  {
+   "id": "nba-la-clippers-at-miami-heat",
+   "sport": "nba",
+   "start": "2026-12-19T01:10:00Z",
+   "home": "Miami Heat",
+   "away": "LA Clippers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Miami Heat",
+    "home": {
+     "odds": "-385",
+     "prob": 0.7706,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-385",
+       "decimal": 1.26,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-417",
+       "decimal": 1.24,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.7678,
+     "market": 0.7721
+    },
+    "away": {
+     "odds": "+329",
+     "books": [],
+     "prob": 0.2294,
+     "model": 0.2322,
+     "market": 0.2279
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 229.5,
+    "predicted": 230.3,
+    "unit": "points",
+    "gap": 0.8,
+    "lean": "Over",
+    "detail": "line 229.5, bot predicts 230.3 points: 0.8 over the line",
+    "over": {
+     "odds": "-114",
+     "prob": 0.5072,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 229.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 230.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-106",
+     "prob": 0.4928,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-106",
+       "decimal": 1.94,
+       "line": 229.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 230.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nba-phoenix-suns-at-milwaukee-bucks",
+   "sport": "nba",
+   "start": "2026-12-19T01:10:00Z",
+   "home": "Milwaukee Bucks",
+   "away": "Phoenix Suns",
+   "rated": true,
+   "moneyline": {
+    "pick": "Phoenix Suns",
+    "home": {
+     "odds": "+205",
+     "prob": 0.3192,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+205",
+       "decimal": 3.05,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+196",
+       "decimal": 2.96,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.3211,
+     "market": 0.3182
+    },
+    "away": {
+     "odds": "-238",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-238",
+       "decimal": 1.42,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-250",
+       "decimal": 1.4,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.6808,
+     "model": 0.6789,
+     "market": 0.6818
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 226.5,
+    "predicted": 234.9,
+    "unit": "points",
+    "gap": 8.4,
+    "lean": "Over",
+    "detail": "line 226.5, bot predicts 234.9 points: 8.4 over the line",
+    "over": {
+     "odds": "-112",
+     "prob": 0.558,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 226.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 226.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-108",
+     "prob": 0.442,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 226.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 226.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "news": null
+  },
+  {
+   "id": "nba-los-angeles-lakers-at-minnesota-timberwolves",
+   "sport": "nba",
+   "start": "2026-12-19T01:10:00Z",
+   "home": "Minnesota Timberwolves",
+   "away": "Los Angeles Lakers",
+   "rated": true,
+   "moneyline": {
+    "pick": "Minnesota Timberwolves",
+    "home": {
+     "odds": "-152",
+     "prob": 0.5714,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-152",
+       "decimal": 1.66,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-154",
+       "decimal": 1.65,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.5494,
+     "market": 0.5833
+    },
+    "away": {
+     "odds": "+130",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+130",
+       "decimal": 2.3,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+128",
+       "decimal": 2.28,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.4286,
+     "model": 0.4506,
+     "market": 0.4167
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 225.5,
+    "predicted": 225.6,
+    "unit": "points",
+    "gap": 0.1,
+    "lean": "Under",
+    "detail": "line 225.5, bot predicts 225.6 points: 0.1 over the line",
+    "over": {
+     "odds": "-105",
+     "prob": 0.4984,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 225.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 224.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-115",
+     "prob": 0.5016,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 225.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 224.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nba-sacramento-kings-at-new-orleans-pelicans",
+   "sport": "nba",
+   "start": "2026-12-19T01:10:00Z",
+   "home": "New Orleans Pelicans",
+   "away": "Sacramento Kings",
+   "rated": true,
+   "moneyline": {
+    "pick": "New Orleans Pelicans",
+    "home": {
+     "odds": "-312",
+     "prob": 0.7224,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-312",
+       "decimal": 1.32,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-323",
+       "decimal": 1.31,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.7109,
+     "market": 0.7286
+    },
+    "away": {
+     "odds": "+260",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+260",
+       "decimal": 3.6,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+250",
+       "decimal": 3.5,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.2776,
+     "model": 0.2891,
+     "market": 0.2714
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 231.5,
+    "predicted": 229.4,
+    "unit": "points",
+    "gap": -2.1,
+    "lean": "Under",
+    "detail": "line 231.5, bot predicts 229.4 points: 2.1 under the line",
+    "over": {
+     "odds": "-105",
+     "prob": 0.4845,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 231.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 231.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-114",
+     "prob": 0.5155,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 231.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 231.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nba-chicago-bulls-at-san-antonio-spurs",
+   "sport": "nba",
+   "start": "2026-12-19T01:10:00Z",
+   "home": "San Antonio Spurs",
+   "away": "Chicago Bulls",
+   "rated": true,
+   "moneyline": {
+    "pick": "San Antonio Spurs",
+    "home": {
+     "odds": "-588",
+     "prob": 0.8246,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-588",
+       "decimal": 1.17,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-588",
+       "decimal": 1.17,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.8278,
+     "market": 0.8229
+    },
+    "away": {
+     "odds": "+443",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+443",
+       "decimal": 5.43,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+440",
+       "decimal": 5.4,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.1754,
+     "model": 0.1722,
+     "market": 0.1771
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 223.5,
+    "predicted": 224.0,
+    "unit": "points",
+    "gap": 0.5,
+    "lean": "Over",
+    "detail": "line 223.5, bot predicts 224.0 points: 0.5 over the line",
+    "over": {
+     "odds": "-105",
+     "prob": 0.5003,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 223.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 223.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-112",
+     "prob": 0.4997,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 223.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 223.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nhl-anaheim-ducks-at-minnesota-wild",
+   "sport": "nhl",
+   "start": "2026-12-19T01:10:00Z",
+   "home": "Minnesota Wild",
+   "away": "Anaheim Ducks",
+   "rated": true,
+   "moneyline": {
+    "pick": "Minnesota Wild",
+    "home": {
+     "odds": "-189",
+     "prob": 0.6432,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-189",
+       "decimal": 1.53,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-192",
+       "decimal": 1.52,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.6766,
+     "market": 0.6252
+    },
+    "away": {
+     "odds": "+160",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+160",
+       "decimal": 2.6,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+155",
+       "decimal": 2.55,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.3568,
+     "model": 0.3234,
+     "market": 0.3748
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 7.3,
+    "unit": "goals",
+    "gap": 0.8,
+    "lean": "Over",
+    "detail": "line 6.5, bot predicts 7.3 goals: 0.8 over the line",
+    "over": {
+     "odds": "-108",
+     "prob": 0.5497,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 6.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.4503,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 6.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": {
+     "side": "Over",
+     "prob": 0.5497,
+     "odds": "-108",
+     "ev": 0.061,
+     "stake": 16.39,
+     "desc": "Over 6.5 (Anaheim Ducks @ Minnesota Wild)"
+    },
+    "flag": ""
+   },
+   "news": {
+    "status": "concern",
+    "summary": "Minnesota will start Filip Gustavsson, and leading scorer Kirill Kaprizov is expected to miss the game with a lower-body injury.",
+    "sources": [
+     "https://www.reuters.com/sports/nhl/ducks-begin-tough-stretch-by-taking-central-leading-wild--flm-2026-12-18/"
+    ]
+   }
+  },
+  {
+   "id": "ncaab-alabama-state-hornets-at-air-force-falcons",
+   "sport": "ncaab",
+   "start": "2026-12-19T01:30:00Z",
+   "home": "Air Force Falcons",
+   "away": "Alabama State Hornets",
+   "rated": true,
+   "moneyline": {
+    "pick": "Air Force Falcons",
+    "home": {
+     "odds": "-476",
+     "prob": 0.7458,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-476",
+       "decimal": 1.21,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-500",
+       "decimal": 1.2,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.6443,
+     "market": 0.8005
+    },
+    "away": {
+     "odds": "+385",
+     "books": [],
+     "prob": 0.2542,
+     "model": 0.3557,
+     "market": 0.1995
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "total": {
+    "line": 156.5,
+    "predicted": 147.9,
+    "unit": "points",
+    "gap": -8.6,
+    "lean": "Under",
+    "detail": "line 156.5, bot predicts 147.9 points: 8.6 under the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.4415,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 156.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 157.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.5585,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 156.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 157.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-pepperdine-waves-at-montana-grizzlies",
+   "sport": "ncaab",
+   "start": "2026-12-19T02:00:00Z",
+   "home": "Montana Grizzlies",
+   "away": "Pepperdine Waves",
+   "rated": true,
+   "moneyline": {
+    "pick": "Pepperdine Waves",
+    "home": {
+     "odds": "+132",
+     "prob": 0.4661,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+132",
+       "decimal": 2.32,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+125",
+       "decimal": 2.25,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.5507,
+     "market": 0.4205
+    },
+    "away": {
+     "odds": "-149",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-149",
+       "decimal": 1.67,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-159",
+       "decimal": 1.63,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.5339,
+     "model": 0.4493,
+     "market": 0.5795
+    },
+    "value": {
+     "side": "Montana Grizzlies",
+     "prob": 0.4661,
+     "odds": "+132",
+     "ev": 0.0814,
+     "stake": 15.41,
+     "desc": "Montana Grizzlies to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 138.5,
+    "predicted": 142.2,
+    "unit": "points",
+    "gap": 3.7,
+    "lean": "Over",
+    "detail": "line 138.5, bot predicts 142.2 points: 3.7 over the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.5361,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 138.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 139.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.4639,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 138.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 139.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-weber-state-wildcats-at-uc-santa-barbara-gauchos",
+   "sport": "ncaab",
+   "start": "2026-12-19T02:00:00Z",
+   "home": "UC Santa Barbara Gauchos",
+   "away": "Weber State Wildcats",
+   "rated": true,
+   "moneyline": {
+    "pick": "UC Santa Barbara Gauchos",
+    "home": {
+     "odds": "-2500",
+     "prob": 0.9336,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-2500",
+       "decimal": 1.04,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-5000",
+       "decimal": 1.02,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.9283,
+     "market": 0.9364
+    },
+    "away": {
+     "odds": "+1520",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+1520",
+       "decimal": 16.2,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+1400",
+       "decimal": 15.0,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.0664,
+     "model": 0.0717,
+     "market": 0.0636
+    },
+    "value": {
+     "side": "Weber State Wildcats",
+     "prob": 0.0664,
+     "odds": "+1520",
+     "ev": 0.0757,
+     "stake": 1.25,
+     "desc": "Weber State Wildcats to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 148.5,
+    "predicted": 147.5,
+    "unit": "points",
+    "gap": -1.0,
+    "lean": "Under",
+    "detail": "line 148.5, bot predicts 147.5 points: 1.0 under the line",
+    "over": {
+     "odds": "-111",
+     "prob": 0.4976,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-111",
+       "decimal": 1.9,
+       "line": 148.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 148.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.5024,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 148.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-109",
+       "decimal": 1.92,
+       "line": 148.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nhl-carolina-hurricanes-at-colorado-avalanche",
+   "sport": "nhl",
+   "start": "2026-12-19T02:10:00Z",
+   "home": "Colorado Avalanche",
+   "away": "Carolina Hurricanes",
+   "rated": true,
+   "moneyline": {
+    "pick": "Carolina Hurricanes",
+    "home": {
+     "odds": "+100",
+     "prob": 0.4755,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+100",
+       "decimal": 2.0,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+100",
+       "decimal": 2.0,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.4691,
+     "market": 0.4789
+    },
+    "away": {
+     "odds": "-120",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-120",
+       "decimal": 1.83,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-120",
+       "decimal": 1.83,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.5245,
+     "model": 0.5309,
+     "market": 0.5211
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.0,
+    "unit": "goals",
+    "gap": -0.5,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.0 goals: 0.5 under the line",
+    "over": {
+     "odds": "-105",
+     "prob": 0.4626,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 6.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-115",
+     "prob": 0.5374,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 6.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-iowa-state-cyclones-at-missouri-state-bears",
+   "sport": "ncaab",
+   "start": "2026-12-19T02:30:00Z",
+   "home": "Missouri State Bears",
+   "away": "Iowa State Cyclones",
+   "rated": true,
+   "moneyline": {
+    "pick": "Iowa State Cyclones",
+    "home": {
+     "odds": null,
+     "prob": 0.1683,
+     "books": [],
+     "model": 0.1683,
+     "market": null
+    },
+    "away": {
+     "odds": null,
+     "books": [],
+     "prob": 0.8317,
+     "model": 0.8317,
+     "market": null
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 133.5,
+    "predicted": 135.0,
+    "unit": "points",
+    "gap": 1.5,
+    "lean": "Over",
+    "detail": "line 133.5, bot predicts 135.0 points: 1.5 over the line",
+    "over": {
+     "odds": "-115",
+     "prob": 0.5127,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 133.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-109",
+       "decimal": 1.92,
+       "line": 132.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.4873,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 133.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-111",
+       "decimal": 1.9,
+       "line": 132.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-iona-gaels-at-saint-mary's-gaels",
+   "sport": "ncaab",
+   "start": "2026-12-19T03:00:00Z",
+   "home": "Saint Mary's Gaels",
+   "away": "Iona Gaels",
+   "rated": true,
+   "moneyline": {
+    "pick": "Saint Mary's Gaels",
+    "home": {
+     "odds": "-5000",
+     "prob": 0.9345,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-5000",
+       "decimal": 1.02,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-10000",
+       "decimal": 1.01,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.9049,
+     "market": 0.9504
+    },
+    "away": {
+     "odds": "+2000",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+2000",
+       "decimal": 21.0,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+2000",
+       "decimal": 21.0,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.0655,
+     "model": 0.0951,
+     "market": 0.0496
+    },
+    "value": {
+     "side": "Iona Gaels",
+     "prob": 0.0655,
+     "odds": "+2000",
+     "ev": 0.3757,
+     "stake": 4.7,
+     "desc": "Iona Gaels to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 144.5,
+    "predicted": 148.8,
+    "unit": "points",
+    "gap": 4.3,
+    "lean": "Over",
+    "detail": "line 144.5, bot predicts 148.8 points: 4.3 over the line",
+    "over": {
+     "odds": "-105",
+     "prob": 0.5294,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 144.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 144.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-110",
+     "prob": 0.4706,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 144.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-116",
+       "decimal": 1.86,
+       "line": 144.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": {
+     "side": "Over",
+     "prob": 0.5294,
+     "odds": "-105",
+     "ev": 0.0323,
+     "stake": 8.51,
+     "desc": "Over 144.5 (Iona Gaels @ Saint Mary's Gaels)"
+    },
+    "flag": ""
+   },
+   "news": {
     "status": "clear",
     "summary": "No major news found.",
-    "sources": [
-     "https://www.covers.com/sport/basketball/ncaab/matchup/391474"
-    ],
-    "checked": "2026-12-18T02:11:56+00:00"
+    "sources": []
    }
+  },
+  {
+   "id": "ncaab-san-jos\u00e9-state-spartans-at-stanford-cardinal",
+   "sport": "ncaab",
+   "start": "2026-12-19T03:00:00Z",
+   "home": "Stanford Cardinal",
+   "away": "San Jos\u00e9 State Spartans",
+   "rated": true,
+   "moneyline": {
+    "pick": "Stanford Cardinal",
+    "home": {
+     "odds": "-714",
+     "prob": 0.8197,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-714",
+       "decimal": 1.14,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-714",
+       "decimal": 1.14,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.7686,
+     "market": 0.8471
+    },
+    "away": {
+     "odds": "+530",
+     "books": [],
+     "prob": 0.1803,
+     "model": 0.2314,
+     "market": 0.1529
+    },
+    "value": {
+     "side": "San Jos\u00e9 State Spartans",
+     "prob": 0.1803,
+     "odds": "+530",
+     "ev": 0.1362,
+     "stake": 6.42,
+     "desc": "San Jos\u00e9 State Spartans to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 143.5,
+    "predicted": 145.8,
+    "unit": "points",
+    "gap": 2.3,
+    "lean": "Over",
+    "detail": "line 143.5, bot predicts 145.8 points: 2.3 over the line",
+    "over": {
+     "odds": "-108",
+     "prob": 0.5161,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 143.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 143.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-110",
+     "prob": 0.4839,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 143.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 143.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-new-mexico-lobos-at-uc-irvine-anteaters",
+   "sport": "ncaab",
+   "start": "2026-12-19T03:00:00Z",
+   "home": "UC Irvine Anteaters",
+   "away": "New Mexico Lobos",
+   "rated": true,
+   "moneyline": {
+    "pick": "New Mexico Lobos",
+    "home": {
+     "odds": "+162",
+     "prob": 0.4325,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+162",
+       "decimal": 2.62,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+152",
+       "decimal": 2.52,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.5572,
+     "market": 0.3654
+    },
+    "away": {
+     "odds": "-182",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-182",
+       "decimal": 1.55,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-196",
+       "decimal": 1.51,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.5675,
+     "model": 0.4428,
+     "market": 0.6346
+    },
+    "value": null,
+    "flag": "disagree"
+   },
+   "total": {
+    "line": 149.5,
+    "predicted": 153.2,
+    "unit": "points",
+    "gap": 3.7,
+    "lean": "Over",
+    "detail": "line 149.5, bot predicts 153.2 points: 3.7 over the line",
+    "over": {
+     "odds": "-110",
+     "prob": 0.5289,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 149.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 149.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-108",
+     "prob": 0.4711,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 149.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 149.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "nhl-new-york-islanders-at-vegas-golden-knights",
+   "sport": "nhl",
+   "start": "2026-12-19T03:10:00Z",
+   "home": "Vegas Golden Knights",
+   "away": "New York Islanders",
+   "rated": true,
+   "moneyline": {
+    "pick": "Vegas Golden Knights",
+    "home": {
+     "odds": "-185",
+     "prob": 0.6242,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-185",
+       "decimal": 1.54,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-185",
+       "decimal": 1.54,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.6289,
+     "market": 0.6217
+    },
+    "away": {
+     "odds": "+154",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+154",
+       "decimal": 2.54,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+152",
+       "decimal": 2.52,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.3758,
+     "model": 0.3711,
+     "market": 0.3783
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 6.5,
+    "predicted": 6.0,
+    "unit": "goals",
+    "gap": -0.5,
+    "lean": "Under",
+    "detail": "line 6.5, bot predicts 6.0 goals: 0.5 under the line",
+    "over": {
+     "odds": "+112",
+     "prob": 0.4417,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+112",
+       "decimal": 2.12,
+       "line": 6.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+110",
+       "decimal": 2.1,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-130",
+     "prob": 0.5583,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-130",
+       "decimal": 1.77,
+       "line": 6.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-139",
+       "decimal": 1.72,
+       "line": 6.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
+  },
+  {
+   "id": "ncaab-southern-jaguars-at-pacific-tigers",
+   "sport": "ncaab",
+   "start": "2026-12-19T04:00:00Z",
+   "home": "Pacific Tigers",
+   "away": "Southern Jaguars",
+   "rated": true,
+   "moneyline": {
+    "pick": "Pacific Tigers",
+    "home": {
+     "odds": "-1250",
+     "prob": 0.8689,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-1250",
+       "decimal": 1.08,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-1250",
+       "decimal": 1.08,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.8214,
+     "market": 0.8945
+    },
+    "away": {
+     "odds": "+830",
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+830",
+       "decimal": 9.3,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+760",
+       "decimal": 8.6,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.1311,
+     "model": 0.1786,
+     "market": 0.1055
+    },
+    "value": {
+     "side": "Southern Jaguars",
+     "prob": 0.1311,
+     "odds": "+830",
+     "ev": 0.219,
+     "stake": 6.6,
+     "desc": "Southern Jaguars to win"
+    },
+    "flag": ""
+   },
+   "total": {
+    "line": 144.5,
+    "predicted": 143.0,
+    "unit": "points",
+    "gap": -1.5,
+    "lean": "Under",
+    "detail": "line 144.5, bot predicts 143.0 points: 1.5 under the line",
+    "over": {
+     "odds": "-110",
+     "prob": 0.489,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 144.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-112",
+       "decimal": 1.89,
+       "line": 144.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-108",
+     "prob": 0.511,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 144.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 144.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": null
   }
  ],
  "parlay": {
-  "odds": "+183",
-  "decimal": 2.8275,
-  "prob": 0.3771,
+  "odds": "+227",
+  "decimal": 3.2725,
+  "prob": 0.3387,
   "book": "FanDuel",
-  "other_books": [
-   {
-    "book": "DraftKings",
-    "odds": "+174",
-    "pays_on_10": 27.36
-   }
-  ],
-  "ev": 0.0661,
-  "pays_on_10": 28.28,
+  "other_books": [],
+  "ev": 0.1082,
+  "pays_on_10": 32.73,
   "legs": [
    {
     "sport": "ncaab",
-    "desc": "UC Davis Aggies to win",
+    "desc": "Belmont Bruins to win",
     "detail": "",
-    "odds": "-222",
-    "prob": 0.6993,
-    "game": "Idaho State Bengals at UC Davis Aggies",
+    "odds": "-133",
+    "prob": 0.6056,
+    "game": "Belmont Bruins at Bradley Braves",
     "market": "moneyline",
-    "side": "UC Davis Aggies",
+    "side": "Belmont Bruins",
     "line": null,
-    "home": "UC Davis Aggies",
-    "away": "Idaho State Bengals",
-    "start": "2026-12-18T02:00:00Z",
+    "home": "Bradley Braves",
+    "away": "Belmont Bruins",
+    "start": "2026-12-19T01:00:00Z",
     "news": "clear",
     "news_summary": "No major news found."
    },
    {
     "sport": "ncaab",
-    "desc": "Under 147.5 (Grambling Tigers @ Duke Blue Devils)",
-    "detail": "line 147.5, bot predicts 142.2 points: 5.3 under the line",
-    "odds": "-105",
-    "prob": 0.5392,
-    "game": "Grambling Tigers at Duke Blue Devils",
+    "desc": "Over 139.5 (Binghamton Bearcats @ Niagara Purple Eagles)",
+    "detail": "line 139.5, bot predicts 146.3 points: 6.8 over the line",
+    "odds": "-115",
+    "prob": 0.5592,
+    "game": "Binghamton Bearcats at Niagara Purple Eagles",
     "market": "total",
-    "side": "Under",
-    "line": 147.5,
-    "home": "Duke Blue Devils",
-    "away": "Grambling Tigers",
-    "start": "2026-12-18T01:00:00Z",
+    "side": "Over",
+    "line": 139.5,
+    "home": "Niagara Purple Eagles",
+    "away": "Binghamton Bearcats",
+    "start": "2026-12-18T23:30:00Z",
     "news": "clear",
     "news_summary": "No major news found."
    }
@@ -2837,31 +5447,30 @@
  },
  "record": {
   "winners": {
-   "n": 486,
-   "wins": 356,
-   "logloss_bot": 0.5192720324277955,
-   "logloss_market": 0.5048920262967588,
-   "logloss_n": 449
+   "n": 512,
+   "wins": 375,
+   "logloss_bot": 0.5188473686461703,
+   "logloss_market": 0.5048098221414331,
+   "logloss_n": 472
   },
   "totals": {
-   "n": 480,
-   "wins": 248,
-   "logloss_bot": 0.6932468212874969,
-   "logloss_market": 0.690603472967357,
-   "logloss_n": 480
+   "n": 506,
+   "wins": 260,
+   "logloss_bot": 0.6929631277187888,
+   "logloss_market": 0.6903150871086912,
+   "logloss_n": 506
   },
   "value_bets": {
-   "n": 187,
-   "wins": 54,
-   "losses": 133,
-   "profit": -573.15,
-   "roi": -0.29042604941524613
+   "n": 197,
+   "wins": 56,
+   "losses": 141,
+   "profit": -615.92,
+   "roi": -0.29887857451341004
   },
   "parlays": {
-   "n": 12,
+   "n": 13,
    "wins": 1,
-   "profit": -82.95
+   "profit": -92.95
   }
- },
- "late_checked": "2026-12-18T02:11:56+00:00"
+ }
 }

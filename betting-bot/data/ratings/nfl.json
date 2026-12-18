@@ -1,7 +1,7 @@
 {
  "ratings": {
   "Detroit Lions": 1617.6635837854071,
-  "Los Angeles Chargers": 1375.6463617525458,
+  "Los Angeles Chargers": 1370.134400339229,
   "Baltimore Ravens": 1458.129773663638,
   "Indianapolis Colts": 1383.3570063292711,
   "Philadelphia Eagles": 1334.3756048059715,
@@ -27,7 +27,7 @@
   "New York Jets": 1365.0451476285966,
   "Arizona Cardinals": 1334.9208179730922,
   "Kansas City Chiefs": 1563.7635050018139,
-  "San Francisco 49ers": 1726.7882819355068,
+  "San Francisco 49ers": 1732.3002433488236,
   "Denver Broncos": 1620.0064841088592,
   "Chicago Bears": 1681.1273232415415,
   "Miami Dolphins": 1268.246710953374,
@@ -35,11 +35,11 @@
   "AFC": 1479.6896234917333,
   "NFC": 1520.3103765082667
  },
- "last_game": "2026-12-15T01:15Z",
- "games": 592,
+ "last_game": "2026-12-18T01:15Z",
+ "games": 593,
  "last_played": {
   "Detroit Lions": "2026-12-13",
-  "Los Angeles Chargers": "2026-12-13",
+  "Los Angeles Chargers": "2026-12-17",
   "Baltimore Ravens": "2026-12-13",
   "Indianapolis Colts": "2026-12-13",
   "Philadelphia Eagles": "2026-12-13",
@@ -65,7 +65,7 @@
   "New York Jets": "2026-12-13",
   "Arizona Cardinals": "2026-12-06",
   "Kansas City Chiefs": "2026-12-13",
-  "San Francisco 49ers": "2026-12-13",
+  "San Francisco 49ers": "2026-12-17",
   "Denver Broncos": "2026-12-13",
   "Chicago Bears": "2026-12-13",
   "Miami Dolphins": "2026-12-13",

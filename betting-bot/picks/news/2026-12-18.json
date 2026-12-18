@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-18",
+ "checked": "2026-12-18T19:47:26+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":true,\"summary\":\"Minnesota will start Filip Gustavsson, and leading scorer Kirill Kaprizov is expected to miss the game with a lower-body injury.[2]\",\"source\":\"https://www.reuters.com/sports/nhl/ducks-begin-tough-stretch-by-taking-central-leading-wild--flm-2026-12-18/\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|Belmont Bruins|Bradley Braves": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Le Moyne Dolphins|Saint Peter's Peacocks": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Fairleigh Dickinson Knights|Loyola Maryland Greyhounds": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nhl|Anaheim Ducks|Minnesota Wild": {
+   "status": "concern",
+   "summary": "Minnesota will start Filip Gustavsson, and leading scorer Kirill Kaprizov is expected to miss the game with a lower-body injury.",
+   "sources": [
+    "https://www.reuters.com/sports/nhl/ducks-begin-tough-stretch-by-taking-central-leading-wild--flm-2026-12-18/"
+   ]
+  },
+  "ncaab|Binghamton Bearcats|Niagara Purple Eagles": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Iona Gaels|Saint Mary's Gaels": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

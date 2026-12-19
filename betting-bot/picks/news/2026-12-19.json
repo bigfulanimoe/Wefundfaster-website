@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-19",
+ "checked": "2026-12-19T19:08:12+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":true,\"summary\":\"Washington confirmed Logan Thompson as its starting goalie; Boone Jenner and Jakob Chychrun are out.\",\"source\":\"https://cypherodds.com/news/hockey-nhl/boone-jenner-out-for-capitals-before-saturday-game-against-blues-preview-nhl-401892965\"}]}",
+ "games": {
+  "ncaab|UAlbany Great Danes|Drexel Dragons": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Colorado Buffaloes|Purdue Boilermakers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Wisconsin Badgers|Auburn Tigers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|NC State Wolfpack|Ole Miss Rebels": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Cincinnati Bearcats|Clemson Tigers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nhl|St. Louis Blues|Washington Capitals": {
+   "status": "concern",
+   "summary": "Washington confirmed Logan Thompson as its starting goalie; Boone Jenner and Jakob Chychrun are out.",
+   "sources": [
+    "https://cypherodds.com/news/hockey-nhl/boone-jenner-out-for-capitals-before-saturday-game-against-blues-preview-nhl-401892965"
+   ]
+  }
+ }
+}

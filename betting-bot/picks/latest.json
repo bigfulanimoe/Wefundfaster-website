@@ -4956,6 +4956,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://www.covers.com/sport/basketball/ncaab/matchup/391377"
+    ],
+    "checked": "2026-12-19T02:01:43+00:00"
    }
   },
   {
@@ -5058,7 +5066,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://www.covers.com/sport/basketball/ncaab/matchup/389924"
+    ],
+    "checked": "2026-12-19T02:01:43+00:00"
+   }
   },
   {
    "id": "ncaab-new-mexico-lobos-at-uc-irvine-anteaters",
@@ -5399,7 +5415,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [
+     "https://www.covers.com/sport/basketball/ncaab/matchup/391291"
+    ],
+    "checked": "2026-12-19T02:01:43+00:00"
+   }
   }
  ],
  "parlay": {
@@ -5472,5 +5496,6 @@
    "wins": 1,
    "profit": -92.95
   }
- }
+ },
+ "late_checked": "2026-12-19T02:01:43+00:00"
 }

@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-18",
+ "checked": "2026-12-19T02:01:46+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/391377\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/389924\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"https://www.covers.com/sport/basketball/ncaab/matchup/391291\"}]}",
+ "games": {
+  "ncaab|Iona Gaels|Saint Mary's Gaels": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/391377"
+   ]
+  },
+  "ncaab|San Jos\u00e9 State Spartans|Stanford Cardinal": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/389924"
+   ]
+  },
+  "ncaab|Southern Jaguars|Pacific Tigers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": [
+    "https://www.covers.com/sport/basketball/ncaab/matchup/391291"
+   ]
+  }
+ }
+}

@@ -1648,7 +1648,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Texas quarterback Arch Manning is expected to play; he was left off the team\u2019s injury reports this week.",
+    "sources": [
+     "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/19/arch-manning-injury-update-shoulder-cfp-first-round-boise-state-status/93285169007/"
+    ],
+    "checked": "2026-12-19T20:14:44+00:00"
+   }
   },
   {
    "id": "nhl-utah-mammoth-at-edmonton-oilers",
@@ -1995,6 +2003,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-19T20:14:44+00:00"
    }
   },
   {
@@ -2102,6 +2116,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-19T20:14:44+00:00"
    }
   },
   {
@@ -2203,7 +2223,13 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-19T20:14:44+00:00"
+   }
   },
   {
    "id": "ncaab-western-carolina-catamounts-at-furman-paladins",
@@ -2655,7 +2681,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-19T20:14:44+00:00"
+   }
   },
   {
    "id": "ncaab-sacramento-state-hornets-at-fresno-state-bulldogs",
@@ -5486,6 +5518,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-19T20:14:44+00:00"
    }
   },
   {
@@ -7902,7 +7940,13 @@
     "away": "UAlbany Great Danes",
     "start": "2026-12-19T21:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-19T20:14:44+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -7918,7 +7962,13 @@
     "away": "NC State Wolfpack",
     "start": "2026-12-20T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-19T20:14:44+00:00"
+    }
    }
   ]
  },
@@ -7949,5 +7999,6 @@
    "wins": 2,
    "profit": -70.22
   }
- }
+ },
+ "late_checked": "2026-12-19T20:14:44+00:00"
 }

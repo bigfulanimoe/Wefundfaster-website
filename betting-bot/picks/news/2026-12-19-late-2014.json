@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-19",
+ "checked": "2026-12-19T20:14:46+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":true,\"summary\":\"Texas quarterback Arch Manning is expected to play; he was left off the team\u2019s injury reports this week.\",\"source\":\"https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/19/arch-manning-injury-update-shoulder-cfp-first-round-boise-state-status/93285169007/\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|UAlbany Great Danes|Drexel Dragons": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|NC State Wolfpack|Ole Miss Rebels": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaaf|Boise State Broncos|Texas Longhorns": {
+   "status": "concern",
+   "summary": "Texas quarterback Arch Manning is expected to play; he was left off the team\u2019s injury reports this week.",
+   "sources": [
+    "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/19/arch-manning-injury-update-shoulder-cfp-first-round-boise-state-status/93285169007/"
+   ]
+  },
+  "ncaab|Wisconsin Badgers|Auburn Tigers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|UNC Greensboro Spartans|East Tennessee State Buccaneers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Queens University Royals|North Alabama Lions": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

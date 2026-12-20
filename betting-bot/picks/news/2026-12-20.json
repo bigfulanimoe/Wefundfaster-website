@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-20",
+ "checked": "2026-12-20T19:21:53+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Thunder will be without several key players, including Ajay Mitchell for the season; Jaylin Williams is questionable, while Atlanta is also missing starters Jalen Johnson and CJ McCollum.\",\"source\":\"https://www.reuters.com/sports/basketball/its-all-family-cousins-clash-thunder-hawks-matchup--flm-2026-12-20/\"},{\"n\":2,\"concern\":true,\"summary\":\"Wizards star Anthony Davis is questionable with a back spasm.\",\"source\":\"https://sports.yahoo.com/nba/articles/wizards-vs-nets-injury-report-131359197.html\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":true,\"summary\":\"Cardinals QB Carson Beck is expected to back up Kedon Slovis, who is set to start against the Jets.\",\"source\":\"https://ca.sports.yahoo.com/news/carson-beck-likely-serve-backup-142008761.html\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "nba|Oklahoma City Thunder|Atlanta Hawks": {
+   "status": "concern",
+   "summary": "Thunder will be without several key players, including Ajay Mitchell for the season; Jaylin Williams is questionable, while Atlanta is also missing starters Jalen Johnson and CJ McCollum.",
+   "sources": [
+    "https://www.reuters.com/sports/basketball/its-all-family-cousins-clash-thunder-hawks-matchup--flm-2026-12-20/"
+   ]
+  },
+  "nba|Washington Wizards|Brooklyn Nets": {
+   "status": "concern",
+   "summary": "Wizards star Anthony Davis is questionable with a back spasm.",
+   "sources": [
+    "https://sports.yahoo.com/nba/articles/wizards-vs-nets-injury-report-131359197.html"
+   ]
+  },
+  "nhl|Anaheim Ducks|Edmonton Oilers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nfl|New York Jets|Arizona Cardinals": {
+   "status": "concern",
+   "summary": "Cardinals QB Carson Beck is expected to back up Kedon Slovis, who is set to start against the Jets.",
+   "sources": [
+    "https://ca.sports.yahoo.com/news/carson-beck-likely-serve-backup-142008761.html"
+   ]
+  },
+  "ncaab|Southern Jaguars|California Golden Bears": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

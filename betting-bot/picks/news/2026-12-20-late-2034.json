@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-20",
+ "checked": "2026-12-20T20:34:19+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"NHL.com lists Troy Terry out and projects Edmonton to start Devon Levi; no confirmed starter is reported.\",\"source\":\"https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":true,\"summary\":\"Cardinals quarterback Carson Beck is inactive with a back injury; Kedon Slovis gets the start.\",\"source\":\"https://www.yardbarker.com/nfl/articles/cardinals_jets_week_15_inactives_whos_in_whos_out/s1_16655_44739682\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":true,\"summary\":\"Thunder forward Ajay Mitchell is out for the season after tearing his ACL and MCL; several other starters are also unavailable.\",\"source\":\"https://www.reuters.com/sports/basketball/its-all-family-cousins-clash-thunder-hawks-matchup--flm-2026-12-20/\"}]}",
+ "games": {
+  "nhl|Anaheim Ducks|Edmonton Oilers": {
+   "status": "concern",
+   "summary": "NHL.com lists Troy Terry out and projects Edmonton to start Devon Levi; no confirmed starter is reported.",
+   "sources": [
+    "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026"
+   ]
+  },
+  "ncaab|Marist Red Foxes|Tennessee Volunteers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nfl|New York Jets|Arizona Cardinals": {
+   "status": "concern",
+   "summary": "Cardinals quarterback Carson Beck is inactive with a back injury; Kedon Slovis gets the start.",
+   "sources": [
+    "https://www.yardbarker.com/nfl/articles/cardinals_jets_week_15_inactives_whos_in_whos_out/s1_16655_44739682"
+   ]
+  },
+  "ncaab|Utah Tech Trailblazers|Cal State Fullerton Titans": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|San Diego Toreros|Arizona State Sun Devils": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Oklahoma City Thunder|Atlanta Hawks": {
+   "status": "concern",
+   "summary": "Thunder forward Ajay Mitchell is out for the season after tearing his ACL and MCL; several other starters are also unavailable.",
+   "sources": [
+    "https://www.reuters.com/sports/basketball/its-all-family-cousins-clash-thunder-hawks-matchup--flm-2026-12-20/"
+   ]
+  }
+ }
+}

@@ -971,7 +971,13 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-20T20:34:16+00:00"
+   }
   },
   {
    "id": "nfl-new-york-jets-at-arizona-cardinals",
@@ -1102,6 +1108,14 @@
     "sources": [
      "https://ca.sports.yahoo.com/news/carson-beck-likely-serve-backup-142008761.html"
     ]
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Cardinals quarterback Carson Beck is inactive with a back injury; Kedon Slovis gets the start.",
+    "sources": [
+     "https://www.yardbarker.com/nfl/articles/cardinals_jets_week_15_inactives_whos_in_whos_out/s1_16655_44739682"
+    ],
+    "checked": "2026-12-20T20:34:16+00:00"
    }
   },
   {
@@ -1632,7 +1646,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-20T20:34:16+00:00"
+   }
   },
   {
    "id": "nhl-tampa-bay-lightning-at-detroit-red-wings",
@@ -2477,7 +2497,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-20T20:34:16+00:00"
+   }
   },
   {
    "id": "ncaab-kent-state-golden-flashes-at-omaha-mavericks",
@@ -2720,6 +2746,14 @@
     "sources": [
      "https://www.reuters.com/sports/basketball/its-all-family-cousins-clash-thunder-hawks-matchup--flm-2026-12-20/"
     ]
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Thunder forward Ajay Mitchell is out for the season after tearing his ACL and MCL; several other starters are also unavailable.",
+    "sources": [
+     "https://www.reuters.com/sports/basketball/its-all-family-cousins-clash-thunder-hawks-matchup--flm-2026-12-20/"
+    ],
+    "checked": "2026-12-20T20:34:16+00:00"
    }
   },
   {
@@ -2943,6 +2977,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "NHL.com lists Troy Terry out and projects Edmonton to start Devon Levi; no confirmed starter is reported.",
+    "sources": [
+     "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026"
+    ],
+    "checked": "2026-12-20T20:34:16+00:00"
    }
   },
   {
@@ -4194,7 +4236,15 @@
     "away": "Anaheim Ducks",
     "start": "2026-12-21T00:10:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "concern",
+     "summary": "NHL.com lists Troy Terry out and projects Edmonton to start Devon Levi; no confirmed starter is reported.",
+     "sources": [
+      "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-preview-december-20-2026"
+     ],
+     "checked": "2026-12-20T20:34:16+00:00"
+    }
    },
    {
     "sport": "ncaab",
@@ -4241,5 +4291,6 @@
    "wins": 3,
    "profit": -56.16
   }
- }
+ },
+ "late_checked": "2026-12-20T20:34:16+00:00"
 }

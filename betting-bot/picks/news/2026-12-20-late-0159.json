@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-20",
+ "checked": "2026-12-21T01:59:49+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Tyrese Haliburton is out; Bradley Beal and Aaron Gordon are also out, while Brandon Ingram and Isaiah Jackson are probable.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_30PM.pdf\"}]}",
+ "games": {
+  "nba|Indiana Pacers|LA Clippers": {
+   "status": "concern",
+   "summary": "Tyrese Haliburton is out; Bradley Beal and Aaron Gordon are also out, while Brandon Ingram and Isaiah Jackson are probable.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_30PM.pdf"
+   ]
+  }
+ }
+}

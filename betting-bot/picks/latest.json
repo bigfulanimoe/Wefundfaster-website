@@ -4204,7 +4204,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Tyrese Haliburton is out; Bradley Beal and Aaron Gordon are also out, while Brandon Ingram and Isaiah Jackson are probable.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_30PM.pdf"
+    ],
+    "checked": "2026-12-21T01:59:47+00:00"
+   }
   }
  ],
  "parlay": {
@@ -4292,5 +4300,5 @@
    "profit": -56.16
   }
  },
- "late_checked": "2026-12-20T20:34:16+00:00"
+ "late_checked": "2026-12-21T01:59:47+00:00"
 }

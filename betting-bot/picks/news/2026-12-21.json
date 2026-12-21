@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-21",
+ "checked": "2026-12-21T22:39:48+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Knicks star Jalen Brunson is out with left wrist soreness, alongside several rotation guards.\",\"source\":\"https://www.reuters.com/sports/basketball/cavaliers-eager-build-momentum-home-clash-vs-knicks--flm-2026-12-21/\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":true,\"summary\":\"Anthony Edwards is out for Minnesota, while Phoenix has Dillon Brooks out and Collin Gillespie doubtful.\",\"source\":\"https://trending.thespun.com/nba/phoenix-suns-vs-minnesota-timberwolves-injury-report-december-21-2026\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "nba|New York Knicks|Cleveland Cavaliers": {
+   "status": "concern",
+   "summary": "Knicks star Jalen Brunson is out with left wrist soreness, alongside several rotation guards.",
+   "sources": [
+    "https://www.reuters.com/sports/basketball/cavaliers-eager-build-momentum-home-clash-vs-knicks--flm-2026-12-21/"
+   ]
+  },
+  "ncaab|Abilene Christian Wildcats|Florida Gulf Coast Eagles": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nhl|Columbus Blue Jackets|Philadelphia Flyers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Phoenix Suns|Minnesota Timberwolves": {
+   "status": "concern",
+   "summary": "Anthony Edwards is out for Minnesota, while Phoenix has Dillon Brooks out and Collin Gillespie doubtful.",
+   "sources": [
+    "https://trending.thespun.com/nba/phoenix-suns-vs-minnesota-timberwolves-injury-report-december-21-2026"
+   ]
+  },
+  "ncaab|Jacksonville State Gamecocks|Wichita State Shockers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|McNeese Cowboys|East Texas A&M Lions": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-22",
+ "checked": "2026-12-22T20:52:28+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":true,\"summary\":\"Stephen Curry is questionable, while Kyrie Irving is out and Draymond Green is questionable.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_15PM.pdf\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|Temple Owls|Princeton Tigers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Wright State Raiders|Miami (OH) RedHawks": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Buffalo Bulls|Rhode Island Rams": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Pacific Tigers|Sacramento State Hornets": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Dallas Mavericks|Golden State Warriors": {
+   "status": "concern",
+   "summary": "Stephen Curry is questionable, while Kyrie Irving is out and Draymond Green is questionable.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_15PM.pdf"
+   ]
+  },
+  "ncaab|Marist Red Foxes|Cincinnati Bearcats": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

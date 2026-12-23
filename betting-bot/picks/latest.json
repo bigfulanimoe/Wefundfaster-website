@@ -8104,6 +8104,14 @@
     "sources": [
      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_15PM.pdf"
     ]
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "The latest NBA report rules out Stephen Curry, Draymond Green, and Al Horford, while Kyrie Irving is also out.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_09_00PM.pdf"
+    ],
+    "checked": "2026-12-23T03:16:59+00:00"
    }
   },
   {
@@ -8212,7 +8220,15 @@
     },
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Alabama State guard Paul McMillan IV is confirmed unavailable for the game.",
+    "sources": [
+     "https://www.staradvertiser.com/2026/12/22/sports/uh-mens-hoops-focuses-on-next-foe-instead-of-tough-loss/"
+    ],
+    "checked": "2026-12-23T03:16:59+00:00"
+   }
   }
  ],
  "parlay": {
@@ -8291,5 +8307,6 @@
    "wins": 4,
    "profit": -43.52
   }
- }
+ },
+ "late_checked": "2026-12-23T03:16:59+00:00"
 }

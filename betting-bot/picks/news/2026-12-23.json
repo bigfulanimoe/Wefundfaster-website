@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-23",
+ "checked": "2026-12-23T20:44:05+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Chet Holmgren, Jalen Williams and several others are out; Zion Williamson is also ruled out for personal reasons.\",\"source\":\"https://trending.thespun.com/nba/oklahoma-city-thunder-vs-new-orleans-pelicans-injury-report-december-23-2026\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":true,\"summary\":\"Tyrese Haliburton is out, while Ivica Zubac, T.J. McConnell, Braden Smith, Miles Bridges and Collin Gillespie are questionable.\",\"source\":\"https://sports.yahoo.com/nba/articles/pacers-vs-suns-injury-report-131922953.html\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":true,\"summary\":\"St. John\u2019s second-leading scorer Ian Jackson is out with a bone bruise.\",\"source\":\"https://redstormsports.com/news/2026/12/23/mens-basketball-ian-jackson-to-miss-seton-hall-game\"}]}",
+ "games": {
+  "nba|Oklahoma City Thunder|New Orleans Pelicans": {
+   "status": "concern",
+   "summary": "Chet Holmgren, Jalen Williams and several others are out; Zion Williamson is also ruled out for personal reasons.",
+   "sources": [
+    "https://trending.thespun.com/nba/oklahoma-city-thunder-vs-new-orleans-pelicans-injury-report-december-23-2026"
+   ]
+  },
+  "ncaaf|Stanford Cardinal|Oregon State Beavers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Indiana Pacers|Phoenix Suns": {
+   "status": "concern",
+   "summary": "Tyrese Haliburton is out, while Ivica Zubac, T.J. McConnell, Braden Smith, Miles Bridges and Collin Gillespie are questionable.",
+   "sources": [
+    "https://sports.yahoo.com/nba/articles/pacers-vs-suns-injury-report-131922953.html"
+   ]
+  },
+  "ncaaf|UTSA Roadrunners|Air Force Falcons": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaaf|Liberty Flames|New Mexico Lobos": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|St. John's Red Storm|Seton Hall Pirates": {
+   "status": "concern",
+   "summary": "St. John\u2019s second-leading scorer Ian Jackson is out with a bone bruise.",
+   "sources": [
+    "https://redstormsports.com/news/2026/12/23/mens-basketball-ian-jackson-to-miss-seton-hall-game"
+   ]
+  }
+ }
+}

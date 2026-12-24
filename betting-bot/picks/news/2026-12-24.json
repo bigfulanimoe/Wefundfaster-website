@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-24",
+ "checked": "2026-12-24T20:41:18+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Eagles starter Tanner McKee replaces injured Joe Milton, while Jalen Hurts is also out; Texans receiver Tank Dell is questionable.\",\"source\":\"https://www.espn.com.au/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury\"},{\"n\":2,\"concern\":true,\"summary\":\"UNLV quarterback Jackson Arnold traveled with the team and is expected to start, though the school has not formally confirmed it.\",\"source\":\"https://oddsbay.com/college-football-bowls-injuries-line-movement-dec-24\"}]}",
+ "games": {
+  "nfl|Houston Texans|Philadelphia Eagles": {
+   "status": "concern",
+   "summary": "Eagles starter Tanner McKee replaces injured Joe Milton, while Jalen Hurts is also out; Texans receiver Tank Dell is questionable.",
+   "sources": [
+    "https://www.espn.com.au/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury"
+   ]
+  },
+  "ncaaf|San Diego State Aztecs|UNLV Rebels": {
+   "status": "concern",
+   "summary": "UNLV quarterback Jackson Arnold traveled with the team and is expected to start, though the school has not formally confirmed it.",
+   "sources": [
+    "https://oddsbay.com/college-football-bowls-injuries-line-movement-dec-24"
+   ]
+  }
+ }
+}

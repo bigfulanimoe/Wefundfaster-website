@@ -1466,8 +1466,8 @@ date,sport,start,home,away,market,line,pick,opponent,prob,model_prob,market_prob
 2026-12-21,ncaab,2026-12-21T23:00:00Z,Purdue Boilermakers,California Baptist Lancers,total,137.5,Over,,0.5164,0.5444,0.5013,139.5,1.91,,,1.91,FanDuel,-0.0137,0.0,False,True,,,win,,
 2026-12-21,ncaab,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,total,137.5,Over,,0.5127,0.5396,0.4983,139.3,1.93,,,1.93,DraftKings,-0.0104,0.0,False,True,,,loss,,
 2026-12-21,ncaab,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,total,147.5,Under,,0.5021,0.5207,0.4921,146.6,1.95,,,1.95,FanDuel,-0.0209,0.0,False,True,,,win,,
-2026-12-21,ncaab,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,moneyline,,Utah State Aggies,GW Revolutionaries,0.8523,0.9526,0.7983,,1.21,,,1.21,DraftKings,0.0313,0.0,False,False,disagree,,,,
-2026-12-21,ncaab,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,total,155.5,Over,,0.5086,0.5254,0.4996,156.6,1.94,,,1.94,FanDuel,-0.0133,0.0,False,False,,,,,
+2026-12-21,ncaab,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,moneyline,,Utah State Aggies,GW Revolutionaries,0.8523,0.9526,0.7983,,1.21,,,1.21,DraftKings,0.0313,0.0,False,False,disagree,,void,,
+2026-12-21,ncaab,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,total,155.5,Over,,0.5086,0.5254,0.4996,156.6,1.94,,,1.94,FanDuel,-0.0133,0.0,False,False,,,void,,
 2026-12-21,ncaab,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland State Vikings,moneyline,,Pittsburgh Panthers,Cleveland State Vikings,0.9447,0.909,0.9639,,1.01,Cleveland State Vikings,0.0553,27.0,DraftKings,0.4929,4.74,True,True,,,win,loss,-4.74
 2026-12-21,ncaab,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,moneyline,,Pepperdine Waves,Quinnipiac Bobcats,0.8769,0.847,0.8931,,1.08,Quinnipiac Bobcats,0.1231,9.6,FanDuel,0.1815,5.28,True,True,,,win,loss,-5.28
 2026-12-21,ncaab,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,moneyline,,Richmond Spiders,Lafayette Leopards,0.8638,0.8399,0.8767,,1.1,Lafayette Leopards,0.1362,7.9,DraftKings,0.0759,2.75,True,True,,,win,loss,-2.75
@@ -1514,8 +1514,8 @@ date,sport,start,home,away,market,line,pick,opponent,prob,model_prob,market_prob
 2026-12-21,ncaab,2026-12-22T01:00:00Z,South Dakota State Jackrabbits,Green Bay Phoenix,moneyline,,South Dakota State Jackrabbits,Green Bay Phoenix,0.6915,0.749,0.6606,,1.48,,,1.48,FanDuel,0.0234,0.0,False,True,,,win,,
 2026-12-21,ncaab,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,moneyline,,Austin Peay Governors,Lipscomb Bisons,0.662,0.6993,0.6419,,1.52,,,1.52,FanDuel,0.0063,0.0,False,True,,,win,,
 2026-12-21,ncaab,2026-12-22T01:00:00Z,Oregon State Beavers,New Mexico Lobos,moneyline,,Oregon State Beavers,New Mexico Lobos,0.5587,0.7398,0.4612,,2.05,,,2.05,DraftKings,0.1454,0.0,False,True,disagree,,loss,,
-2026-12-21,ncaab,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,moneyline,,Stephen F. Austin Lumberjacks,Texas A&M-CC Islanders,0.5406,0.6086,0.5039,,1.91,,,1.91,DraftKings,0.0325,0.0,False,False,,,,,
-2026-12-21,ncaab,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,total,144.5,Over,,0.5282,0.5951,0.4921,148.8,1.94,,,1.94,FanDuel,0.0247,0.0,False,False,,,,,
+2026-12-21,ncaab,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,moneyline,,Stephen F. Austin Lumberjacks,Texas A&M-CC Islanders,0.5406,0.6086,0.5039,,1.91,,,1.91,DraftKings,0.0325,0.0,False,False,,,void,,
+2026-12-21,ncaab,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,total,144.5,Over,,0.5282,0.5951,0.4921,148.8,1.94,,,1.94,FanDuel,0.0247,0.0,False,False,,,void,,
 2026-12-21,ncaab,2026-12-22T01:00:00Z,Oregon State Beavers,New Mexico Lobos,total,165.5,Over,,0.5209,0.5499,0.5052,167.7,1.91,,,1.91,FanDuel,-0.0051,0.0,False,True,,,loss,,
 2026-12-21,ncaab,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,total,151.5,Under,,0.5192,0.5523,0.5013,149.2,1.91,,,1.91,FanDuel,-0.0084,0.0,False,True,,,win,,
 2026-12-21,ncaab,2026-12-22T01:00:00Z,South Dakota State Jackrabbits,Green Bay Phoenix,total,144.5,Over,,0.5171,0.5471,0.501,146.6,1.91,,,1.91,FanDuel,-0.0123,0.0,False,True,,,win,,
@@ -1740,7 +1740,17 @@ date,sport,start,home,away,market,line,pick,opponent,prob,model_prob,market_prob
 2026-12-23,ncaaf,2026-12-24T00:30:00Z,Oregon State Beavers,Stanford Cardinal,total,64.5,Under,,0.6269,0.8868,0.487,45.1,2.0,,,2.0,FanDuel,0.2538,0.0,False,True,disagree,clear,loss,,
 2026-12-23,ncaaf,2026-12-24T02:00:00Z,New Mexico Lobos,Liberty Flames,moneyline,,New Mexico Lobos,Liberty Flames,0.5633,0.8302,0.4196,,2.3,,,2.3,FanDuel,0.2957,0.0,False,True,disagree,clear,win,,
 2026-12-23,ncaaf,2026-12-24T02:00:00Z,New Mexico Lobos,Liberty Flames,total,45.5,Over,,0.5437,0.6309,0.4967,50.8,1.95,Over,0.5437,1.95,FanDuel,0.0602,15.83,True,True,,clear,win,win,15.04
-2026-12-24,ncaaf,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,moneyline,,UNLV Rebels,San Diego State Aztecs,0.6275,0.5626,0.6625,,1.46,San Diego State Aztecs,0.3725,2.8,FanDuel,0.043,5.97,True,True,,concern,,,
-2026-12-24,ncaaf,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,total,51.5,Under,,0.5367,0.5793,0.5137,48.3,1.87,,,1.87,FanDuel,0.0036,0.0,False,True,,concern,,,
-2026-12-24,nfl,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,moneyline,,Houston Texans,Philadelphia Eagles,0.7078,0.6812,0.7222,,1.34,Philadelphia Eagles,0.2922,3.6,FanDuel,0.0518,4.98,True,True,,concern,,,
-2026-12-24,nfl,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,total,35.5,Over,,0.5619,0.6656,0.506,41.6,1.89,,,1.89,FanDuel,0.0619,0.0,False,True,disagree,concern,,,
+2026-12-24,ncaaf,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,moneyline,,UNLV Rebels,San Diego State Aztecs,0.6275,0.5626,0.6625,,1.46,San Diego State Aztecs,0.3725,2.8,FanDuel,0.043,5.97,True,True,,concern,win,loss,-5.97
+2026-12-24,ncaaf,2026-12-25T00:00:00Z,UNLV Rebels,San Diego State Aztecs,total,51.5,Under,,0.5367,0.5793,0.5137,48.3,1.87,,,1.87,FanDuel,0.0036,0.0,False,True,,concern,loss,,
+2026-12-24,nfl,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,moneyline,,Houston Texans,Philadelphia Eagles,0.7078,0.6812,0.7222,,1.34,Philadelphia Eagles,0.2922,3.6,FanDuel,0.0518,4.98,True,True,,concern,win,loss,-4.98
+2026-12-24,nfl,2026-12-25T01:15:00Z,Philadelphia Eagles,Houston Texans,total,35.5,Over,,0.5619,0.6656,0.506,41.6,1.89,,,1.89,FanDuel,0.0619,0.0,False,True,disagree,concern,loss,,
+2026-12-25,nba,2026-12-25T22:00:00Z,Los Angeles Lakers,Philadelphia 76ers,moneyline,,Los Angeles Lakers,Philadelphia 76ers,0.577,0.6884,0.5169,,1.86,,,1.86,FanDuel,0.0731,0.0,False,True,disagree,concern,,,
+2026-12-25,nba,2026-12-25T22:00:00Z,Los Angeles Lakers,Philadelphia 76ers,total,219.5,Over,,0.5256,0.574,0.4996,223.2,1.91,,,1.91,FanDuel,0.0039,0.0,False,True,,concern,,,
+2026-12-25,nba,2026-12-26T01:00:00Z,Minnesota Timberwolves,Oklahoma City Thunder,moneyline,,Minnesota Timberwolves,Oklahoma City Thunder,0.6163,0.6112,0.619,,1.54,,,1.54,FanDuel,-0.0509,0.0,False,True,,concern,,,
+2026-12-25,nba,2026-12-26T01:00:00Z,Minnesota Timberwolves,Oklahoma City Thunder,total,223.5,Over,,0.5114,0.5453,0.4931,225.8,1.96,,,1.96,FanDuel,0.0023,0.0,False,True,,concern,,,
+2026-12-25,nba,2026-12-26T03:30:00Z,Golden State Warriors,Denver Nuggets,moneyline,,Denver Nuggets,Golden State Warriors,0.6053,0.5815,0.618,,1.58,,,1.58,FanDuel,-0.0437,0.0,False,True,,concern,,,
+2026-12-25,nba,2026-12-26T03:30:00Z,Golden State Warriors,Denver Nuggets,total,235.5,Under,,0.5036,0.5195,0.495,234.5,1.95,,,1.95,FanDuel,-0.018,0.0,False,True,,concern,,,
+2026-12-25,nfl,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,moneyline,,Buffalo Bills,Denver Broncos,0.6069,0.6084,0.606,,1.6,,,1.6,DraftKings,-0.029,0.0,False,True,,concern,,,
+2026-12-25,nfl,2026-12-25T21:30:00Z,Denver Broncos,Buffalo Bills,total,52.5,Over,,0.5001,0.476,0.513,51.6,1.83,,,1.83,FanDuel,-0.0849,0.0,False,True,,concern,,,
+2026-12-25,nfl,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,moneyline,,Seattle Seahawks,Los Angeles Rams,0.6163,0.581,0.6353,,1.51,,,1.51,DraftKings,-0.0694,0.0,False,True,,,,,
+2026-12-25,nfl,2026-12-26T01:15:00Z,Seattle Seahawks,Los Angeles Rams,total,38.5,Under,,0.5623,0.6642,0.5074,32.4,1.87,,,1.87,FanDuel,0.0515,0.0,False,True,disagree,,,,

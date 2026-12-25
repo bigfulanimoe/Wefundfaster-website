@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated": "2026-12-24T20:41:18+00:00",
+ "date": "2026-12-25",
+ "generated": "2026-12-25T20:35:39+00:00",
  "book": "FanDuel + DraftKings",
  "sports": [
   "nba",
@@ -11,112 +11,105 @@
  ],
  "games": [
   {
-   "id": "ncaaf-san-diego-state-aztecs-at-unlv-rebels",
-   "sport": "ncaaf",
-   "start": "2026-12-25T00:00:00Z",
-   "home": "UNLV Rebels",
-   "away": "San Diego State Aztecs",
+   "id": "nfl-buffalo-bills-at-denver-broncos",
+   "sport": "nfl",
+   "start": "2026-12-25T21:30:00Z",
+   "home": "Denver Broncos",
+   "away": "Buffalo Bills",
    "rated": true,
    "moneyline": {
-    "pick": "UNLV Rebels",
+    "pick": "Buffalo Bills",
     "home": {
-     "odds": "-217",
-     "prob": 0.6275,
+     "odds": "+141",
+     "prob": 0.3931,
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-217",
-       "decimal": 1.46,
+       "odds": "+141",
+       "decimal": 2.41,
        "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "FanDuel",
-       "odds": "-222",
-       "decimal": 1.45,
+       "odds": "+140",
+       "decimal": 2.4,
        "line": null,
        "same_line": true
       }
      ],
-     "model": 0.5626,
-     "market": 0.6625
+     "model": 0.3916,
+     "market": 0.394
     },
     "away": {
-     "odds": "+180",
+     "odds": "-167",
      "books": [
       {
-       "book": "FanDuel",
-       "odds": "+180",
-       "decimal": 2.8,
+       "book": "DraftKings",
+       "odds": "-167",
+       "decimal": 1.6,
        "line": null,
        "same_line": true
       },
       {
-       "book": "DraftKings",
-       "odds": "+180",
-       "decimal": 2.8,
+       "book": "FanDuel",
+       "odds": "-167",
+       "decimal": 1.6,
        "line": null,
        "same_line": true
       }
      ],
-     "prob": 0.3725,
-     "model": 0.4374,
-     "market": 0.3375
+     "prob": 0.6069,
+     "model": 0.6084,
+     "market": 0.606
     },
-    "value": {
-     "side": "San Diego State Aztecs",
-     "prob": 0.3725,
-     "odds": "+180",
-     "ev": 0.043,
-     "stake": 5.97,
-     "desc": "San Diego State Aztecs to win"
-    },
+    "value": null,
     "flag": ""
    },
    "total": {
-    "line": 51.5,
-    "predicted": 48.3,
+    "line": 52.5,
+    "predicted": 51.6,
     "unit": "points",
-    "gap": -3.2,
-    "lean": "Under",
-    "detail": "line 51.5, bot predicts 48.3 points: 3.2 under the line",
+    "gap": -0.9,
+    "lean": "Over",
+    "detail": "line 52.5, bot predicts 51.6 points: 0.9 under the line",
     "over": {
-     "odds": "-105",
-     "prob": 0.4633,
+     "odds": "-120",
+     "prob": 0.5001,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-105",
-       "decimal": 1.95,
-       "line": 51.5,
+       "odds": "-120",
+       "decimal": 1.83,
+       "line": 52.5,
        "same_line": true
       },
       {
        "book": "DraftKings",
-       "odds": "-118",
-       "decimal": 1.85,
-       "line": 50.5,
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 53.5,
        "same_line": false
       }
      ]
     },
     "under": {
-     "odds": "-115",
-     "prob": 0.5367,
+     "odds": "+100",
+     "prob": 0.4999,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-115",
-       "decimal": 1.87,
-       "line": 51.5,
+       "odds": "+100",
+       "decimal": 2.0,
+       "line": 52.5,
        "same_line": true
       },
       {
        "book": "DraftKings",
-       "odds": "-102",
-       "decimal": 1.98,
-       "line": 50.5,
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 53.5,
        "same_line": false
       }
      ]
@@ -126,122 +119,346 @@
    },
    "news": {
     "status": "concern",
-    "summary": "UNLV quarterback Jackson Arnold traveled with the team and is expected to start, though the school has not formally confirmed it.",
+    "summary": "Broncos linebacker Alex Singleton and edge rusher Jonathon Cooper are out, while Bills pass rusher Greg Rousseau is questionable.",
     "sources": [
-     "https://oddsbay.com/college-football-bowls-injuries-line-movement-dec-24"
+     "https://sports.yahoo.com/nfl/articles/bills-vs-broncos-injury-report-161700473.html"
     ]
    }
   },
   {
-   "id": "nfl-houston-texans-at-philadelphia-eagles",
-   "sport": "nfl",
-   "start": "2026-12-25T01:15:00Z",
-   "home": "Philadelphia Eagles",
-   "away": "Houston Texans",
+   "id": "nba-philadelphia-76ers-at-los-angeles-lakers",
+   "sport": "nba",
+   "start": "2026-12-25T22:00:00Z",
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
    "rated": true,
    "moneyline": {
-    "pick": "Houston Texans",
+    "pick": "Los Angeles Lakers",
     "home": {
-     "odds": "+260",
-     "prob": 0.2922,
+     "odds": "-116",
+     "prob": 0.577,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "+260",
-       "decimal": 3.6,
+       "odds": "-116",
+       "decimal": 1.86,
        "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "DraftKings",
-       "odds": "+238",
-       "decimal": 3.38,
+       "odds": "-118",
+       "decimal": 1.85,
        "line": null,
        "same_line": true
       }
      ],
-     "model": 0.3188,
-     "market": 0.2778
+     "model": 0.6884,
+     "market": 0.5169
     },
     "away": {
-     "odds": "-294",
+     "odds": "-101",
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-294",
-       "decimal": 1.34,
+       "odds": "-101",
+       "decimal": 1.99,
        "line": null,
        "same_line": true,
        "best": true
       },
       {
        "book": "FanDuel",
-       "odds": "-323",
-       "decimal": 1.31,
+       "odds": "-102",
+       "decimal": 1.98,
        "line": null,
        "same_line": true
       }
      ],
-     "prob": 0.7078,
-     "model": 0.6812,
-     "market": 0.7222
+     "prob": 0.423,
+     "model": 0.3116,
+     "market": 0.4831
     },
-    "value": {
-     "side": "Philadelphia Eagles",
-     "prob": 0.2922,
-     "odds": "+260",
-     "ev": 0.0518,
-     "stake": 4.98,
-     "desc": "Philadelphia Eagles to win"
-    },
-    "flag": ""
+    "value": null,
+    "flag": "disagree"
    },
    "total": {
-    "line": 35.5,
-    "predicted": 41.6,
+    "line": 219.5,
+    "predicted": 223.2,
     "unit": "points",
-    "gap": 6.1,
+    "gap": 3.7,
     "lean": "Over",
-    "detail": "line 35.5, bot predicts 41.6 points: 6.1 over the line",
+    "detail": "line 219.5, bot predicts 223.2 points: 3.7 over the line",
     "over": {
-     "odds": "-112",
-     "prob": 0.5619,
+     "odds": "-110",
+     "prob": 0.5256,
      "books": [
       {
        "book": "FanDuel",
-       "odds": "-112",
-       "decimal": 1.89,
-       "line": 35.5,
-       "same_line": true,
-       "best": true
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 219.5,
+       "same_line": true
       },
       {
        "book": "DraftKings",
        "odds": "-115",
        "decimal": 1.87,
-       "line": 35.5,
+       "line": 218.5,
+       "same_line": false
+      }
+     ]
+    },
+    "under": {
+     "odds": "-110",
+     "prob": 0.4744,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-110",
+       "decimal": 1.91,
+       "line": 219.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 218.5,
+       "same_line": false
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": {
+    "status": "concern",
+    "summary": "Joel Embiid and Luka Don\u010di\u0107 are out, while LeBron James is probable to play.",
+    "sources": [
+     "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+    ]
+   }
+  },
+  {
+   "id": "nba-oklahoma-city-thunder-at-minnesota-timberwolves",
+   "sport": "nba",
+   "start": "2026-12-26T01:00:00Z",
+   "home": "Minnesota Timberwolves",
+   "away": "Oklahoma City Thunder",
+   "rated": true,
+   "moneyline": {
+    "pick": "Minnesota Timberwolves",
+    "home": {
+     "odds": "-185",
+     "prob": 0.6163,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-185",
+       "decimal": 1.54,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-185",
+       "decimal": 1.54,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.6112,
+     "market": 0.619
+    },
+    "away": {
+     "odds": "+156",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+156",
+       "decimal": 2.56,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+155",
+       "decimal": 2.55,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.3837,
+     "model": 0.3888,
+     "market": 0.381
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 223.5,
+    "predicted": 225.8,
+    "unit": "points",
+    "gap": 2.3,
+    "lean": "Over",
+    "detail": "line 223.5, bot predicts 225.8 points: 2.3 over the line",
+    "over": {
+     "odds": "-104",
+     "prob": 0.5114,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-104",
+       "decimal": 1.96,
+       "line": 223.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 223.5,
        "same_line": true
       }
      ]
     },
     "under": {
-     "odds": "-104",
-     "prob": 0.4381,
+     "odds": "-114",
+     "prob": 0.4886,
      "books": [
       {
        "book": "DraftKings",
-       "odds": "-104",
-       "decimal": 1.96,
-       "line": 35.5,
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 223.5,
        "same_line": true,
        "best": true
       },
       {
        "book": "FanDuel",
-       "odds": "-108",
-       "decimal": 1.93,
-       "line": 35.5,
+       "odds": "-118",
+       "decimal": 1.85,
+       "line": 223.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
+   "news": {
+    "status": "concern",
+    "summary": "Minnesota\u2019s Anthony Edwards is out, while Donte DiVincenzo is questionable; Oklahoma City\u2019s Alex Caruso is expected to return.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_11_00AM.pdf"
+    ]
+   }
+  },
+  {
+   "id": "nfl-los-angeles-rams-at-seattle-seahawks",
+   "sport": "nfl",
+   "start": "2026-12-26T01:15:00Z",
+   "home": "Seattle Seahawks",
+   "away": "Los Angeles Rams",
+   "rated": true,
+   "moneyline": {
+    "pick": "Seattle Seahawks",
+    "home": {
+     "odds": "-196",
+     "prob": 0.6163,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-196",
+       "decimal": 1.51,
+       "line": null,
+       "same_line": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-196",
+       "decimal": 1.51,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.581,
+     "market": 0.6353
+    },
+    "away": {
+     "odds": "+166",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "+166",
+       "decimal": 2.66,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "+164",
+       "decimal": 2.64,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.3837,
+     "model": 0.419,
+     "market": 0.3647
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 38.5,
+    "predicted": 32.4,
+    "unit": "points",
+    "gap": -6.1,
+    "lean": "Under",
+    "detail": "line 38.5, bot predicts 32.4 points: 6.1 under the line",
+    "over": {
+     "odds": "-104",
+     "prob": 0.4377,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-104",
+       "decimal": 1.96,
+       "line": 38.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 38.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-115",
+     "prob": 0.5623,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 38.5,
+       "same_line": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 38.5,
        "same_line": true
       }
      ]
@@ -249,11 +466,123 @@
     "value": null,
     "flag": "disagree"
    },
+   "news": null
+  },
+  {
+   "id": "nba-denver-nuggets-at-golden-state-warriors",
+   "sport": "nba",
+   "start": "2026-12-26T03:30:00Z",
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "rated": true,
+   "moneyline": {
+    "pick": "Denver Nuggets",
+    "home": {
+     "odds": "+155",
+     "prob": 0.3947,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "+155",
+       "decimal": 2.55,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "+144",
+       "decimal": 2.44,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "model": 0.4185,
+     "market": 0.382
+    },
+    "away": {
+     "odds": "-172",
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-172",
+       "decimal": 1.58,
+       "line": null,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-185",
+       "decimal": 1.54,
+       "line": null,
+       "same_line": true
+      }
+     ],
+     "prob": 0.6053,
+     "model": 0.5815,
+     "market": 0.618
+    },
+    "value": null,
+    "flag": ""
+   },
+   "total": {
+    "line": 235.5,
+    "predicted": 234.5,
+    "unit": "points",
+    "gap": -1.0,
+    "lean": "Under",
+    "detail": "line 235.5, bot predicts 234.5 points: 1.0 under the line",
+    "over": {
+     "odds": "-114",
+     "prob": 0.4964,
+     "books": [
+      {
+       "book": "DraftKings",
+       "odds": "-114",
+       "decimal": 1.88,
+       "line": 235.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "FanDuel",
+       "odds": "-115",
+       "decimal": 1.87,
+       "line": 235.5,
+       "same_line": true
+      }
+     ]
+    },
+    "under": {
+     "odds": "-105",
+     "prob": 0.5036,
+     "books": [
+      {
+       "book": "FanDuel",
+       "odds": "-105",
+       "decimal": 1.95,
+       "line": 235.5,
+       "same_line": true,
+       "best": true
+      },
+      {
+       "book": "DraftKings",
+       "odds": "-108",
+       "decimal": 1.93,
+       "line": 235.5,
+       "same_line": true
+      }
+     ]
+    },
+    "value": null,
+    "flag": ""
+   },
    "news": {
     "status": "concern",
-    "summary": "Eagles starter Tanner McKee replaces injured Joe Milton, while Jalen Hurts is also out; Texans receiver Tank Dell is questionable.",
+    "summary": "Warriors star Stephen Curry is questionable with a right elbow issue; Denver\u2019s DeMar DeRozan is out for personal reasons.",
     "sources": [
-     "https://www.espn.com.au/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury"
+     "https://www.newsfusion.com/news/86672562/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga"
     ]
    }
   }
@@ -261,25 +590,25 @@
  "parlay": null,
  "record": {
   "winners": {
-   "n": 804,
-   "wins": 577,
-   "logloss_bot": 0.5247464162617632,
-   "logloss_market": 0.5139744907967927,
-   "logloss_n": 745
+   "n": 806,
+   "wins": 579,
+   "logloss_bot": 0.524427959081741,
+   "logloss_market": 0.5135852523893857,
+   "logloss_n": 747
   },
   "totals": {
-   "n": 798,
+   "n": 800,
    "wins": 418,
-   "logloss_bot": 0.691824559912115,
-   "logloss_market": 0.6895713372885145,
-   "logloss_n": 798
+   "logloss_bot": 0.692088359225737,
+   "logloss_market": 0.6896300955995015,
+   "logloss_n": 800
   },
   "value_bets": {
-   "n": 321,
+   "n": 323,
    "wins": 97,
-   "losses": 224,
-   "profit": -810.6,
-   "roi": -0.2449542032944618
+   "losses": 226,
+   "profit": -821.55,
+   "roi": -0.24744438487533657
   },
   "parlays": {
    "n": 19,

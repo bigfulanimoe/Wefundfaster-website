@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-26",
+ "checked": "2026-12-26T19:26:16+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"Bennedict Mathurin was cleared to play after missing 10 games, a notable rotation change for New Orleans.\",\"source\":\"https://www.rotowire.com/basketball/headlines/bennedict-mathurin-news-cleared-to-play-545572\"},{\"n\":2,\"concern\":true,\"summary\":\"Toronto\u2019s Anthony Stolarz was projected to start in goal; Chris Tanev was a game-time decision after a lower-body injury.\",\"source\":\"https://www.yardbarker.com/nhl/articles/leafs_lineup_news_stolarz_projected_to_start_vs_canadiens_danford_skates_as_extra_tanev_apparent_game_time_decision/s1_15332_44762383\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "nba|New Orleans Pelicans|Brooklyn Nets": {
+   "status": "concern",
+   "summary": "Bennedict Mathurin was cleared to play after missing 10 games, a notable rotation change for New Orleans.",
+   "sources": [
+    "https://www.rotowire.com/basketball/headlines/bennedict-mathurin-news-cleared-to-play-545572"
+   ]
+  },
+  "nhl|Toronto Maple Leafs|Montreal Canadiens": {
+   "status": "concern",
+   "summary": "Toronto\u2019s Anthony Stolarz was projected to start in goal; Chris Tanev was a game-time decision after a lower-body injury.",
+   "sources": [
+    "https://www.yardbarker.com/nhl/articles/leafs_lineup_news_stolarz_projected_to_start_vs_canadiens_danford_skates_as_extra_tanev_apparent_game_time_decision/s1_15332_44762383"
+   ]
+  },
+  "nhl|Detroit Red Wings|Nashville Predators": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Phoenix Suns|Dallas Mavericks": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nfl|Cincinnati Bengals|Indianapolis Colts": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Charlotte Hornets|Atlanta Hawks": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

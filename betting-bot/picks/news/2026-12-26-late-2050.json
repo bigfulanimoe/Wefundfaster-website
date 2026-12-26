@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-26",
+ "checked": "2026-12-26T20:50:26+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":true,\"summary\":\"Kyrie Irving is out for Dallas, and Dillon Brooks is out for Phoenix; Collin Gillespie is questionable.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_00PM.pdf\"},{\"n\":3,\"concern\":true,\"summary\":\"Bengals running back Chase Brown is inactive; the official inactive list also rules out several supporting players.\",\"source\":\"https://apnews.com/article/nfl-inactive-report-183578377a739f730bcbad8dee258c3a\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "nhl|Detroit Red Wings|Nashville Predators": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Phoenix Suns|Dallas Mavericks": {
+   "status": "concern",
+   "summary": "Kyrie Irving is out for Dallas, and Dillon Brooks is out for Phoenix; Collin Gillespie is questionable.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_00PM.pdf"
+   ]
+  },
+  "nfl|Cincinnati Bengals|Indianapolis Colts": {
+   "status": "concern",
+   "summary": "Bengals running back Chase Brown is inactive; the official inactive list also rules out several supporting players.",
+   "sources": [
+    "https://apnews.com/article/nfl-inactive-report-183578377a739f730bcbad8dee258c3a"
+   ]
+  },
+  "nhl|New Jersey Devils|Buffalo Sabres": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Memphis Grizzlies|LA Clippers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

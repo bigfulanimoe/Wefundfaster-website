@@ -369,6 +369,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Bengals running back Chase Brown is inactive; the official inactive list also rules out several supporting players.",
+    "sources": [
+     "https://apnews.com/article/nfl-inactive-report-183578377a739f730bcbad8dee258c3a"
+    ],
+    "checked": "2026-12-26T20:50:23+00:00"
    }
   },
   {
@@ -1048,7 +1056,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-26T20:50:23+00:00"
+   }
   },
   {
    "id": "nhl-pittsburgh-penguins-at-carolina-hurricanes",
@@ -1486,6 +1500,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-26T20:50:23+00:00"
    }
   },
   {
@@ -2166,6 +2186,14 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Kyrie Irving is out for Dallas, and Dillon Brooks is out for Phoenix; Collin Gillespie is questionable.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_00PM.pdf"
+    ],
+    "checked": "2026-12-26T20:50:23+00:00"
    }
   },
   {
@@ -2601,7 +2629,13 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-26T20:50:23+00:00"
+   }
   }
  ],
  "parlay": {
@@ -2633,7 +2667,13 @@
     "away": "Detroit Red Wings",
     "start": "2026-12-27T00:00:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-26T20:50:23+00:00"
+    }
    },
    {
     "sport": "nba",
@@ -2649,7 +2689,15 @@
     "away": "Phoenix Suns",
     "start": "2026-12-27T01:10:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "concern",
+     "summary": "Kyrie Irving is out for Dallas, and Dillon Brooks is out for Phoenix; Collin Gillespie is questionable.",
+     "sources": [
+      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_00PM.pdf"
+     ],
+     "checked": "2026-12-26T20:50:23+00:00"
+    }
    }
   ]
  },
@@ -2680,5 +2728,6 @@
    "wins": 4,
    "profit": -63.52
   }
- }
+ },
+ "late_checked": "2026-12-26T20:50:23+00:00"
 }

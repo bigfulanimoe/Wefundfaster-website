@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-27",
+ "checked": "2026-12-27T21:26:27+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":true,\"summary\":\"Knicks guard Miles McBride is out; Landry Shamet is questionable with a calf strain.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_30AM.pdf\"},{\"n\":5,\"concern\":true,\"summary\":\"Victor Wembanyama is doubtful with a left ankle sprain; De'Aaron Fox and Keldon Johnson are out.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_30AM.pdf\"},{\"n\":6,\"concern\":true,\"summary\":\"Ottawa\u2019s Linus Ullmark is confirmed to start; Islanders starter Ilya Sorokin is day-to-day and not expected to start.\",\"source\":\"https://www.nhl.com/news/ottawa-senators-new-york-islanders-game-preview-december-27-2026\"}]}",
+ "games": {
+  "nba|Portland Trail Blazers|Detroit Pistons": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Washington Wizards|Cleveland Cavaliers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Charlotte Hornets|Miami Heat": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Brooklyn Nets|New York Knicks": {
+   "status": "concern",
+   "summary": "Knicks guard Miles McBride is out; Landry Shamet is questionable with a calf strain.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_30AM.pdf"
+   ]
+  },
+  "nba|Atlanta Hawks|San Antonio Spurs": {
+   "status": "concern",
+   "summary": "Victor Wembanyama is doubtful with a left ankle sprain; De'Aaron Fox and Keldon Johnson are out.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_30AM.pdf"
+   ]
+  },
+  "nhl|Ottawa Senators|New York Islanders": {
+   "status": "concern",
+   "summary": "Ottawa\u2019s Linus Ullmark is confirmed to start; Islanders starter Ilya Sorokin is day-to-day and not expected to start.",
+   "sources": [
+    "https://www.nhl.com/news/ottawa-senators-new-york-islanders-game-preview-december-27-2026"
+   ]
+  }
+ }
+}

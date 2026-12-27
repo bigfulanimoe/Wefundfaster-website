@@ -772,6 +772,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-27T21:26:24+00:00"
    }
   },
   {
@@ -891,7 +897,13 @@
     "value": null,
     "flag": "disagree"
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-27T21:26:24+00:00"
+   }
   },
   {
    "id": "nba-brooklyn-nets-at-new-york-knicks",
@@ -1008,7 +1020,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Knicks guard Miles McBride is out; Landry Shamet is questionable with a calf strain.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_30AM.pdf"
+    ],
+    "checked": "2026-12-27T21:26:24+00:00"
+   }
   },
   {
    "id": "nba-milwaukee-bucks-at-orlando-magic",
@@ -1465,6 +1485,12 @@
     "status": "clear",
     "summary": "No major news found.",
     "sources": []
+   },
+   "late_news": {
+    "status": "clear",
+    "summary": "No major news found.",
+    "sources": [],
+    "checked": "2026-12-27T21:26:24+00:00"
    }
   },
   {
@@ -1589,6 +1615,14 @@
     "sources": [
      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_30AM.pdf"
     ]
+   },
+   "late_news": {
+    "status": "concern",
+    "summary": "Victor Wembanyama is doubtful with a left ankle sprain; De'Aaron Fox and Keldon Johnson are out.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_30AM.pdf"
+    ],
+    "checked": "2026-12-27T21:26:24+00:00"
    }
   },
   {
@@ -1912,7 +1946,15 @@
     "value": null,
     "flag": ""
    },
-   "news": null
+   "news": null,
+   "late_news": {
+    "status": "concern",
+    "summary": "Ottawa\u2019s Linus Ullmark is confirmed to start; Islanders starter Ilya Sorokin is day-to-day and not expected to start.",
+    "sources": [
+     "https://www.nhl.com/news/ottawa-senators-new-york-islanders-game-preview-december-27-2026"
+    ],
+    "checked": "2026-12-27T21:26:24+00:00"
+   }
   },
   {
    "id": "nba-indiana-pacers-at-denver-nuggets",
@@ -2623,7 +2665,13 @@
     "away": "Portland Trail Blazers",
     "start": "2026-12-28T00:10:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-27T21:26:24+00:00"
+    }
    },
    {
     "sport": "nba",
@@ -2639,7 +2687,13 @@
     "away": "Washington Wizards",
     "start": "2026-12-27T23:10:00Z",
     "news": "clear",
-    "news_summary": "No major news found."
+    "news_summary": "No major news found.",
+    "late_news": {
+     "status": "clear",
+     "summary": "No major news found.",
+     "sources": [],
+     "checked": "2026-12-27T21:26:24+00:00"
+    }
    }
   ]
  },
@@ -2670,5 +2724,6 @@
    "wins": 5,
    "profit": -39.94
   }
- }
+ },
+ "late_checked": "2026-12-27T21:26:24+00:00"
 }

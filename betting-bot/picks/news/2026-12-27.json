@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-27",
+ "checked": "2026-12-27T19:50:21+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"The 49ers ruled out key receivers Mike Evans and Deebo Samuel; several other 49ers are out or questionable.\",\"source\":\"https://trending.thespun.com/trending/final-injury-report-for-49ers-chiefs-will-mike-evans-deebo-samuel-play\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":true,\"summary\":\"Anthony Edwards is out, while Stephen Curry is probable and Jonathan Kuminga is questionable.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_30AM.pdf\"},{\"n\":4,\"concern\":true,\"summary\":\"Victor Wembanyama is doubtful, and De'Aaron Fox and Keldon Johnson are out for San Antonio.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_30AM.pdf\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "nfl|San Francisco 49ers|Kansas City Chiefs": {
+   "status": "concern",
+   "summary": "The 49ers ruled out key receivers Mike Evans and Deebo Samuel; several other 49ers are out or questionable.",
+   "sources": [
+    "https://trending.thespun.com/trending/final-injury-report-for-49ers-chiefs-will-mike-evans-deebo-samuel-play"
+   ]
+  },
+  "nba|Portland Trail Blazers|Detroit Pistons": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|Minnesota Timberwolves|Golden State Warriors": {
+   "status": "concern",
+   "summary": "Anthony Edwards is out, while Stephen Curry is probable and Jonathan Kuminga is questionable.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_30AM.pdf"
+   ]
+  },
+  "nba|Atlanta Hawks|San Antonio Spurs": {
+   "status": "concern",
+   "summary": "Victor Wembanyama is doubtful, and De'Aaron Fox and Keldon Johnson are out for San Antonio.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_30AM.pdf"
+   ]
+  },
+  "nba|Washington Wizards|Cleveland Cavaliers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

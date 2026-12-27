@@ -2631,10 +2631,12 @@
    },
    "news": null,
    "late_news": {
-    "status": "clear",
-    "summary": "No major news found.",
-    "sources": [],
-    "checked": "2026-12-26T20:50:23+00:00"
+    "status": "concern",
+    "summary": "The latest official report lists Darius Garland and Bradley Beal out for the Clippers; Memphis lists GG Jackson, Ty Jerome and Karim L\u00f3pez among its outs.",
+    "sources": [
+     "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_30PM.pdf"
+    ],
+    "checked": "2026-12-27T02:30:06+00:00"
    }
   }
  ],
@@ -2729,5 +2731,5 @@
    "profit": -63.52
   }
  },
- "late_checked": "2026-12-26T20:50:23+00:00"
+ "late_checked": "2026-12-27T02:30:06+00:00"
 }

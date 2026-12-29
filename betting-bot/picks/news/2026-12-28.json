@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-28",
+ "checked": "2026-12-29T00:13:27+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":true,\"summary\":\"Raptors star Scottie Barnes is out with a knee strain; Kawhi Leonard and Trayce Jackson-Davis are also out.\",\"source\":\"https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_00PM.pdf\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|West Florida Argonauts|Tarleton State Texans": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nba|New Orleans Pelicans|Toronto Raptors": {
+   "status": "concern",
+   "summary": "Raptors star Scottie Barnes is out with a knee strain; Kawhi Leonard and Trayce Jackson-Davis are also out.",
+   "sources": [
+    "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_00PM.pdf"
+   ]
+  },
+  "ncaab|Stetson Hatters|Central Arkansas Bears": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Washington State Cougars|LSU Tigers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|UL Monroe Warhawks|Oklahoma Sooners": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

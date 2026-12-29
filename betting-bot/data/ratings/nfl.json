@@ -1,6 +1,6 @@
 {
  "ratings": {
-  "Detroit Lions": 1631.9353122734237,
+  "Detroit Lions": 1644.3319156949146,
   "Los Angeles Chargers": 1378.131168354038,
   "Baltimore Ravens": 1475.8889188021908,
   "Indianapolis Colts": 1348.2923305057434,
@@ -14,7 +14,7 @@
   "New England Patriots": 1515.4207313425584,
   "Washington Commanders": 1463.7861056431511,
   "Buffalo Bills": 1735.2315042012272,
-  "New York Giants": 1521.9694497042562,
+  "New York Giants": 1509.5728462827653,
   "Minnesota Vikings": 1554.6405674276364,
   "Houston Texans": 1493.5385583422403,
   "Los Angeles Rams": 1597.7985077578464,
@@ -35,10 +35,10 @@
   "AFC": 1479.6896234917333,
   "NFC": 1520.3103765082667
  },
- "last_game": "2026-12-28T01:20Z",
- "games": 623,
+ "last_game": "2026-12-29T01:15Z",
+ "games": 624,
  "last_played": {
-  "Detroit Lions": "2026-12-20",
+  "Detroit Lions": "2026-12-28",
   "Los Angeles Chargers": "2026-12-27",
   "Baltimore Ravens": "2026-12-27",
   "Indianapolis Colts": "2026-12-26",
@@ -52,7 +52,7 @@
   "New England Patriots": "2026-12-27",
   "Washington Commanders": "2026-12-26",
   "Buffalo Bills": "2026-12-25",
-  "New York Giants": "2026-12-20",
+  "New York Giants": "2026-12-28",
   "Minnesota Vikings": "2026-12-26",
   "Houston Texans": "2026-12-24",
   "Los Angeles Rams": "2026-12-25",

@@ -1,6 +1,6 @@
 {
  "offense": {
-  "Detroit Lions": 28.728208337316502,
+  "Detroit Lions": 27.26647332859323,
   "Los Angeles Chargers": 19.72486476792522,
   "Baltimore Ravens": 23.051476377839638,
   "Indianapolis Colts": 19.967606412557416,
@@ -14,7 +14,7 @@
   "New England Patriots": 21.456994907679178,
   "Washington Commanders": 21.83835145515965,
   "Buffalo Bills": 29.446082501567133,
-  "New York Giants": 22.70517018807228,
+  "New York Giants": 21.199003145894526,
   "Minnesota Vikings": 17.612285367174827,
   "Houston Texans": 21.063031046393274,
   "Los Angeles Rams": 22.079704950554152,
@@ -36,7 +36,7 @@
   "NFC": 26.225318820699727
  },
  "defense": {
-  "Detroit Lions": 22.699244053777736,
+  "Detroit Lions": 21.193470126828277,
   "Los Angeles Chargers": 25.73088294389502,
   "Baltimore Ravens": 24.70629655542959,
   "Indianapolis Colts": 25.407891207480567,
@@ -50,7 +50,7 @@
   "New England Patriots": 24.011080069095783,
   "Washington Commanders": 21.782785672226346,
   "Buffalo Bills": 21.274843604479845,
-  "New York Giants": 23.679173217654924,
+  "New York Giants": 22.47434080821752,
   "Minnesota Vikings": 16.622848996425326,
   "Houston Texans": 19.838424683637825,
   "Los Angeles Rams": 17.66566457540116,
@@ -71,11 +71,11 @@
   "AFC": 26.225318820699727,
   "NFC": 25.099718820699724
  },
- "league": 23.048308874703316,
- "last_game": "2026-12-28T01:20Z",
- "games": 623,
+ "league": 22.96101763791211,
+ "last_game": "2026-12-29T01:15Z",
+ "games": 624,
  "last_played": {
-  "Detroit Lions": "2026-12-20",
+  "Detroit Lions": "2026-12-28",
   "Los Angeles Chargers": "2026-12-27",
   "Baltimore Ravens": "2026-12-27",
   "Indianapolis Colts": "2026-12-26",
@@ -89,7 +89,7 @@
   "New England Patriots": "2026-12-27",
   "Washington Commanders": "2026-12-26",
   "Buffalo Bills": "2026-12-25",
-  "New York Giants": "2026-12-20",
+  "New York Giants": "2026-12-28",
   "Minnesota Vikings": "2026-12-26",
   "Houston Texans": "2026-12-24",
   "Los Angeles Rams": "2026-12-25",

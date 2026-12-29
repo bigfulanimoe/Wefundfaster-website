@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-29",
+ "checked": "2026-12-29T21:50:52+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":3,\"concern\":true,\"summary\":\"Anaheim starter Ville Husso is out 4\u20136 weeks, and Lukas Dostal is confirmed to start against Toronto.\",\"source\":\"https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-preview-december-29-2026\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":6,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|Iona Gaels|Merrimack Warriors": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Coppin State Eagles|UMBC Retrievers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nhl|Toronto Maple Leafs|Anaheim Ducks": {
+   "status": "concern",
+   "summary": "Anaheim starter Ville Husso is out 4\u20136 weeks, and Lukas Dostal is confirmed to start against Toronto.",
+   "sources": [
+    "https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-preview-december-29-2026"
+   ]
+  },
+  "ncaab|Lamar Cardinals|Boise State Broncos": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Fairleigh Dickinson Knights|Villanova Wildcats": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|Alcorn State Braves|Vanderbilt Commodores": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

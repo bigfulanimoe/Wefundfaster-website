@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-31",
+ "checked": "2026-12-31T21:25:44+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":2,\"concern\":true,\"summary\":\"Both teams' starting quarterbacks are out: Baylor's DJ Lagway opted out and Missouri's Austin Simmons is sitting out.\",\"source\":\"https://sports.yahoo.com/college-football/articles/texas-bowl-opt-outs-whos-194429633.html\"},{\"n\":3,\"concern\":true,\"summary\":\"Oklahoma City will be without starters Chet Holmgren and Jalen Williams, along with Ajay Mitchell and Cason Wallace.\",\"source\":\"https://www.sacbee.com/sports/article318812033.html\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":5,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|Eastern Kentucky Colonels|West Florida Argonauts": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaaf|Baylor Bears|Missouri Tigers": {
+   "status": "concern",
+   "summary": "Both teams' starting quarterbacks are out: Baylor's DJ Lagway opted out and Missouri's Austin Simmons is sitting out.",
+   "sources": [
+    "https://sports.yahoo.com/college-football/articles/texas-bowl-opt-outs-whos-194429633.html"
+   ]
+  },
+  "nba|Miami Heat|Oklahoma City Thunder": {
+   "status": "concern",
+   "summary": "Oklahoma City will be without starters Chet Holmgren and Jalen Williams, along with Ajay Mitchell and Cason Wallace.",
+   "sources": [
+    "https://www.sacbee.com/sports/article318812033.html"
+   ]
+  },
+  "ncaab|Cornell Big Red|Gonzaga Bulldogs": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "ncaab|UC San Diego Tritons|Cal State Fullerton Titans": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

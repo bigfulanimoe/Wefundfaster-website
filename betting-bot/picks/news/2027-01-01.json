@@ -1,0 +1,32 @@
+{
+ "date": "2027-01-01",
+ "checked": "2027-01-01T21:43:01+00:00",
+ "request_form": "/v1/responses {'preset': 'fast'} recency=week",
+ "answer": "{\"games\":[{\"n\":1,\"concern\":true,\"summary\":\"UIC guard Andy Johnson, a regular starter last season, is out against Belmont with an undisclosed issue.\",\"source\":\"https://www.foxsports.com/college-basketball/uic-flames-vs-belmont-bruins-jan-01-2027-game-boxscore-268007?tab=news\"},{\"n\":2,\"concern\":true,\"summary\":\"Jayson Tatum and Mitchell Robinson were confirmed out for rest, while Devin Carter was also ruled out with a wrist sprain.\",\"source\":\"https://sports.yahoo.com/nba/articles/tatum-robinson-carter-tonight-game-194345041.html\"},{\"n\":3,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"},{\"n\":4,\"concern\":false,\"summary\":\"No major news found.\",\"source\":\"\"}]}",
+ "games": {
+  "ncaab|UIC Flames|Belmont Bruins": {
+   "status": "concern",
+   "summary": "UIC guard Andy Johnson, a regular starter last season, is out against Belmont with an undisclosed issue.",
+   "sources": [
+    "https://www.foxsports.com/college-basketball/uic-flames-vs-belmont-bruins-jan-01-2027-game-boxscore-268007?tab=news"
+   ]
+  },
+  "nba|Boston Celtics|Utah Jazz": {
+   "status": "concern",
+   "summary": "Jayson Tatum and Mitchell Robinson were confirmed out for rest, while Devin Carter was also ruled out with a wrist sprain.",
+   "sources": [
+    "https://sports.yahoo.com/nba/articles/tatum-robinson-carter-tonight-game-194345041.html"
+   ]
+  },
+  "ncaab|Charleston Southern Buccaneers|Longwood Lancers": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  },
+  "nhl|Minnesota Wild|Pittsburgh Penguins": {
+   "status": "clear",
+   "summary": "No major news found.",
+   "sources": []
+  }
+ }
+}

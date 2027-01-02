@@ -1,25 +1,25 @@
 {
  "sport": "ncaab",
- "tuned_on": "2026-12-13",
- "games": 12869,
- "tuning_games": 6006,
- "check_games": 3003,
- "from": "2024-12-13",
- "to": "2026-12-13",
+ "tuned_on": "2027-01-02",
+ "games": 12880,
+ "tuning_games": 6010,
+ "check_games": 3006,
+ "from": "2025-01-02",
+ "to": "2027-01-02",
  "params": {
-  "k": 33.0,
+  "k": 22.0,
   "hfa": 120.0,
-  "b2b": 45.0,
-  "alpha": 0.075,
-  "b2b_pts": 0.01,
-  "total_sd": 17.73,
+  "b2b": 15.0,
+  "alpha": 0.1,
+  "b2b_pts": 0.0,
+  "total_sd": 17.81,
   "spread": {
    "weights": {
-    "elo": -0.0109,
-    "score": 1.42712,
-    "const": 8.42741
+    "elo": -0.01116,
+    "score": 1.21444,
+    "const": 7.48863
    },
-   "sd": 16.12,
+   "sd": 15.47,
    "min_chance": null,
    "enabled": false
   }
@@ -32,22 +32,22 @@
     "b2b": 0.0
    },
    "best": {
-    "k": 33.0,
+    "k": 22.0,
     "hfa": 120.0,
-    "b2b": 45.0
+    "b2b": 15.0
    },
    "chosen": {
-    "k": 33.0,
+    "k": 22.0,
     "hfa": 120.0,
-    "b2b": 45.0
+    "b2b": 15.0
    },
    "check_before": {
-    "log_loss": 0.53522,
-    "winners_right": 0.7356
+    "log_loss": 0.50687,
+    "winners_right": 0.7638
    },
    "check_best": {
-    "log_loss": 0.52309,
-    "winners_right": 0.7456
+    "log_loss": 0.49521,
+    "winners_right": 0.7725
    },
    "adopted": true
   },
@@ -57,28 +57,28 @@
     "b2b_pts": 0.0
    },
    "best": {
-    "alpha": 0.075,
-    "b2b_pts": 0.01
+    "alpha": 0.1,
+    "b2b_pts": 0.02
    },
    "chosen": {
-    "alpha": 0.075,
-    "b2b_pts": 0.01
+    "alpha": 0.1,
+    "b2b_pts": 0.0
    },
    "check_before": {
-    "avg_sq_miss": 312.275,
-    "avg_miss": 13.94,
-    "bias": 0.27
+    "avg_sq_miss": 321.921,
+    "avg_miss": 14.11,
+    "bias": 1.2
    },
    "check_best": {
-    "avg_sq_miss": 311.513,
-    "avg_miss": 13.94,
-    "bias": 0.38
+    "avg_sq_miss": 321.921,
+    "avg_miss": 14.11,
+    "bias": 1.2
    },
-   "adopted": true
+   "adopted": false
   },
   "total_sd": {
    "before": 16.0,
-   "now": 17.73
+   "now": 17.81
   },
   "spreads": {
    "games_with_line": {

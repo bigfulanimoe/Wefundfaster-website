@@ -1,18 +1,18 @@
 {
  "sport": "nhl",
- "tuned_on": "2026-12-05",
- "games": 3023,
- "tuning_games": 1411,
- "check_games": 706,
- "from": "2024-12-06",
- "to": "2026-12-05",
+ "tuned_on": "2027-01-02",
+ "games": 3021,
+ "tuning_games": 1410,
+ "check_games": 705,
+ "from": "2025-01-03",
+ "to": "2027-01-01",
  "params": {
-  "k": 8,
-  "hfa": 35,
-  "b2b": 0.0,
+  "k": 6.0,
+  "hfa": 17.5,
+  "b2b": 45.0,
   "alpha": 0.03,
-  "b2b_pts": 0.04,
-  "total_sd": 2.31
+  "b2b_pts": 0.01,
+  "total_sd": 2.32
  },
  "report": {
   "wins": {
@@ -22,24 +22,24 @@
     "b2b": 0.0
    },
    "best": {
-    "k": 4.0,
+    "k": 6.0,
     "hfa": 17.5,
     "b2b": 45.0
    },
    "chosen": {
-    "k": 8,
-    "hfa": 35,
-    "b2b": 0.0
+    "k": 6.0,
+    "hfa": 17.5,
+    "b2b": 45.0
    },
    "check_before": {
-    "log_loss": 0.66984,
-    "winners_right": 0.5694
+    "log_loss": 0.67142,
+    "winners_right": 0.5787
    },
    "check_best": {
-    "log_loss": 0.66984,
-    "winners_right": 0.5694
+    "log_loss": 0.66743,
+    "winners_right": 0.5759
    },
-   "adopted": false
+   "adopted": true
   },
   "totals": {
    "before": {
@@ -48,27 +48,27 @@
    },
    "best": {
     "alpha": 0.03,
-    "b2b_pts": 0.04
+    "b2b_pts": 0.01
    },
    "chosen": {
     "alpha": 0.03,
-    "b2b_pts": 0.04
+    "b2b_pts": 0.01
    },
    "check_before": {
-    "avg_sq_miss": 5.653,
+    "avg_sq_miss": 5.69,
     "avg_miss": 1.88,
-    "bias": -0.06
+    "bias": 0.01
    },
    "check_best": {
-    "avg_sq_miss": 5.484,
-    "avg_miss": 1.85,
-    "bias": -0.02
+    "avg_sq_miss": 5.531,
+    "avg_miss": 1.86,
+    "bias": 0.09
    },
    "adopted": true
   },
   "total_sd": {
    "before": 2.3,
-   "now": 2.31
+   "now": 2.32
   }
  }
 }
